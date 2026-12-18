@@ -5,143 +5,143 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 18 Dec 2026 13:45:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 18:38:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Revolte 2.0: ‏Your always-on software factory. You approve what ships.</title>
+      <title>Revolte 2.0: ‏کارخانه نرم افزار همیشه روشن شما. شما چه کشتی هایی را تایید می کنید.</title>
       <link>https://revolte.ai</link>
       <guid isPermaLink="false">ph-1368533</guid>
       <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
       <description>Your always-on software factory. You approve what ships.</description>
-      <content:encoded><![CDATA[<p>‏<b>Your always-on software factory. You approve what ships.</b></p><p><img src="https://ph-files.imgix.net/d8d466a8-b5cd-4df1-a18b-3b1da0f9671d.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Revolte 2.0"/></p><p>‏Revolte 2.0 is your always-on software factory. Give it the engineering work that keeps slipping to next sprint: framework upgrades, security fixes, flaky tests, stories waiting for a pull request. Agents run each job using your code and your standards, then stop wherever you want to approve. Start from a ready-made workflow, change it without code, and pick the AI model for each step. Free plan, no credit card, and no repo needed for your first prompt.</p><p>https://revolte.ai</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>کارخانه نرم افزار همیشه روشن شما. شما چه کشتی هایی را تایید می کنید.</b></p><p><img src="https://ph-files.imgix.net/d8d466a8-b5cd-4df1-a18b-3b1da0f9671d.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Revolte 2.0"/></p><p>‏Revolte 2.0 کارخانه نرم افزار همیشه روشن شما است. به آن کار مهندسی بدهید که مدام به سرعت بعدی می‌لغزد: ارتقاء چارچوب، اصلاحات امنیتی، آزمایش‌های ورقه‌ای، داستان‌هایی که در انتظار درخواست کشش هستند. نمایندگان هر کار را با استفاده از کد و استانداردهای شما اجرا می کنند، سپس هر جا که می خواهید تأیید کنید متوقف می شوند. از یک گردش کار آماده شروع کنید، آن را بدون کد تغییر دهید و مدل هوش مصنوعی را برای هر مرحله انتخاب کنید. طرح رایگان، بدون کارت اعتباری، و بدون نیاز به مخزن برای اولین درخواست شما.</p><p>https://revolte.ai</p>]]></content:encoded>
     </item>
     <item>
-      <title>Inflow AI: ‏Bring AI to every text field for context aware output</title>
-      <link>https://stayinflowai.com/?utm_source=producthunt&amp;utm_medium=launch</link>
-      <guid isPermaLink="false">ph-1367462</guid>
-      <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Bring AI to every text field for context aware output</description>
-      <content:encoded><![CDATA[<p>‏<b>Bring AI to every text field for context aware output</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/4fe2448d-8f70-434f-be48-fa1634f4e40e/f152372c7b41498e6d35ce0afa0324c34c5ee98814367f9372396f3a8ea4b962.gif?auto=format&amp;fit=max&amp;w=800" alt="Inflow AI"/></p><p>‏Inflow AI brings your work context to your cursor in any app and makes communicating easier and more accurate. It builds an understanding of your work on your computer, so when you press one key in any text field, the reply already has the right names, dates and details. No digging through chats, docs and old meetings first. Ask the notch chat about your work, or let Claude and ChatGPT use that context through MCP. It briefs you before meetings and takes the notes. Available on Mac and Windows.</p><p>https://stayinflowai.com/?utm_source=producthunt&amp;utm_medium=launch</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Agentcall: ‏Your AI agents join meetings and speak 90+ languages</title>
+      <title>Agentcall: ‏عوامل هوش مصنوعی شما به جلسات می‌پیوندند و به بیش از ۹۰ زبان صحبت می‌کنند</title>
       <link>https://agentcall.dev</link>
       <guid isPermaLink="false">ph-1355591</guid>
       <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
       <description>Your AI agents join meetings and speak 90+ languages</description>
-      <content:encoded><![CDATA[<p>‏<b>Your AI agents join meetings and speak 90+ languages</b></p><p><img src="https://ph-files.imgix.net/c39ab1cf-40e3-4dd1-85cf-e76bafdee052.gif?auto=format&amp;fit=max&amp;w=800" alt="Agentcall"/></p><p>‏agentcall lets any AI agent join Google Meet, Zoom and Teams as a real participant. It listens and responds in real time in 90+ languages, shares its screen, presents and chats, all with the context your agent already has. Install it as a skill in Claude Code, Codex, Cursor or Gemini CLI, or build it into your product for sales calls, product demos, customer support and interviews.</p><p>https://agentcall.dev</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>عوامل هوش مصنوعی شما به جلسات می‌پیوندند و به بیش از ۹۰ زبان صحبت می‌کنند</b></p><p><img src="https://ph-files.imgix.net/c39ab1cf-40e3-4dd1-85cf-e76bafdee052.gif?auto=format&amp;fit=max&amp;w=800" alt="Agentcall"/></p><p>‏agentcall به هر عامل هوش مصنوعی اجازه می دهد به عنوان یک شرکت کننده واقعی به Google Meet، Zoom و Teams بپیوندد. این برنامه در زمان واقعی به بیش از 90 زبان گوش می دهد و پاسخ می دهد، صفحه نمایش خود را به اشتراک می گذارد، ارائه می دهد و چت می کند، همه با زمینه ای که نماینده شما از قبل دارد. آن را به عنوان یک مهارت در Claude Code، Codex، Cursor یا Gemini CLI نصب کنید، یا آن را برای تماس های فروش، نمایش محصولات، پشتیبانی مشتری و مصاحبه در محصول خود بسازید.</p><p>https://agentcall.dev</p>]]></content:encoded>
     </item>
     <item>
-      <title>Snap by Brila: ‏Build a website from a single video of your business</title>
-      <link>https://snap.brila.ai</link>
-      <guid isPermaLink="false">ph-1368016</guid>
+      <title>Inflow AI: ‏برای خروجی آگاه از زمینه، هوش مصنوعی را به هر قسمت متنی بیاورید</title>
+      <link>https://stayinflowai.com/?utm_source=producthunt&amp;utm_medium=launch</link>
+      <guid isPermaLink="false">ph-1367462</guid>
       <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Build a website from a single video of your business</description>
-      <content:encoded><![CDATA[<p>‏<b>Build a website from a single video of your business</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/3087288f-1ed2-4320-9c4b-0f17a4342344/5a0884e36b2b644a860bc1e2745425e82175379b5cf6b6a8fa01d266cc2763f2.png?auto=format&amp;fit=max&amp;w=800" alt="Snap by Brila"/></p><p>‏Film your shop, studio or café on your phone and say what you do, your hours and how to reach you. OpenAI's GPT-6.3 Astra watches and listens, then builds a one-page site in your words. Shaky footage is fine: photos from the video are upscaled and retouched, with blur and noise removed and lines straightened. Change anything by saying it out loud. Your site goes live free on brila.ai: a fast static page that Google, ChatGPT and other AI search can crawl and index.</p><p>https://snap.brila.ai</p>]]></content:encoded>
+      <description>Bring AI to every text field for context aware output</description>
+      <content:encoded><![CDATA[<p>‏<b>برای خروجی آگاه از زمینه، هوش مصنوعی را به هر قسمت متنی بیاورید</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/4fe2448d-8f70-434f-be48-fa1634f4e40e/f152372c7b41498e6d35ce0afa0324c34c5ee98814367f9372396f3a8ea4b962.gif?auto=format&amp;fit=max&amp;w=800" alt="Inflow AI"/></p><p>‏Inflow AI زمینه کاری شما را به مکان نما در هر برنامه ای می آورد و برقراری ارتباط را آسان تر و دقیق تر می کند. درک درستی از کار شما در رایانه شما ایجاد می کند، بنابراین وقتی یک کلید را در هر قسمت متنی فشار می دهید، پاسخ از قبل دارای نام ها، تاریخ ها و جزئیات مناسب است. ابتدا از جستجوی چت ها، اسناد و جلسات قدیمی خودداری کنید. از ناچ چت در مورد کار خود بپرسید یا اجازه دهید کلود و ChatGPT از آن زمینه از طریق MCP استفاده کنند. قبل از جلسات به شما اطلاع رسانی می کند و یادداشت ها را می گیرد. در مک و ویندوز موجود است.</p><p>https://stayinflowai.com/?utm_source=producthunt&amp;utm_medium=launch</p>]]></content:encoded>
     </item>
     <item>
-      <title>Wandeo: ‏Your end-to-end AI director for product videos</title>
+      <title>Wandeo: ‏مدیر هوش مصنوعی سرتاسر شما برای ویدیوهای محصول</title>
       <link>https://wandeo.ai</link>
       <guid isPermaLink="false">ph-1362167</guid>
       <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
       <description>Your end-to-end AI director for product videos</description>
-      <content:encoded><![CDATA[<p>‏<b>Your end-to-end AI director for product videos</b></p><p><img src="https://ph-files.imgix.net/d562f75e-1c78-4e7b-9451-8d40923b35f9.png?auto=format&amp;fit=max&amp;w=800" alt="Wandeo"/></p><p>‏Wandeo reads your website, GitHub repo, or docs, plans the story, and records your real product in action. Or give it a recording to edit. You get a finished video with voiceover and music, plus dubbing with lip-sync and translated captions. Free to start. Built on GPT-6.3 Astra.</p><p>https://wandeo.ai</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>مدیر هوش مصنوعی سرتاسر شما برای ویدیوهای محصول</b></p><p><img src="https://ph-files.imgix.net/d562f75e-1c78-4e7b-9451-8d40923b35f9.png?auto=format&amp;fit=max&amp;w=800" alt="Wandeo"/></p><p>‏Wandeo وب سایت، مخزن GitHub یا اسناد شما را می خواند، داستان را برنامه ریزی می کند و محصول واقعی شما را در عمل ثبت می کند. یا ضبطی به آن بدهید تا ویرایش شود. یک ویدیوی تمام‌شده با صداگذاری و موسیقی، به‌علاوه دوبله با همگام‌سازی لب و زیرنویس‌های ترجمه شده دریافت می‌کنید. رایگان برای شروع. ساخته شده بر روی GPT-6.3 Astra.</p><p>https://wandeo.ai</p>]]></content:encoded>
     </item>
     <item>
-      <title>Dex Orchestration: ‏Ship analytics to production, at the speed of agents</title>
-      <link>https://github.com/exmergo/dex</link>
-      <guid isPermaLink="false">ph-1342425</guid>
+      <title>Snap by Brila: ‏یک وب سایت از یک ویدیو از کسب و کار خود بسازید</title>
+      <link>https://snap.brila.ai</link>
+      <guid isPermaLink="false">ph-1368016</guid>
       <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Ship analytics to production, at the speed of agents</description>
-      <content:encoded><![CDATA[<p>‏<b>Ship analytics to production, at the speed of agents</b></p><p><img src="https://ph-files.imgix.net/b0971571-5082-40ec-9afb-54a313e548f4.png?auto=format&amp;fit=max&amp;w=800" alt="Dex Orchestration"/></p><p>‏Dex now lets you and your agents orchestrate your analytics pipelines. Self-hosted, and manages assets on your data platform of choice. And yes, it's fully open-source.</p><p>https://github.com/exmergo/dex</p>]]></content:encoded>
+      <description>Build a website from a single video of your business</description>
+      <content:encoded><![CDATA[<p>‏<b>یک وب سایت از یک ویدیو از کسب و کار خود بسازید</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/3087288f-1ed2-4320-9c4b-0f17a4342344/5a0884e36b2b644a860bc1e2745425e82175379b5cf6b6a8fa01d266cc2763f2.png?auto=format&amp;fit=max&amp;w=800" alt="Snap by Brila"/></p><p>‏از مغازه، استودیو یا کافه خود با تلفن خود فیلم بگیرید و بگویید چه کار می کنید، ساعت کاری و نحوه ارتباط با شما. GPT-6.3 Astra OpenAI تماشا می کند و گوش می دهد، سپس یک سایت یک صفحه ای با کلمات شما ایجاد می کند. فیلم لرزان خوب است: عکس‌های ویدیو ارتقا یافته و روتوش می‌شوند، تاری و نویز حذف شده و خطوط صاف می‌شوند. هر چیزی را با بلند گفتن تغییر دهید. سایت شما به صورت رایگان در brila.ai فعال می شود: صفحه ایستا سریع که Google، ChatGPT و سایر جستجوهای هوش مصنوعی می توانند بخزند و فهرست کنند.</p><p>https://snap.brila.ai</p>]]></content:encoded>
     </item>
     <item>
-      <title>Hintora: ‏Talk on facetime with an AI that can see your screen</title>
+      <title>Hintora: ‏با یک هوش مصنوعی که می تواند صفحه نمایش شما را ببیند، به صورت فیس تایم صحبت کنید</title>
       <link>https://hintora.com</link>
       <guid isPermaLink="false">ph-1341255</guid>
       <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
       <description>Talk on facetime with an AI that can see your screen</description>
-      <content:encoded><![CDATA[<p>‏<b>Talk on facetime with an AI that can see your screen</b></p><p><img src="https://ph-files.imgix.net/02dd923a-4557-44f8-b78a-3e3c8244d66d.png?auto=format&amp;fit=max&amp;w=800" alt="Hintora"/></p><p>‏Talk to your computer face to face. Instead of reading walls of text or watching long tutorials, Hintora joins you on a live video call right on your screen to walk you through any app step by step. See every answer live with visual step boards and interactive 3D models, making onboarding, training, explaining, and learning much simpler.</p><p>‏Free to try on Mac and Windows.</p><p>https://hintora.com</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>با یک هوش مصنوعی که می تواند صفحه نمایش شما را ببیند، به صورت فیس تایم صحبت کنید</b></p><p><img src="https://ph-files.imgix.net/02dd923a-4557-44f8-b78a-3e3c8244d66d.png?auto=format&amp;fit=max&amp;w=800" alt="Hintora"/></p><p>‏با کامپیوتر رو در رو صحبت کنید. به جای خواندن دیوارهای متنی یا تماشای آموزش های طولانی، Hintora در یک تماس ویدیویی زنده مستقیماً روی صفحه به شما ملحق می شود تا شما را در هر برنامه ای قدم به قدم راهنمایی کند. هر پاسخ را به صورت زنده با تابلوهای گام بصری و مدل‌های سه بعدی تعاملی مشاهده کنید، که کار، آموزش، توضیح و یادگیری را بسیار ساده‌تر می‌کند.</p><p>‏رایگان برای امتحان در مک و ویندوز.</p><p>https://hintora.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>Copostr: ‏Get a ton of content scheduled, from one AI interview</title>
+      <title>Dex Orchestration: ‏ارسال تجزیه و تحلیل به تولید، با سرعت نمایندگان</title>
+      <link>https://github.com/exmergo/dex</link>
+      <guid isPermaLink="false">ph-1342425</guid>
+      <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Ship analytics to production, at the speed of agents</description>
+      <content:encoded><![CDATA[<p>‏<b>ارسال تجزیه و تحلیل به تولید، با سرعت نمایندگان</b></p><p><img src="https://ph-files.imgix.net/b0971571-5082-40ec-9afb-54a313e548f4.png?auto=format&amp;fit=max&amp;w=800" alt="Dex Orchestration"/></p><p>‏Dex اکنون به شما و عواملتان اجازه می دهد خطوط لوله تجزیه و تحلیل خود را هماهنگ کنید. خود میزبانی می شود و دارایی ها را در پلت فرم داده انتخابی شما مدیریت می کند. و بله، کاملا متن باز است.</p><p>https://github.com/exmergo/dex</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Copostr: ‏از یک مصاحبه هوش مصنوعی، حجم زیادی از محتوای برنامه ریزی شده را دریافت کنید</title>
       <link>https://copostr.com</link>
       <guid isPermaLink="false">ph-1319351</guid>
       <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
       <description>Get a ton of content scheduled, from one AI interview</description>
-      <content:encoded><![CDATA[<p>‏<b>Get a ton of content scheduled, from one AI interview</b></p><p><img src="https://ph-files.imgix.net/891b559a-fc98-4b3e-a80b-a8ce0ad22ae6.gif?auto=format&amp;fit=max&amp;w=800" alt="Copostr"/></p><p>‏Founders struggle to create content. It takes time and AI-generated videos still feel fake. Copostr interviews you, records your answers, and edits your video while you're still talking. Powered by GPT-6.3 Astra and GPT Live, it turns a simple conversation into ready-to-post social videos, using trending templates. No scripts. No editing. Just you, answering the right questions.</p><p>https://copostr.com</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>از یک مصاحبه هوش مصنوعی، حجم زیادی از محتوای برنامه ریزی شده را دریافت کنید</b></p><p><img src="https://ph-files.imgix.net/891b559a-fc98-4b3e-a80b-a8ce0ad22ae6.gif?auto=format&amp;fit=max&amp;w=800" alt="Copostr"/></p><p>‏بنیانگذاران برای تولید محتوا تلاش می کنند. زمان می برد و ویدیوهای تولید شده با هوش مصنوعی همچنان جعلی به نظر می رسند. Copostr با شما مصاحبه می کند، پاسخ های شما را ضبط می کند و ویدیوی شما را در حالی که هنوز در حال صحبت هستید ویرایش می کند. با پشتیبانی از GPT-6.3 Astra و GPT Live، با استفاده از الگوهای پرطرفدار، یک مکالمه ساده را به ویدیوهای اجتماعی آماده برای پست تبدیل می کند. بدون اسکریپت. بدون ویرایش فقط شما، به سوالات درست پاسخ می دهید.</p><p>https://copostr.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>KADS: ‏Turn your AI into a top 1% performance marketer</title>
-      <link>https://kads.ai/</link>
-      <guid isPermaLink="false">ph-1362149</guid>
-      <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Turn your AI into a top 1% performance marketer</description>
-      <content:encoded><![CDATA[<p>‏<b>Turn your AI into a top 1% performance marketer</b></p><p><img src="https://ph-files.imgix.net/c37c4b9e-1937-4734-8762-4412ebf62cdc.png?auto=format&amp;fit=max&amp;w=800" alt="KADS"/></p><p>‏Give Claude, ChatGPT, or any AI agent real control over every major ad platform. KADS breaks down creatives, hooks, ad intelligence, and market signals alongside live performance so your AI can audit, optimize, and launch campaigns to scale.</p><p>https://kads.ai/</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>OpenQodex: ‏Open source AI code review with your own AI subscription</title>
+      <title>OpenQodex: ‏بررسی کدهای AI منبع باز با اشتراک AI خودتان</title>
       <link>https://openqodex.com</link>
       <guid isPermaLink="false">ph-1366854</guid>
       <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
       <description>Open source AI code review with your own AI subscription</description>
-      <content:encoded><![CDATA[<p>‏<b>Open source AI code review with your own AI subscription</b></p><p><img src="https://ph-files.imgix.net/f23ee730-96e1-4047-9351-2509d2112eb9.svg?auto=format&amp;fit=max&amp;w=800" alt="OpenQodex"/></p><p>‏OpenQodex is an open source AI code reviewer. You choose the model and can switch it without changing how you work.</p><p>‏Write code in Claude Code and plug in GPT-6.3 Astra through Codex for a fresh review before you push. Use your existing ChatGPT or Claude plan, or bring your own model key.</p><p>‏The reviewer checks what could break, including in code that depends on your changes, and suggests a fix. Run it locally for free or get hosted reviews on GitHub and GitLab.com.</p><p>https://openqodex.com</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>بررسی کدهای AI منبع باز با اشتراک AI خودتان</b></p><p><img src="https://ph-files.imgix.net/f23ee730-96e1-4047-9351-2509d2112eb9.svg?auto=format&amp;fit=max&amp;w=800" alt="OpenQodex"/></p><p>‏OpenQodex یک مرورگر کدهای AI منبع باز است. شما مدل را انتخاب می‌کنید و می‌توانید بدون تغییر نحوه کار، آن را تغییر دهید.</p><p>‏قبل از فشار دادن، کد را در Claude Code بنویسید و GPT-6.3 Astra را از طریق Codex وصل کنید تا یک بررسی جدید داشته باشید. از طرح ChatGPT یا Claude موجود خود استفاده کنید یا کلید مدل خود را بیاورید.</p><p>‏بازبین مواردی که ممکن است خراب شود را بررسی می کند، از جمله در کدهایی که به تغییرات شما بستگی دارد، و راه حلی پیشنهاد می کند. آن را به صورت محلی به صورت رایگان اجرا کنید یا نظرات میزبانی شده را در GitHub و GitLab.com دریافت کنید.</p><p>https://openqodex.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>Habit Spatial: ‏RL environments that train AI on 3D CAD and real physics</title>
+      <title>Habit Spatial: ‏محیط‌های RL که هوش مصنوعی را با CAD سه بعدی و فیزیک واقعی آموزش می‌دهند</title>
       <link>https://rtrvr.ai/habit/spatial</link>
       <guid isPermaLink="false">ph-1366183</guid>
       <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
       <description>RL environments that train AI on 3D CAD and real physics</description>
-      <content:encoded><![CDATA[<p>‏<b>RL environments that train AI on 3D CAD and real physics</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/387d335c-6573-4d6e-911a-8cfe61bd0a14/439731f058aa3350e9c6041c1260ecf3c3fd3e5ba59c2e7c4c13073b59803f31.png?auto=format&amp;fit=max&amp;w=800" alt="Habit Spatial"/></p><p>‏Code has SWE-bench to train AI. 3D CAD doesn't. Point at a 3D car or part and talk through changes as GPT-6.3 Astra watches and listens, building RL environments that run real-physics tests to improve models (4.5% to 98%), plus Codex skills and STEP CAD.</p><p>https://rtrvr.ai/habit/spatial</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>محیط‌های RL که هوش مصنوعی را با CAD سه بعدی و فیزیک واقعی آموزش می‌دهند</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/387d335c-6573-4d6e-911a-8cfe61bd0a14/439731f058aa3350e9c6041c1260ecf3c3fd3e5ba59c2e7c4c13073b59803f31.png?auto=format&amp;fit=max&amp;w=800" alt="Habit Spatial"/></p><p>‏کد دارای نیمکت SWE برای آموزش هوش مصنوعی است. 3D CAD اینطور نیست. به سمت یک خودرو یا قطعه سه بعدی بگیرید و در مورد تغییرات صحبت کنید، همانطور که GPT-6.3 Astra تماشا و گوش می دهد، محیط های RL ایجاد می کند که آزمایش های فیزیک واقعی را برای بهبود مدل ها (4.5٪ تا 98٪) اجرا می کند، به علاوه مهارت های Codex و STEP CAD.</p><p>https://rtrvr.ai/habit/spatial</p>]]></content:encoded>
     </item>
     <item>
-      <title>B8Grid: ‏Source control for parallel AI coding agents</title>
-      <link>https://b8grid.cloud/</link>
-      <guid isPermaLink="false">ph-1364475</guid>
+      <title>KADS: ‏هوش مصنوعی خود را به یک بازاریاب برتر با عملکرد 1 درصد تبدیل کنید</title>
+      <link>https://kads.ai/</link>
+      <guid isPermaLink="false">ph-1362149</guid>
       <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Source control for parallel AI coding agents</description>
-      <content:encoded><![CDATA[<p>‏<b>Source control for parallel AI coding agents</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/6cf2ee5d-8bac-433e-94a3-3834ea8b5730/003b69a907d3e8c5ac8023f8547e25a793d856fda9ff3e38b2ca244b7e8460d1.gif?auto=format&amp;fit=max&amp;w=800" alt="B8Grid"/></p><p>‏A Git-compatible code host for teams running parallel AI agents. Agents claim symbols before editing, query a compiled code graph over MCP, run CI in microVMs, need passkey approval bound to one revision, and land batches in a single CI round.</p><p>https://b8grid.cloud/</p>]]></content:encoded>
+      <description>Turn your AI into a top 1% performance marketer</description>
+      <content:encoded><![CDATA[<p>‏<b>هوش مصنوعی خود را به یک بازاریاب برتر با عملکرد 1 درصد تبدیل کنید</b></p><p><img src="https://ph-files.imgix.net/c37c4b9e-1937-4734-8762-4412ebf62cdc.png?auto=format&amp;fit=max&amp;w=800" alt="KADS"/></p><p>‏به کلود، ChatGPT یا هر عامل هوش مصنوعی کنترل واقعی بر هر پلتفرم تبلیغاتی اصلی بدهید. KADS خلاقیت‌ها، قلاب‌ها، هوش تبلیغاتی و سیگنال‌های بازار را در کنار عملکرد زنده تجزیه می‌کند تا هوش مصنوعی شما بتواند کمپین‌ها را به مقیاس بازرسی، بهینه‌سازی و راه‌اندازی کند.</p><p>https://kads.ai/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Revternal: ‏Turn your product demo into a list of potential customers</title>
-      <link>https://revternal.com/?utm_source=producthunt</link>
-      <guid isPermaLink="false">ph-1357979</guid>
-      <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Turn your product demo into a list of potential customers</description>
-      <content:encoded><![CDATA[<p>‏<b>Turn your product demo into a list of potential customers</b></p><p><img src="https://ph-files.imgix.net/cdd8de72-2575-4f0c-b173-da4c8bc519ec.png?auto=format&amp;fit=max&amp;w=800" alt="Revternal"/></p><p>‏Upload your product demo or sales calls. Let GPT-6.3 Astra understand what you're building and Revternal discover who you should sell to.</p><p>‏Programmatically find relevant decision-makers within targeted accounts and enrich their full profiles, access contact details and generate personalised outreach based on their recent social posts directly in your agentic sales workflows.</p><p>‏Revternal brings real-time people and company data intelligence to ChatGPT and Codex through our full suite of APIs & MCP.</p><p>https://revternal.com/?utm_source=producthunt</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Swytchcode Agent Policies: ‏Control how AI agents access and execute APIs</title>
+      <title>Swytchcode Agent Policies: ‏نحوه دسترسی و اجرای عوامل هوش مصنوعی به APIها را کنترل کنید</title>
       <link>https://swytchcode.com</link>
       <guid isPermaLink="false">ph-1344974</guid>
       <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
       <description>Control how AI agents access and execute APIs</description>
-      <content:encoded><![CDATA[<p>‏<b>Control how AI agents access and execute APIs</b></p><p><img src="https://ph-files.imgix.net/1923ac7c-ca22-46f9-ba41-5b10fade21af.png?auto=format&amp;fit=max&amp;w=800" alt="Swytchcode Agent Policies"/></p><p>‏Give AI agents API access without giving them free rein. Set spending caps, rate limits and rules on each call, and get Slack or Telegram approval before risky ones. Policies live in plain-English skill files, so you can start from Claude Code or Cursor.</p><p>https://swytchcode.com</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>نحوه دسترسی و اجرای عوامل هوش مصنوعی به APIها را کنترل کنید</b></p><p><img src="https://ph-files.imgix.net/1923ac7c-ca22-46f9-ba41-5b10fade21af.png?auto=format&amp;fit=max&amp;w=800" alt="Swytchcode Agent Policies"/></p><p>‏به عوامل هوش مصنوعی بدون اجازه دادن به API دسترسی آزاد بدهید. سقف هزینه ها، محدودیت های نرخ و قوانین را برای هر تماس تنظیم کنید و قبل از تماس های خطرناک، تأییدیه Slack یا تلگرام را دریافت کنید. خط‌مشی‌ها در فایل‌های مهارتی ساده به زبان انگلیسی هستند، بنابراین می‌توانید از Claude Code یا Cursor شروع کنید.</p><p>https://swytchcode.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>Clipwing: ‏Turn your startup content into videos</title>
+      <title>Clipwing: ‏محتوای استارتاپ خود را به ویدیو تبدیل کنید</title>
       <link>https://clipwing.pro</link>
       <guid isPermaLink="false">ph-1363215</guid>
       <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
       <description>Turn your startup content into videos</description>
-      <content:encoded><![CDATA[<p>‏<b>Turn your startup content into videos</b></p><p><img src="https://ph-files.imgix.net/973b872d-5e8c-4601-97a7-10e5c7b00f3a.png?auto=format&amp;fit=max&amp;w=800" alt="Clipwing"/></p><p>‏Paste a blog post, a tweet, a changelog or plain text and get a finished video in a style our editors designed. Post it to YouTube, TikTok, Instagram and LinkedIn, or let our team fix and post it for you.</p><p>https://clipwing.pro</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>محتوای استارتاپ خود را به ویدیو تبدیل کنید</b></p><p><img src="https://ph-files.imgix.net/973b872d-5e8c-4601-97a7-10e5c7b00f3a.png?auto=format&amp;fit=max&amp;w=800" alt="Clipwing"/></p><p>‏یک پست وبلاگ، یک توییت، یک تغییرات یا متن ساده را جایگذاری کنید و یک ویدیوی تمام شده را به سبک طراحی شده توسط ویراستاران ما دریافت کنید. آن را به YouTube، TikTok، Instagram و LinkedIn ارسال کنید یا به تیم ما اجازه دهید آن را برای شما تعمیر و پست کند.</p><p>https://clipwing.pro</p>]]></content:encoded>
     </item>
     <item>
-      <title>Sprocket: ‏AI agent for building hardware products</title>
-      <link>https://usesprocket.dev</link>
-      <guid isPermaLink="false">ph-1367795</guid>
+      <title>B8Grid: ‏کنترل منبع برای عوامل کدنویسی موازی هوش مصنوعی</title>
+      <link>https://b8grid.cloud/</link>
+      <guid isPermaLink="false">ph-1364475</guid>
       <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
-      <description>AI agent for building hardware products</description>
-      <content:encoded><![CDATA[<p>‏<b>AI agent for building hardware products</b></p><p><img src="https://ph-files.imgix.net/b8d307bd-903c-4f64-b624-743cb6b2fea7.svg?auto=format&amp;fit=max&amp;w=800" alt="Sprocket"/></p><p>‏Design circuit boards and enclosures, write firmware, build apps, websites, and games, and animate 3D models.</p><p>https://usesprocket.dev</p>]]></content:encoded>
+      <description>Source control for parallel AI coding agents</description>
+      <content:encoded><![CDATA[<p>‏<b>کنترل منبع برای عوامل کدنویسی موازی هوش مصنوعی</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/6cf2ee5d-8bac-433e-94a3-3834ea8b5730/003b69a907d3e8c5ac8023f8547e25a793d856fda9ff3e38b2ca244b7e8460d1.gif?auto=format&amp;fit=max&amp;w=800" alt="B8Grid"/></p><p>‏میزبان کد سازگار با Git برای تیم هایی که عوامل موازی هوش مصنوعی را اجرا می کنند. عامل ها قبل از ویرایش، نمادها را ادعا می کنند، یک نمودار کد کامپایل شده را از طریق MCP پرس و جو می کنند، CI را در microVM ها اجرا می کنند، نیاز به تایید کلید عبور محدود به یک ویرایش دارند، و دسته ها را در یک دور CI واحد قرار می دهند.</p><p>https://b8grid.cloud/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Radiq: ‏Radiq spots the work you repeat and builds the automation</title>
+      <title>Revternal: ‏نسخه نمایشی محصول خود را به لیستی از مشتریان بالقوه تبدیل کنید</title>
+      <link>https://revternal.com/?utm_source=producthunt</link>
+      <guid isPermaLink="false">ph-1357979</guid>
+      <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Turn your product demo into a list of potential customers</description>
+      <content:encoded><![CDATA[<p>‏<b>نسخه نمایشی محصول خود را به لیستی از مشتریان بالقوه تبدیل کنید</b></p><p><img src="https://ph-files.imgix.net/cdd8de72-2575-4f0c-b173-da4c8bc519ec.png?auto=format&amp;fit=max&amp;w=800" alt="Revternal"/></p><p>‏دموی محصول یا تماس های فروش خود را آپلود کنید. اجازه دهید GPT-6.3 Astra بفهمد که در حال ساخت چه چیزی هستید و Revternal کشف کند که باید به چه کسانی بفروشید.</p><p>‏تصمیم گیرندگان مربوطه را به صورت برنامه‌ریزی در حساب‌های هدفمند پیدا کنید و نمایه‌های کامل آن‌ها را غنی کنید، به جزئیات تماس دسترسی پیدا کنید و بر اساس پست‌های اجتماعی اخیر آنها مستقیماً در گردش‌های کاری فروش نمایندگی‌تان دسترسی شخصی ایجاد کنید.</p><p>‏Revternal از طریق مجموعه کامل API و MCP ما، افراد و اطلاعات شرکتی را در زمان واقعی به ChatGPT و Codex می آورد.</p><p>https://revternal.com/?utm_source=producthunt</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Radiq: ‏Radiq کارهایی که تکرار می کنید را شناسایی می کند و اتوماسیون را ایجاد می کند</title>
       <link>https://www.myradiq.com/</link>
       <guid isPermaLink="false">ph-1368685</guid>
       <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
       <description>Radiq spots the work you repeat and builds the automation</description>
-      <content:encoded><![CDATA[<p>‏<b>Radiq spots the work you repeat and builds the automation</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/d81f5e7d-02db-4250-8794-e06f64ffd08c/2ff2085890cf11f2f7fed68df7e389f861591fb7df02a50ca75903f48ef60092.png?auto=format&amp;fit=max&amp;w=800" alt="Radiq"/></p><p>‏Ops teams know the process inside out. Writing code is rarely part of the job, and engineers rarely have time to automate every task.</p><p>‏Radiq spots work you repeat across desktop apps and builds an automation for you to review. No prompts or workflow builder required.</p><p>‏From reconciling orders to matching students with mentors, you decide what runs. In our demo, a 34-minute check takes 42 seconds.</p><p>https://www.myradiq.com/</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>Radiq کارهایی که تکرار می کنید را شناسایی می کند و اتوماسیون را ایجاد می کند</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/d81f5e7d-02db-4250-8794-e06f64ffd08c/2ff2085890cf11f2f7fed68df7e389f861591fb7df02a50ca75903f48ef60092.png?auto=format&amp;fit=max&amp;w=800" alt="Radiq"/></p><p>‏تیم‌های عملیاتی فرآیند را از درون می‌دانند. نوشتن کد به ندرت بخشی از کار است و مهندسان به ندرت وقت دارند تا هر کار را خودکار کنند.</p><p>‏نقطه‌های Radiq کار می‌کنند که در برنامه‌های دسکتاپ تکرار می‌کنید و یک اتوماسیون برای شما ایجاد می‌کند تا آن را مرور کنید. بدون درخواست یا سازنده گردش کار مورد نیاز است.</p><p>‏از تطبیق دستورات گرفته تا تطبیق دانش آموزان با مربیان، شما تصمیم می گیرید که چه چیزی اجرا شود. در نسخه ی نمایشی ما، بررسی 34 دقیقه ای 42 ثانیه طول می کشد.</p><p>https://www.myradiq.com/</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Heedeo: ‏بدون درخواست کارت از کاربران، سوء استفاده آزمایشی رایگان را متوقف کنید</title>
+      <link>https://heedeo.com</link>
+      <guid isPermaLink="false">ph-1341308</guid>
+      <pubDate>Fri, 18 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Stop free trial abuse without asking users for a card</description>
+      <content:encoded><![CDATA[<p>‏<b>بدون درخواست کارت از کاربران، سوء استفاده آزمایشی رایگان را متوقف کنید</b></p><p><img src="https://ph-files.imgix.net/0569ae35-0925-4290-815b-7c6b74049289.svg?auto=format&amp;fit=max&amp;w=800" alt="Heedeo"/></p><p>‏Heedeo عوامل هوش مصنوعی و انسان ها را از سوء استفاده از آزمایش های رایگان شما باز می دارد. مرورگرها و عوامل مخفی اکنون می توانند حساب پس از اکانت ایجاد کنند بدون اینکه گرفتار شوند و اعتبارات و منابع شما را از بین ببرند. Heedeo به هر بازدیدکننده یک اثر انگشت منحصربه‌فرد می‌دهد و بیش از 100 سیگنال دستگاه، شبکه و رفتار را بررسی می‌کند، بنابراین می‌توانید ثبت‌نام‌های تکراری و بازیگران بد را قبل از اینکه هزینه‌ای برایتان داشته باشند، ببینید.</p><p>https://heedeo.com</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
