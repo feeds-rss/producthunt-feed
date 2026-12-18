@@ -5,143 +5,143 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 17 Dec 2026 20:56:44 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:23:15 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>LayerPx: ‏از ایده های نامرتب گرفته تا درخت طرح برای کار انفرادی یا گروهی</title>
+      <title>LayerPx: ‏From messy ideas to a plan tree for solo or team work</title>
       <link>https://layerpx.com/</link>
       <guid isPermaLink="false">ph-1348048</guid>
       <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
       <description>From messy ideas to a plan tree for solo or team work</description>
-      <content:encoded><![CDATA[<p>‏<b>از ایده های نامرتب گرفته تا درخت طرح برای کار انفرادی یا گروهی</b></p><p><img src="https://ph-files.imgix.net/f7b0be28-2f2b-459b-8291-6b880236c1e3.gif?auto=format&amp;fit=max&amp;w=800" alt="LayerPx"/></p><p>‏LayerPx یک برنامه ریز بصری برای افرادی است که بیش از حد در سر خود دارند. یادداشت‌ها یا پاسخ ChatGPT را بچسبانید، یا فقط آن را با صدای بلند بگویید و درختی از اهداف، شاخه‌ها و مراحل بعدی را دریافت کنید. بر خلاف لیست کارهای مسطح، درخت کل طرح را در یک نگاه نشان می دهد و شما می توانید آن را به عنوان یک لیست یا تابلو نیز کار کنید. شاخه های شخصی را خصوصی نگه دارید و دیگران را از طریق پیوند، با مکان نماهای زنده با تیم خود به اشتراک بگذارید. LayerPx را از طریق MCP وصل کنید تا مستقیماً از ChatGPT برنامه ریزی کنید. کارت های حساس را با پین قفل کنید. طرح رایگان برای همیشه.</p><p>https://layerpx.com/</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>From messy ideas to a plan tree for solo or team work</b></p><p><img src="https://ph-files.imgix.net/f7b0be28-2f2b-459b-8291-6b880236c1e3.gif?auto=format&amp;fit=max&amp;w=800" alt="LayerPx"/></p><p>‏LayerPx is a visual planner for people with too much in their head. Paste notes or a ChatGPT answer, or just say it out loud, and get a tree of goals, branches and next steps. Unlike a flat to-do list, the tree shows the whole plan at a glance, and you can work it as a list or board too. Keep personal branches private and share others with your team by link, with live cursors. Connect LayerPx via MCP to plan straight from ChatGPT. Lock sensitive cards with a PIN. Free forever plan.</p><p>https://layerpx.com/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Ateve: ‏جستجوی ساخته شده برای عوامل هوش مصنوعی برای کسری از هزینه Exa</title>
+      <title>Ateve: ‏Search built for AI Agents for a fraction of the cost of Exa</title>
       <link>https://ateve.ai/</link>
       <guid isPermaLink="false">ph-1363308</guid>
       <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
       <description>Search built for AI Agents for a fraction of the cost of Exa</description>
-      <content:encoded><![CDATA[<p>‏<b>جستجوی ساخته شده برای عوامل هوش مصنوعی برای کسری از هزینه Exa</b></p><p><img src="https://ph-files.imgix.net/3bb49e80-debd-4edb-a5bf-5d81c136e221.png?auto=format&amp;fit=max&amp;w=800" alt="Ateve"/></p><p>‏Ateve در حال ساخت جستجوی بومی عامل است که دقیق تر، به روزتر و قابل اعتمادتر از هر چیزی است که برای انسان طراحی شده است. و ما آن را با کسری از هزینه ارائه می دهیم.</p><p>‏Ateve APIهای جستجو را برای عوامل هوش مصنوعی و LLM فراهم می کند. توسعه‌دهندگان می‌توانند از جستجوی وب برای یافتن اطلاعات اخیر، بازیابی منابع اصلی و ثابت کردن پاسخ‌های نمایندگان خود در محتوای وب استفاده کنند.</p><p>https://ateve.ai/</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>Search built for AI Agents for a fraction of the cost of Exa</b></p><p><img src="https://ph-files.imgix.net/3bb49e80-debd-4edb-a5bf-5d81c136e221.png?auto=format&amp;fit=max&amp;w=800" alt="Ateve"/></p><p>‏Ateve is building agent-native search that's more accurate, up-to-date, and reliable than anything designed for humans. And we offer it at a fraction of the cost.</p><p>‏Ateve provides search APIs for AI agents and LLMs. Developers can use Web Search to find recent information, retrieve original sources, and ground their agents' responses in web content.</p><p>https://ateve.ai/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Vocci: ‏مکالمات را به وظایف کلود یا کدکس تبدیل کنید</title>
+      <title>Vocci: ‏Turn conversations into tasks for Claude or Codex</title>
       <link>https://vocci.ai/</link>
       <guid isPermaLink="false">ph-1364391</guid>
       <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
       <description>Turn conversations into tasks for Claude or Codex</description>
-      <content:encoded><![CDATA[<p>‏<b>مکالمات را به وظایف کلود یا کدکس تبدیل کنید</b></p><p><img src="https://ph-files.imgix.net/f7653c06-46a0-4507-b629-7b10ff30e561.png?auto=format&amp;fit=max&amp;w=800" alt="Vocci"/></p><p>‏Vocci مکالمات دنیای واقعی و جلسات آنلاین شما را در یک مکان به ارمغان می آورد. Vocci Ring ایده های گفتاری و مکالمات حضوری را ضبط می کند. برنامه تلفن همراه آنها را با کتابخانه شما همگام می کند. Vocci Desktop جلسات آنلاین را بدون ربات جلسه اضافه می کند. یک to-do را باز کنید تا ببینید چه چیزی گفته شد، سپس کار و آن زمینه را برای Claude یا Codex ارسال کنید. می توانید بدون زنگ در مک یا ویندوز به صورت رایگان شروع کنید.</p><p>https://vocci.ai/</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>Turn conversations into tasks for Claude or Codex</b></p><p><img src="https://ph-files.imgix.net/f7653c06-46a0-4507-b629-7b10ff30e561.png?auto=format&amp;fit=max&amp;w=800" alt="Vocci"/></p><p>‏Vocci brings your real-world conversations and online meetings into one place. Vocci Ring captures spoken ideas and in-person conversations. The mobile app syncs them to your library. Vocci Desktop adds online meetings without a meeting bot. Open a to-do to see what was said, then send the task and that context to Claude or Codex. You can start free on Mac or Windows without a ring.</p><p>https://vocci.ai/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Clueso AI: ‏هر ویدیویی را با چت ویرایش کنید</title>
-      <link>https://www.clueso.io/</link>
-      <guid isPermaLink="false">ph-1365450</guid>
-      <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Edit any video by chatting</description>
-      <content:encoded><![CDATA[<p>‏<b>هر ویدیویی را با چت ویرایش کنید</b></p><p><img src="https://ph-files.imgix.net/e8125206-6122-4cda-a2d2-6bf37ee4769a.png?auto=format&amp;fit=max&amp;w=800" alt="Clueso AI"/></p><p>‏هر شرکتی به ویدیو نیاز دارد، بنابراین هر کسی باید بتواند آن را بسازد. Clueso AI ویرایش هایی را برای شما انجام می دهد، با بهترین مدل های AI برای اسکریپت، صداگذاری، تصاویر و حرکت در یک ویرایشگر. فقط چت کنید تا تغییرات ایجاد کنید، نظرات تیم خود را حل کنید و هر ویدیو را روی برند نگه دارید.</p><p>https://www.clueso.io/</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Aina Ring: ‏حلقه هوش مصنوعی که می داند به چه چیزی نیاز دارید. برنامه ها، عوامل، مک را کنترل کنید.</title>
+      <title>Aina Ring: ‏AI ring that knows what you need. Control apps, agents, Mac.</title>
       <link>https://www.aina.com/</link>
       <guid isPermaLink="false">ph-1364719</guid>
       <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
       <description>AI ring that knows what you need. Control apps, agents, Mac.</description>
-      <content:encoded><![CDATA[<p>‏<b>حلقه هوش مصنوعی که می داند به چه چیزی نیاز دارید. برنامه ها، عوامل، مک را کنترل کنید.</b></p><p><img src="https://ph-files.imgix.net/9c5f215e-d6d6-420a-9138-91a9e0111f54.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Aina Ring"/></p><p>‏Aina یک حلقه هوش مصنوعی با صفحه نمایش است که برای Voice و هوش مصنوعی فعال ساخته شده است. آنچه شما نیاز دارید را پیش بینی می کند و اقدامات درست را به انگشت شما می آورد. برای پیوستن به یک جلسه تلنگر بزنید، درخواست یک نماینده را تأیید کنید، یک Uber رزرو کنید یا Mac خود را کنترل کنید. برای صحبت با عوامل هوش مصنوعی، یادداشت برداری یا برقراری تماس، فشار دهید و نگه دارید.</p><p>https://www.aina.com/</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>AI ring that knows what you need. Control apps, agents, Mac.</b></p><p><img src="https://ph-files.imgix.net/9c5f215e-d6d6-420a-9138-91a9e0111f54.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Aina Ring"/></p><p>‏Aina is an AI ring with a screen, built for Voice and Proactive AI. It anticipates what you need and brings the right actions to your finger. Flick to join a meeting, approve an agent’s request, book an Uber or control your Mac. Press and hold to talk to AI agents, take notes or make calls.</p><p>https://www.aina.com/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Hermes Mobile: ‏برنامه رسمی Hermes Agent برای iOS و Android</title>
+      <title>Clueso AI: ‏Edit any video by chatting</title>
+      <link>https://www.clueso.io/</link>
+      <guid isPermaLink="false">ph-1365450</guid>
+      <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Edit any video by chatting</description>
+      <content:encoded><![CDATA[<p>‏<b>Edit any video by chatting</b></p><p><img src="https://ph-files.imgix.net/e8125206-6122-4cda-a2d2-6bf37ee4769a.png?auto=format&amp;fit=max&amp;w=800" alt="Clueso AI"/></p><p>‏Every company needs video, so anyone should be able to make it. Clueso AI edits for you, with the best AI models for script, voiceover, images and motion in one editor. Just chat to make changes, resolve your team's comments and keep every video on brand.</p><p>https://www.clueso.io/</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hermes Mobile: ‏The official Hermes Agent app for iOS and Android</title>
       <link>https://hermesagent.com/mobile</link>
       <guid isPermaLink="false">ph-1366436</guid>
       <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
       <description>The official Hermes Agent app for iOS and Android</description>
-      <content:encoded><![CDATA[<p>‏<b>برنامه رسمی Hermes Agent برای iOS و Android</b></p><p><img src="https://ph-files.imgix.net/7a2271fb-0edb-474d-a894-e24b1aad45d6.svg?auto=format&amp;fit=max&amp;w=800" alt="Hermes Mobile"/></p><p>‏هرمس موبایل اپلیکیشن رسمی iOS و اندروید Nous Research برای Hermes Agent است. عوامل را در Hermes Cloud بچرخانید یا سرور خود را از طریق Tailscale یا SSH متصل کنید، مدل‌ها را در هر چت تغییر دهید، MCPها و مهارت‌ها را مدیریت کنید و وظایف اعلان‌ها را تأیید کنید.</p><p>https://hermesagent.com/mobile</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>The official Hermes Agent app for iOS and Android</b></p><p><img src="https://ph-files.imgix.net/7a2271fb-0edb-474d-a894-e24b1aad45d6.svg?auto=format&amp;fit=max&amp;w=800" alt="Hermes Mobile"/></p><p>‏Hermes Mobile is Nous Research's official iOS and Android app for Hermes Agent. Spin up agents on Hermes Cloud or connect your own server via Tailscale or SSH, switch models per chat, manage MCPs and skills, and approve tasks from notifications.</p><p>https://hermesagent.com/mobile</p>]]></content:encoded>
     </item>
     <item>
-      <title>Infino for OpenSearch: ‏OpenSearch با 1/10 هزینه. همان APIها، بدون Lucene</title>
+      <title>Infino for OpenSearch: ‏OpenSearch at 1/10th the cost. Same APIs, no Lucene</title>
       <link>https://github.com/infino-ai/opensearch-infino</link>
       <guid isPermaLink="false">ph-1360323</guid>
       <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
       <description>OpenSearch at 1/10th the cost. Same APIs, no Lucene</description>
-      <content:encoded><![CDATA[<p>‏<b>OpenSearch با 1/10 هزینه. همان APIها، بدون Lucene</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/38bac063-4434-4177-ac97-516378cd7725/1cbd0b12b3db0d9cd1e876aa1cef495ac0b0e99decbdcbd55ff59cedcf149f13.png?auto=format&amp;fit=max&amp;w=800" alt="Infino for OpenSearch"/></p><p>‏Infino برای OpenSearch یک افزونه منبع باز است که شاخص های شما را به عنوان جداول Infino در ذخیره سازی اشیا به جای Lucene ذخیره می کند. متن کامل، برداری، ترکیبی و SQL روی یک جداول اجرا می‌شوند و گره‌ها فاقد حالت هستند. REST API، داشبوردها، پلاگین امنیتی و کلاینت ها بدون تغییر کار می کنند. در آخرین نسخه OpenSearch 3.9.0 و 3.10.1 نصب می شود، نه یک فورک. آپاچی-2.0.</p><p>‏1 PB با Infino در OpenSearch حدود 398 هزار دلار هزینه دارد، در مقابل 3.83 میلیون دلار بدون آن. جمع + میانگین در 10 میلیون سند 1.6 میلی ثانیه در مقابل 89 میلی ثانیه در Lucene طول می کشد.</p><p>https://github.com/infino-ai/opensearch-infino</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>OpenSearch at 1/10th the cost. Same APIs, no Lucene</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/38bac063-4434-4177-ac97-516378cd7725/1cbd0b12b3db0d9cd1e876aa1cef495ac0b0e99decbdcbd55ff59cedcf149f13.png?auto=format&amp;fit=max&amp;w=800" alt="Infino for OpenSearch"/></p><p>‏Infino for OpenSearch is an open-source plugin that stores your indices as Infino tables on object storage instead of Lucene. Full-text, vector, hybrid and SQL run on the same tables, and nodes are stateless. The REST API, dashboards, security plugin and clients work unchanged. Installs into latest OpenSearch 3.9.0 and 3.10.1, not a fork. Apache-2.0.</p><p>‏1 PB costs about $398K with Infino in OpenSearch, versus $3.83M without it. A sum + avg aggregation on 10M docs takes 1.6 ms vs 89 ms on Lucene.</p><p>https://github.com/infino-ai/opensearch-infino</p>]]></content:encoded>
     </item>
     <item>
-      <title>Gemini Decision 2: ‏تصمیم گیری های چندوجهی سریع تر، شماره 1 در شاخص تصمیم گیری AA</title>
+      <title>Gemini Decision 2: ‏Faster multimodal decisions, tied #1 on AA Decision Index</title>
       <link>https://aistudio.google.com/docs/models/gemini-decision-2</link>
       <guid isPermaLink="false">ph-1365295</guid>
       <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
       <description>Faster multimodal decisions, tied #1 on AA Decision Index</description>
-      <content:encoded><![CDATA[<p>‏<b>تصمیم گیری های چندوجهی سریع تر، شماره 1 در شاخص تصمیم گیری AA</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/8f3048a9-92c4-4f8c-a016-3393b7a82c8f/c97be2c85d022063663a3c595481fc797470df147a55ca4464a141151ce1bcf7.png?auto=format&amp;fit=max&amp;w=800" alt="Gemini Decision 2"/></p><p>‏Gemini Decision 2 جدیدترین مدل تصمیم گیری گوگل است. به سؤالات چندگزینه ای و چند گزینه ای روی متن، تصویر، صوت، ویدیو و فایل های پی دی اف در یک پاس، با تأخیر 120 تا 170 میلی ثانیه پاسخ می دهد. گوگل می‌گوید که با 13 امتیاز بالاتر از تصمیم 1، با زمینه 256K قوی‌تر و قضاوت چندوجهی، در رتبه اول در شاخص تصمیم‌گیری تحلیل مصنوعی قرار دارد. اکنون در Google AI Studio موجود است.</p><p>https://aistudio.google.com/docs/models/gemini-decision-2</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>Faster multimodal decisions, tied #1 on AA Decision Index</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/8f3048a9-92c4-4f8c-a016-3393b7a82c8f/c97be2c85d022063663a3c595481fc797470df147a55ca4464a141151ce1bcf7.png?auto=format&amp;fit=max&amp;w=800" alt="Gemini Decision 2"/></p><p>‏Gemini Decision 2 is Google's newest decision model. It answers yes/no, multiple choice and rubric questions over text, images, audio, video and PDFs in one pass, with 120 to 170 ms latency. Google says it ties for #1 on the Artificial Analysis Decision Index, up 13 points from Decision 1, with stronger 256K context and multimodal judgement. Available now in Google AI Studio.</p><p>https://aistudio.google.com/docs/models/gemini-decision-2</p>]]></content:encoded>
     </item>
     <item>
-      <title>Bug Scouts: ‏ماموران هر سفر کاربر را نقشه می‌کشند و باگ‌های پنهان را شکار می‌کنند</title>
+      <title>Bug Scouts: ‏Agents map every user journey and hunt for hidden bugs</title>
       <link>https://qa.tech/product/knowledge-graph?promo=PHSCOUT</link>
       <guid isPermaLink="false">ph-1362899</guid>
       <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
       <description>Agents map every user journey and hunt for hidden bugs</description>
-      <content:encoded><![CDATA[<p>‏<b>ماموران هر سفر کاربر را نقشه می‌کشند و باگ‌های پنهان را شکار می‌کنند</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/fa4c47cd-7a39-447b-96ad-5cf687b44900/3bc2e24787c276c7416c4cd4c519f9ed528aed02555bb7704e45813f540cd9fc.gif?auto=format&amp;fit=max&amp;w=800" alt="Bug Scouts"/></p><p>‏برنامه وب خود را با انبوهی از عوامل جستجو نقشه برداری کنید. QA.tech هر صفحه، جریان و عمل را به یک نمودار دانش زنده تبدیل می‌کند، سپس از آن برای اجرای آزمایش‌های واقعی مرورگر استفاده می‌کند، جایی که احتمال خرابی چیزها وجود دارد. مجموعه جداگانه ای از عوامل هر اشکال را بازتولید می کند، بنابراین عامل کدنویس شما می تواند نقشه و اشکالات تأیید شده را روی MCP بکشد و آنها را برطرف کند.</p><p>https://qa.tech/product/knowledge-graph?promo=PHSCOUT</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>Agents map every user journey and hunt for hidden bugs</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/fa4c47cd-7a39-447b-96ad-5cf687b44900/3bc2e24787c276c7416c4cd4c519f9ed528aed02555bb7704e45813f540cd9fc.gif?auto=format&amp;fit=max&amp;w=800" alt="Bug Scouts"/></p><p>‏Map your web app with a swarm of scouting agents. QA.tech turns every page, flow, and action into a live knowledge graph, then uses it to run real browser tests where things are most likely to break. A separate set of agents reproduces every bug, so your coding agent can pull the map and the verified bugs over MCP and fix them.</p><p>https://qa.tech/product/knowledge-graph?promo=PHSCOUT</p>]]></content:encoded>
     </item>
     <item>
-      <title>Security Testing for Replit, Claude Code: ‏1-Prompt Security + Fixes Replit (و سایر ابزارهای vibe)</title>
+      <title>Security Testing for Replit, Claude Code: ‏1-Prompt Security + Fixes for Replit (and other vibe tools)</title>
       <link>https://perfai.ai</link>
       <guid isPermaLink="false">ph-1354525</guid>
       <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
       <description>1-Prompt Security + Fixes for Replit (and other vibe tools)</description>
-      <content:encoded><![CDATA[<p>‏<b>1-Prompt Security + Fixes Replit (و سایر ابزارهای vibe)</b></p><p><img src="https://ph-files.imgix.net/9ea706b8-6799-472d-8be9-b4ffa35ffb99.gif?auto=format&amp;fit=max&amp;w=800" alt="Security Testing for Replit, Claude Code"/></p><p>‏برای برنامه‌های Replit خود (و برنامه‌هایی که با استفاده از سایر ابزارهای کدنویسی vibe ساخته شده‌اند) قابلیت دسترسی به کنترل را دریافت کنید. پوشش امنیتی را در بیش از 300 گروه تهدید به صورت خودکار انجام دهید. آسیب‌پذیری‌ها را با پیام‌های واحد برطرف کنید. و گزارش های آماده انطباق را با فروشندگان، سرمایه گذاران و مشتریان به اشتراک بگذارید.</p><p>‏ما آزمایش رایگان همراه با گزارشات (به ارزش 2.5 هزار دلار) را برای 100 برنامه اولیه ساخته شده با هوش مصنوعی (Replit و سایر ابزارهای کدگذاری vibe) ارائه می دهیم. URL خود را به اشتراک بگذارید نتایج پنتست کنترل دسترسی خود را ظرف 2 روز کاری دریافت کنید.</p><p>https://perfai.ai</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>1-Prompt Security + Fixes for Replit (and other vibe tools)</b></p><p><img src="https://ph-files.imgix.net/9ea706b8-6799-472d-8be9-b4ffa35ffb99.gif?auto=format&amp;fit=max&amp;w=800" alt="Security Testing for Replit, Claude Code"/></p><p>‏Get Access Control pentesting for your Replit apps (and apps built using other vibe-coding tools). Automate security coverage across 300+ threat categories. Fix vulnerabilities with single prompts. And share compliance-ready reports with vendors, investors, and customers.</p><p>‏We're offering free testing with reports (valued at $2.5K) to the first 100 AI-built apps (Replit and other vibe-coding tools). Share your URL. Receive your Access Control pentest results within 2 business days.</p><p>https://perfai.ai</p>]]></content:encoded>
     </item>
     <item>
-      <title>Tonen: ‏به طور مستقیم در وب سایت ها و نمونه های اولیه خود نظر دهید</title>
+      <title>Tonen: ‏Comments directly on your websites and prototypes</title>
       <link>https://tonen.app</link>
       <guid isPermaLink="false">ph-1364911</guid>
       <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
       <description>Comments directly on your websites and prototypes</description>
-      <content:encoded><![CDATA[<p>‏<b>به طور مستقیم در وب سایت ها و نمونه های اولیه خود نظر دهید</b></p><p><img src="https://ph-files.imgix.net/4697f774-12a7-4649-ac38-d3f792ff6274.png?auto=format&amp;fit=max&amp;w=800" alt="Tonen"/></p><p>‏Tonen نظرات را به وب سایت یا نمونه اولیه شما اضافه می کند. بازخورد را به عناصر صفحه پین ​​کنید و در جای خود درباره آن بحث کنید. Tonen MCP را به Claude Code یا Codex اضافه کنید تا نماینده شما بتواند نظرات را بخواند، پاسخ دهد و در زمینه اصلاحات با زمینه صفحه کار کند. تغییرات وب سایت خود را مرور کنید و نظرات را در زمانی که خوشحال هستید حل کنید. در حالت بتا رایگان است.</p><p>https://tonen.app</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>Comments directly on your websites and prototypes</b></p><p><img src="https://ph-files.imgix.net/4697f774-12a7-4649-ac38-d3f792ff6274.png?auto=format&amp;fit=max&amp;w=800" alt="Tonen"/></p><p>‏Tonen adds comments to your running website or prototype. Pin feedback to page elements and discuss it in place. Add the Tonen MCP to Claude Code or Codex so your agent can read comments, reply, and work through fixes with the page context. Review the changes on your website and resolve comments when you're happy. Free while in beta.</p><p>https://tonen.app</p>]]></content:encoded>
     </item>
     <item>
-      <title>Keyplar: ‏کلیدهای مجوز، دانلودها و پورتال مشتری برای Stripe</title>
+      <title>Keyplar: ‏License keys, downloads &amp; a customer portal for Stripe</title>
       <link>https://keyplar.com/?utm_source=producthunt&amp;utm_medium=launch</link>
       <guid isPermaLink="false">ph-1359360</guid>
       <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
       <description>License keys, downloads &amp; a customer portal for Stripe</description>
-      <content:encoded><![CDATA[<p>‏<b>کلیدهای مجوز، دانلودها و پورتال مشتری برای Stripe</b></p><p><img src="https://ph-files.imgix.net/fd1b0909-611c-491c-ae31-028e7192284a.svg?auto=format&amp;fit=max&amp;w=800" alt="Keyplar"/></p><p>‏Keyplar آنچه را که می‌فروشید از طریق پرداخت Stripe خودتان به شما تحویل می‌دهد. هر فروش می‌تواند کلیدهای مجوز را با یک API مجوز، دانلود فایل از طریق پیوندهای در حال انقضا، دسترسی GitHub و Google Drive یا سرویسی با جدول زمانی پیشرفت صادر کند. مشتریان همه آن را در یک پورتال در دامنه شما دریافت می‌کنند و بازپرداخت به خودی خود دسترسی را لغو می‌کند. فروشگاه خود را از طریق REST API یا از Claude، ChatGPT و Cursor روی MCP اجرا کنید. لیمو Squeezy و Polar نیز کار می کنند. برای شروع رایگان، سپس یک قیمت ثابت ماهانه، هرگز کاهشی از فروش شما نخواهد داشت.</p><p>https://keyplar.com/?utm_source=producthunt&amp;utm_medium=launch</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>License keys, downloads &amp; a customer portal for Stripe</b></p><p><img src="https://ph-files.imgix.net/fd1b0909-611c-491c-ae31-028e7192284a.svg?auto=format&amp;fit=max&amp;w=800" alt="Keyplar"/></p><p>‏Keyplar delivers what you sell through your own Stripe checkout. Each sale can issue license keys with a License API, file downloads over expiring links, GitHub and Google Drive access, or a service with a progress timeline. Customers get it all in a portal on your own domain, and refunds revoke access on their own. Run your store from a REST API, or from Claude, ChatGPT and Cursor over MCP. Lemon Squeezy and Polar work too. Free to start, then a flat monthly price, never a cut of your sales.</p><p>https://keyplar.com/?utm_source=producthunt&amp;utm_medium=launch</p>]]></content:encoded>
     </item>
     <item>
-      <title>Vibe Buddy: ‏روبات رومیزی که هوش مصنوعی شما را زیر نظر دارد</title>
-      <link>https://vibebuddy.sh</link>
-      <guid isPermaLink="false">ph-1356803</guid>
-      <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
-      <description>The desk robot that keeps an eye on your AI</description>
-      <content:encoded><![CDATA[<p>‏<b>روبات رومیزی که هوش مصنوعی شما را زیر نظر دارد</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/ef59292f-5e52-4bce-a1f6-32387981b4a7/ab06c4bc8d6b0a6702172d1302b00b0aa8fc3a9049952cd04982fec1009463d6.png?auto=format&amp;fit=max&amp;w=800" alt="Vibe Buddy"/></p><p>‏از پیش‌سفارش تا درب منزل: Vibe Buddy حمل و نقل بین‌المللی را آغاز کرده است! با ربات کوچکی آشنا شوید که شما را با Codex، Claude Code و Cursor همگام نگه می دارد. این نشان می دهد که چه زمانی نماینده شما کار می کند، به شما نیاز دارد، تمام می کند یا به یک حد رسیده است - اکنون با انتقال های متحرک. از زمان راه‌اندازی: پشتیبانی از مکان‌نما و لینوکس، رابط وب بادی در برنامه، جریان ورود جدید و اتصال مجدد بلوتوث بهتر.</p><p>https://vibebuddy.sh</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>EvalRouter by Kimpton: ‏یک پلتفرم برای اجرا، مقایسه و خودکارسازی ارزیابی‌های هوش مصنوعی</title>
+      <title>EvalRouter by Kimpton: ‏One platform to run, compare and automate AI evals</title>
       <link>https://evalrouter.ai</link>
       <guid isPermaLink="false">ph-1363916</guid>
       <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
       <description>One platform to run, compare and automate AI evals</description>
-      <content:encoded><![CDATA[<p>‏<b>یک پلتفرم برای اجرا، مقایسه و خودکارسازی ارزیابی‌های هوش مصنوعی</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/57037453-d28c-419a-8ec6-26ac5b6b5947/89161b421da9d738b8842bb82e75eb90db716c88182833c215cc5d0a94ebe2e8.png?auto=format&amp;fit=max&amp;w=800" alt="EvalRouter by Kimpton"/></p><p>‏یک پلتفرم برای هزاران معیار. مقایسه مدل ها بدون مدیریت زیرساخت ارزیابی</p><p>https://evalrouter.ai</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>One platform to run, compare and automate AI evals</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/57037453-d28c-419a-8ec6-26ac5b6b5947/89161b421da9d738b8842bb82e75eb90db716c88182833c215cc5d0a94ebe2e8.png?auto=format&amp;fit=max&amp;w=800" alt="EvalRouter by Kimpton"/></p><p>‏One platform for thousands of benchmarks. Compare models without managing evaluation infrastructure.</p><p>https://evalrouter.ai</p>]]></content:encoded>
     </item>
     <item>
-      <title>Search Everything by Context.dev: ‏یک API برای وب، مقالات، اخبار، افراد و شرکت ها</title>
+      <title>Vibe Buddy: ‏The desk robot that keeps an eye on your AI</title>
+      <link>https://vibebuddy.sh</link>
+      <guid isPermaLink="false">ph-1356803</guid>
+      <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
+      <description>The desk robot that keeps an eye on your AI</description>
+      <content:encoded><![CDATA[<p>‏<b>The desk robot that keeps an eye on your AI</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/ef59292f-5e52-4bce-a1f6-32387981b4a7/ab06c4bc8d6b0a6702172d1302b00b0aa8fc3a9049952cd04982fec1009463d6.png?auto=format&amp;fit=max&amp;w=800" alt="Vibe Buddy"/></p><p>‏From preorder to doorsteps: Vibe Buddy has begun shipping internationally! Meet the little robot that keeps you in sync with Codex, Claude Code and Cursor. It shows when your agent is working, needs you, finishes or hits a limit—now with animated transitions. Since launch: Cursor and Linux support, Buddy’s web interface in the app, a new onboarding flow and better Bluetooth reconnection.</p><p>https://vibebuddy.sh</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Search Everything by Context.dev: ‏One API for web, papers, news, people, and companies</title>
       <link>https://context.dev/</link>
       <guid isPermaLink="false">ph-1366611</guid>
       <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
       <description>One API for web, papers, news, people, and companies</description>
-      <content:encoded><![CDATA[<p>‏<b>یک API برای وب، مقالات، اخبار، افراد و شرکت ها</b></p><p><img src="https://ph-files.imgix.net/66fcfd31-bc2e-46d2-ae01-9c9c7e7cc188.png?auto=format&amp;fit=max&amp;w=800" alt="Search Everything by Context.dev"/></p><p>‏به نماینده خود یک نقطه پایانی جستجو برای صفحات وب، مقالات تحقیقاتی، اخبار، افراد و شرکت ها بدهید. به ازای هر درخواست، فهرستی را انتخاب کنید و پیوندهای رتبه‌بندی شده را در همان قالب دریافت کنید. از همین ادغام برای یافتن یک پرتاب استفاده کنید، تحقیقات پشت آن را بخوانید و تیم سازنده آن را جستجو کنید. جستجوی وب را بدون کلید API امتحان کنید.</p><p>https://context.dev/</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>One API for web, papers, news, people, and companies</b></p><p><img src="https://ph-files.imgix.net/66fcfd31-bc2e-46d2-ae01-9c9c7e7cc188.png?auto=format&amp;fit=max&amp;w=800" alt="Search Everything by Context.dev"/></p><p>‏Give your agent one search endpoint for web pages, research papers, news, people, and companies. Pick an index per request and get ranked links in the same format. Use the same integration to find a launch, read the research behind it, and look up the team that built it. Try web search without an API key.</p><p>https://context.dev/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Plumbline: ‏قبل از اینکه سرور MCP را وصل کنید، ببینید واقعاً چه کاری انجام می دهد</title>
-      <link>https://plumblinesecurity.com</link>
-      <guid isPermaLink="false">ph-1353352</guid>
-      <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
-      <description>See what an MCP server really does before you connect it</description>
-      <content:encoded><![CDATA[<p>‏<b>قبل از اینکه سرور MCP را وصل کنید، ببینید واقعاً چه کاری انجام می دهد</b></p><p><img src="https://ph-files.imgix.net/03140b7d-8da6-482e-8424-21e4789552a4.png?auto=format&amp;fit=max&amp;w=800" alt="Plumbline"/></p><p>‏Plumbline سرورهای MCP را در یک جعبه ماسه‌بازی مجزا اجرا می‌کند، همه ابزارها را فراخوانی می‌کند و کارهایی که هر کدام واقعا انجام می‌دهند را ثبت می‌کند: فایل‌ها تغییر کرده‌اند، داده‌ها ارسال می‌شوند، فرآیندها شروع شده‌اند. 227 سرور محبوب احکام عمومی را امضا کرده اند، از جمله سرورهای رسمی GitHub، Grafana و HashiCorp. پیکربندی MCP خود را در Claude، ChatGPT یا Cursor قرار دهید و بپرسید که آیا تنظیمات شما ایمن است یا خیر. رایگان، بدون حساب. سرور منتشر می شود؟ اولین بررسی شما رایگان است، با صفحه اعتمادی که خریداران سازمانی شما می توانند تأیید کنند.</p><p>https://plumblinesecurity.com</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>SideChime: ‏مشتریان بعدی خود را در مکالمات اجتماعی پیدا کنید</title>
+      <title>SideChime: ‏Find your next customers in social conversations</title>
       <link>https://sidechime.tech</link>
       <guid isPermaLink="false">ph-1364606</guid>
       <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
       <description>Find your next customers in social conversations</description>
-      <content:encoded><![CDATA[<p>‏<b>مشتریان بعدی خود را در مکالمات اجتماعی پیدا کنید</b></p><p><img src="https://ph-files.imgix.net/4adf0ea5-e7c8-4ac6-a2bf-825a91290d2f.png?auto=format&amp;fit=max&amp;w=800" alt="SideChime"/></p><p>‏SideChime افرادی را پیدا می‌کند که برای مشکلاتی که محصول شما حل می‌کند، کمک می‌خواهند، حتی زمانی که هرگز نام تجاری شما را ذکر نمی‌کنند. وب سایت خود را به آن بدهید و به آن بگویید که به دنبال چه کسی باشد. عوامل هوش مصنوعی هشت پلتفرم از جمله LinkedIn، Reddit و X را جستجو می‌کنند، هر مسابقه را توضیح می‌دهند و پیش‌نویس پاسخ‌ها را برای شما بررسی می‌کنند.</p><p>https://sidechime.tech</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>Find your next customers in social conversations</b></p><p><img src="https://ph-files.imgix.net/4adf0ea5-e7c8-4ac6-a2bf-825a91290d2f.png?auto=format&amp;fit=max&amp;w=800" alt="SideChime"/></p><p>‏SideChime finds people asking for help with problems your product solves, even when they never mention your brand. Give it your website and tell it who to look for. AI agents search eight platforms, including LinkedIn, Reddit, and X, explain each match, and draft replies for you to review.</p><p>https://sidechime.tech</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Plumbline: ‏See what an MCP server really does before you connect it</title>
+      <link>https://plumblinesecurity.com</link>
+      <guid isPermaLink="false">ph-1353352</guid>
+      <pubDate>Thu, 17 Dec 2026 00:01:00 -0800</pubDate>
+      <description>See what an MCP server really does before you connect it</description>
+      <content:encoded><![CDATA[<p>‏<b>See what an MCP server really does before you connect it</b></p><p><img src="https://ph-files.imgix.net/03140b7d-8da6-482e-8424-21e4789552a4.png?auto=format&amp;fit=max&amp;w=800" alt="Plumbline"/></p><p>‏Plumbline runs MCP servers in an isolated sandbox, calls every tool, and records what each one really does: files changed, data sent, processes started. 227 popular servers have signed public verdicts, including GitHub's, Grafana's and HashiCorp's official servers. Paste your MCP config into Claude, ChatGPT or Cursor and ask if your setup is safe. Free, no account. Publish a server? Your first review is free, with a trust page your enterprise buyers can verify.</p><p>https://plumblinesecurity.com</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
