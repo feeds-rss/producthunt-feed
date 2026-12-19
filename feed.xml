@@ -5,7 +5,7 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:05:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:52:54 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>polystatus.dev: ‏یک صفحه وضعیت رایگان برای سایت شما در چند ثانیه</title>
@@ -48,20 +48,20 @@
       <content:encoded><![CDATA[<p>‏<b>مدل صدای بلادرنگ متا با بیش از 200 صدای از پیش تعیین شده</b></p><p><img src="https://ph-files.imgix.net/1a722ed7-03af-40d6-86ca-8d70e0602a17.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Muse Realtime Voice"/></p><p>‏Muse Realtime Voice مدل گفتار به گفتار متا برای عوامل صوتی است که اکنون از طریق Meta Model API، LiveKit و Pipecat برای توسعه دهندگان باز است. در حالی که مکالمه ادامه دارد، کار سخت تری را به پشتیبان متن می سپارد و بیش از 200 صدای از پیش تعیین شده و بیش از 70 زبان آموزش دیده را ارائه می دهد. در تجزیه و تحلیل مصنوعی، امتیاز 87 را در شاخص گفتار به گفتار خود با 1.41 دلار در ساعت صدای ورودی کسب می کند.</p><p>https://research.meta.ai/blog/muse-realtime-voice</p>]]></content:encoded>
     </item>
     <item>
-      <title>DeepSeek-V4.1-Flash-1214: ‏مدل زمینه 1M با وزن باز با اجرای ابزار موازی</title>
-      <link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link>
-      <guid isPermaLink="false">ph-1361005</guid>
-      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Open-weight 1M-context model with parallel tool execution</description>
-      <content:encoded><![CDATA[<p>‏<b>مدل زمینه 1M با وزن باز با اجرای ابزار موازی</b></p><p><img src="https://ph-files.imgix.net/057085e8-9b5b-4e90-bf4c-1ab589838c3a.jpeg?auto=format&amp;fit=max&amp;w=800" alt="DeepSeek-V4.1-Flash-1214"/></p><p>‏DeepSeek-V4.1-Flash-1214 یک مدل وزن باز دارای مجوز MIT با یک پنجره زمینه 1M توکن و حداکثر خروجی \>=256K است که برای کدنویسی سریعتر و عوامل استفاده از رایانه ساخته شده است. فراخوانی موازی ابزار رفت و برگشت و زمان انتظار را بدون افزایش طول خروجی کاهش می دهد، Terminal-Bench 4.1 را به 61.1، OSWorld V2.1 را به 83.3، SWE-sweep را به 13.1 و THU-ResearchMath را به 65.7 می رساند. شامل encoding.py و Rust/Python deepseek-recipe toolkit. وزنه ها را روی صورت در آغوش بگیرید.</p><p>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</p>]]></content:encoded>
-    </item>
-    <item>
       <title>ElevenLabs Voice Changer v2: ‏صدای خود را عوض کنید اما احساسات و زمان خود را حفظ کنید</title>
       <link>https://elevenlabs.io/voice-changer</link>
       <guid isPermaLink="false">ph-1367277</guid>
       <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
       <description>Swap your voice but keep your emotion and timing</description>
       <content:encoded><![CDATA[<p>‏<b>صدای خود را عوض کنید اما احساسات و زمان خود را حفظ کنید</b></p><p><img src="https://ph-files.imgix.net/f7a186d7-a294-4d7e-a2f4-56e00477afab.jpeg?auto=format&amp;fit=max&amp;w=800" alt="ElevenLabs Voice Changer v2"/></p><p>‏یک خط ضبط کنید یا یک ملودی بخوانید، سپس آن را به صدای دیگری تبدیل کنید. Voice Changer v2 تحویل شما را حفظ می کند و به شما امکان می دهد لهجه، ملودی و آهنگ را کنترل کنید. در برنامه ElevenLabs و از طریق API کار می کند.</p><p>https://elevenlabs.io/voice-changer</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>DeepSeek-V4.1-Flash-1214: ‏مدل زمینه 1M با وزن باز با اجرای ابزار موازی</title>
+      <link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link>
+      <guid isPermaLink="false">ph-1361005</guid>
+      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Open-weight 1M-context model with parallel tool execution</description>
+      <content:encoded><![CDATA[<p>‏<b>مدل زمینه 1M با وزن باز با اجرای ابزار موازی</b></p><p><img src="https://ph-files.imgix.net/057085e8-9b5b-4e90-bf4c-1ab589838c3a.jpeg?auto=format&amp;fit=max&amp;w=800" alt="DeepSeek-V4.1-Flash-1214"/></p><p>‏DeepSeek-V4.1-Flash-1214 یک مدل وزن باز دارای مجوز MIT با یک پنجره زمینه 1M توکن و حداکثر خروجی \>=256K است که برای کدنویسی سریعتر و عوامل استفاده از رایانه ساخته شده است. فراخوانی موازی ابزار رفت و برگشت و زمان انتظار را بدون افزایش طول خروجی کاهش می دهد، Terminal-Bench 4.1 را به 61.1، OSWorld V2.1 را به 83.3، SWE-sweep را به 13.1 و THU-ResearchMath را به 65.7 می رساند. شامل encoding.py و Rust/Python deepseek-recipe toolkit. وزنه ها را روی صورت در آغوش بگیرید.</p><p>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</p>]]></content:encoded>
     </item>
     <item>
       <title>Perplexity for Engineering: ‏عامل کد نویسی که مدل های میانی را تغییر می دهد</title>
