@@ -5,119 +5,143 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:53:57 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:38:20 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>polystatus.dev: ‏یک صفحه وضعیت رایگان برای سایت شما در چند ثانیه</title>
-      <link>https://polystatus.dev</link>
-      <guid isPermaLink="false">ph-1363885</guid>
-      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>A free status page for your site in seconds</description>
-      <content:encoded><![CDATA[<p>‏<b>یک صفحه وضعیت رایگان برای سایت شما در چند ثانیه</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/3c6c46b6-76cc-4deb-8908-c170072963d4/f2f1de3c1c47dd668beaf21ce904cef2f9c3769c0f184f6030509e2023bfe349.png?auto=format&amp;fit=max&amp;w=800" alt="polystatus.dev"/></p><p>‏دامنه خود را وارد کنید تا یک صفحه وضعیت رایگان دریافت کنید. ما خدمات شما را پیدا می کنیم، با نام تجاری شما مطابقت می دهیم و زمان کار را بررسی می کنیم. صفحه خود را برای استفاده از دامنه خود ادعا کنید.</p><p>https://polystatus.dev</p>]]></content:encoded>
+      <title>Codetik: ‏برنامه های کوچک برای ایده های بزرگ</title>
+      <link>https://codetik.dev/</link>
+      <guid isPermaLink="false">ph-1306887</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Small apps for big ideas</description>
+      <content:encoded><![CDATA[<p>‏<b>برنامه های کوچک برای ایده های بزرگ</b></p><p><img src="https://ph-files.imgix.net/18c154a0-c743-4bfd-b917-0cbf1089020b.png?auto=format&amp;fit=max&amp;w=800" alt="Codetik"/></p><p>‏Codetik جایی است که بازی ها و برنامه های کوچک به محتوا تبدیل می شوند. یک ایده را توصیف کنید و یک عامل هوش مصنوعی آن را در عرض چند دقیقه می سازد. آن را منتشر کنید و یک فید هوشمند تیک شما را به افرادی که آن را دوست دارند نشان می دهد. بدون نصب، بدون فروشگاه برنامه، بدون کد، بدون بازاریابی.</p><p>https://codetik.dev/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Botato: ‏عامل هوش مصنوعی خود (Instinct، Hermes و غیره) را به جلسه بیاورید</title>
-      <link>https://bota.to</link>
-      <guid isPermaLink="false">ph-1303849</guid>
-      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Bring your AI agent (Instinct, Hermes etc) to the meeting</description>
-      <content:encoded><![CDATA[<p>‏<b>عامل هوش مصنوعی خود (Instinct، Hermes و غیره) را به جلسه بیاورید</b></p><p><img src="https://ph-files.imgix.net/6c45a949-1140-4cd3-8b49-0dedd99fe313.png?auto=format&amp;fit=max&amp;w=800" alt="Botato"/></p><p>‏Hermes، OpenClaw، Grok Bot یا عاملی را که قبلاً از آن استفاده می‌کنید در تماس‌های Google Meet و Teams بیاورید (به زودی زوم کنید). آن را با صدای بلند یا با [@name] (https://www.producthunt.com/@name) بپرسید. در چت، با صدای بلند یا در اشتراک صفحه نمایش پاسخ می دهد، هر زبانی را ترجمه می کند و پس از تماس یادداشت می فرستد.</p><p>https://bota.to</p>]]></content:encoded>
+      <title>NotchOne: ‏بریدگی مک شما، برای عوامل کدنویسی و ابزارهای روزمره</title>
+      <link>https://notchone.app</link>
+      <guid isPermaLink="false">ph-1362727</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Your Mac's notch, for coding agents and everyday tools</description>
+      <content:encoded><![CDATA[<p>‏<b>بریدگی مک شما، برای عوامل کدنویسی و ابزارهای روزمره</b></p><p><img src="https://ph-files.imgix.net/1de9adec-deaa-4fb7-895a-45726e05165e.png?auto=format&amp;fit=max&amp;w=800" alt="NotchOne"/></p><p>‏NotchOne بریدگی مک شما را به یک سطح کنترل تبدیل می کند. رایگان بدون محدودیت زمانی: موسیقی، فایل های دارای AirDrop، تاریخچه کلیپ بورد، آب و هوا، تایمر و Pomodoro. Pro عوامل برنامه نویسی شما را اضافه می کند: Claude Code، Codex، Cursor، Copilot CLI و موارد دیگر را مستقیماً تأیید کنید، هر جلسه را در یک نگاه ببینید و محدودیت های استفاده 5 ساعته و 7 روزه خود را دنبال کنید. بر روی مک ها بدون بریدگی نیز کار می کند. Pro 2.99 دلار در ماه یا 21 دلار مادام العمر است (قیمت راه اندازی تا 31 دسامبر)، با 7 روز آزمایشی Pro و بدون نیاز به کارت.</p><p>https://notchone.app</p>]]></content:encoded>
     </item>
     <item>
-      <title>Agentrail: ‏تجزیه و تحلیل، ارزیابی و دروازه برای کاربران عامل هوش مصنوعی</title>
-      <link>https://www.agentrail.co</link>
-      <guid isPermaLink="false">ph-1365425</guid>
-      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Analytics, Evals &amp; Gateway for AI Agent Users</description>
-      <content:encoded><![CDATA[<p>‏<b>تجزیه و تحلیل، ارزیابی و دروازه برای کاربران عامل هوش مصنوعی</b></p><p><img src="https://ph-files.imgix.net/77f51f68-e1c5-4fec-b855-d05714645cc2.png?auto=format&amp;fit=max&amp;w=800" alt="Agentrail"/></p><p>‏Agentrail پلتفرمی برای محصولاتی است که توسط عوامل هوش مصنوعی استفاده می شود. سفرهای زنده در سراسر وب، اسناد، API، CLI، MCP، WebMCP، A2A و ​​Poppy را ردیابی کنید، ارزیابی‌های جعبه ایمنی را در 9 مهار اجرا کنید و دسترسی زمان اجرا را با Actor Trust و Agent Gateway کنترل کنید. هسته منبع باز (Apache-2.0).</p><p>https://www.agentrail.co</p>]]></content:encoded>
+      <title>Aureum: ‏با ماهواره ها صحبت کنید ردیابی آنچه واقعاً روی زمین اتفاق می افتد.</title>
+      <link>https://aureum-eo.ai</link>
+      <guid isPermaLink="false">ph-1369872</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Talk to satellites. Track what’s really happening on Earth.</description>
+      <content:encoded><![CDATA[<p>‏<b>با ماهواره ها صحبت کنید ردیابی آنچه واقعاً روی زمین اتفاق می افتد.</b></p><p><img src="https://ph-files.imgix.net/7b9479ff-c9e9-471b-935e-bb921dd0a2e1.gif?auto=format&amp;fit=max&amp;w=800" alt="Aureum"/></p><p>‏هوش ماهواره‌ای Aureum به سؤالات شما در مورد آنچه واقعاً در مکان‌هایی که برای شما مهم است رخ می‌دهد پاسخ می‌دهد: بنادر، کارخانه‌ها، مراکز داده هوش مصنوعی و موارد دیگر. سایر هوش مصنوعی ها فقط اینترنت را می خوانند. نقشه‌های دیگر فقط داده‌های خام را روی تصاویر قدیمی سنجاق می‌کنند و شما را مجبور به حفاری می‌کنند.</p><p>https://aureum-eo.ai</p>]]></content:encoded>
     </item>
     <item>
-      <title>Helix GTM: ‏هر وظیفه GTM به عنوان یک ابزار هوش مصنوعی</title>
-      <link>https://gtmhelix.com/</link>
-      <guid isPermaLink="false">ph-1348128</guid>
-      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Each GTM task as an AI tool</description>
-      <content:encoded><![CDATA[<p>‏<b>هر وظیفه GTM به عنوان یک ابزار هوش مصنوعی</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/3e9f88a4-23e0-485f-8d43-f0b4b5e8edd3/da722c6d4e61f2d03be227da50a9f7c963d4f8dfcb45c8bec7b97f6ad64e69ba.png?auto=format&amp;fit=max&amp;w=800" alt="Helix GTM"/></p><p>‏برای بنیان‌گذاران، CMOها و CROها در شرکت‌های B2B در مرحله رشد: بازار را اندازه‌گیری کنید، موقعیت‌یابی را تیز کنید و بازپرداخت پولی را در داخل Claude، ChatGPT یا مرورگر خود آزمایش کنید. قوانین ثابت در کد: همان ورودی ها پاسخ یکسانی را می دهند. رایگان، بدون ورود به سیستم در وب.</p><p>https://gtmhelix.com/</p>]]></content:encoded>
+      <title>FolderKlick: ‏روی یک پنجره Finder کلیک کنید و محاوره ذخیره شما در آنجا پرش می کند</title>
+      <link>https://benwie.ch/klick</link>
+      <guid isPermaLink="false">ph-1368090</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Click a Finder window and your save dialog jumps there</description>
+      <content:encoded><![CDATA[<p>‏<b>روی یک پنجره Finder کلیک کنید و محاوره ذخیره شما در آنجا پرش می کند</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/dae61ec3-0450-40e3-a141-5474d27a01ad/096bbf506475c2652c1c940fac067ec601ef487d27822fa9a98ecdb173b8da04.webp?auto=format&amp;fit=max&amp;w=800" alt="FolderKlick"/></p><p>‏مکالمه های باز و ذخیره مک همیشه از جای دیگری شروع می شوند، حتی زمانی که پوشه مورد نظر شما از قبل در Finder باز است. FolderKlick رفع می کند که: روی هر پنجره Finder کلیک کنید و گفتگو مستقیماً به آن می پرد. یک نوار پوشه در زیر هر دیالوگ، پوشه‌های باز و موارد دلخواه شما را نگه می‌دارد، روی زیرپوشه‌ها کلیک راست کنید، ساعت پوشه‌های اخیر را از هر برنامه نشان می‌دهد، و ⌃⌥O همه این کارها را از صفحه‌کلید انجام می‌دهد. رایگان و بومی برای macOS 15+، بدون حساب و بدون ردیابی.</p><p>https://benwie.ch/klick</p>]]></content:encoded>
     </item>
     <item>
-      <title>Muse Realtime Voice: ‏مدل صدای بلادرنگ متا با بیش از 200 صدای از پیش تعیین شده</title>
-      <link>https://research.meta.ai/blog/muse-realtime-voice</link>
-      <guid isPermaLink="false">ph-1367900</guid>
-      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Meta's real-time voice model with 200+ preset voices</description>
-      <content:encoded><![CDATA[<p>‏<b>مدل صدای بلادرنگ متا با بیش از 200 صدای از پیش تعیین شده</b></p><p><img src="https://ph-files.imgix.net/1a722ed7-03af-40d6-86ca-8d70e0602a17.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Muse Realtime Voice"/></p><p>‏Muse Realtime Voice مدل گفتار به گفتار متا برای عوامل صوتی است که اکنون از طریق Meta Model API، LiveKit و Pipecat برای توسعه دهندگان باز است. در حالی که مکالمه ادامه دارد، کار سخت تری را به پشتیبان متن می سپارد و بیش از 200 صدای از پیش تعیین شده و بیش از 70 زبان آموزش دیده را ارائه می دهد. در تجزیه و تحلیل مصنوعی، امتیاز 87 را در شاخص گفتار به گفتار خود با 1.41 دلار در ساعت صدای ورودی کسب می کند.</p><p>https://research.meta.ai/blog/muse-realtime-voice</p>]]></content:encoded>
+      <title>Awake: ‏مک خود را در صورت نیاز بیدار نگه دارید</title>
+      <link>https://awake.dawidw.pl</link>
+      <guid isPermaLink="false">ph-1363173</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Keep your Mac awake when you need it</description>
+      <content:encoded><![CDATA[<p>‏<b>مک خود را در صورت نیاز بیدار نگه دارید</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/85b361f8-462f-4cb3-9f20-a49e7ae03e88/1928520c5555ea4f7ad21891c4817cce3fbb8247633925663e92e17f1db3299c.png?auto=format&amp;fit=max&amp;w=800" alt="Awake"/></p><p>‏یک برنامه نوار منوی بومی کوچک که مک شما را هنگام درخواست بیدار نگه می دارد.</p><p>‏آن را روشن بگذارید، یک تایمر غروب خورشید تنظیم کنید، زمانی از روز را انتخاب کنید، یا تا زمانی که برنامه انتخابی خارج شود، بیدار بمانید. شروع ورود به سیستم اختیاری، شمارش معکوس نوار منو، خواب نمایشگر و خاموش کردن باتری.</p><p>‏Swift بومی و SwiftUI برای macOS 13 یا جدیدتر. یک بار خرید 5 دلاری.</p><p>https://awake.dawidw.pl</p>]]></content:encoded>
     </item>
     <item>
-      <title>ElevenLabs Voice Changer v2: ‏صدای خود را عوض کنید اما احساسات و زمان خود را حفظ کنید</title>
-      <link>https://elevenlabs.io/voice-changer</link>
-      <guid isPermaLink="false">ph-1367277</guid>
-      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Swap your voice but keep your emotion and timing</description>
-      <content:encoded><![CDATA[<p>‏<b>صدای خود را عوض کنید اما احساسات و زمان خود را حفظ کنید</b></p><p><img src="https://ph-files.imgix.net/f7a186d7-a294-4d7e-a2f4-56e00477afab.jpeg?auto=format&amp;fit=max&amp;w=800" alt="ElevenLabs Voice Changer v2"/></p><p>‏یک خط ضبط کنید یا یک ملودی بخوانید، سپس آن را به صدای دیگری تبدیل کنید. Voice Changer v2 تحویل شما را حفظ می کند و به شما امکان می دهد لهجه، ملودی و آهنگ را کنترل کنید. در برنامه ElevenLabs و از طریق API کار می کند.</p><p>https://elevenlabs.io/voice-changer</p>]]></content:encoded>
+      <title>Rocky: ‏بررسی کد هوش مصنوعی با مدل‌ها و ابرهای خودتان</title>
+      <link>https://rocky.getversive.com/</link>
+      <guid isPermaLink="false">ph-1369142</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>AI Code Review With Your Own Models &amp; Cloud</description>
+      <content:encoded><![CDATA[<p>‏<b>بررسی کد هوش مصنوعی با مدل‌ها و ابرهای خودتان</b></p><p><img src="https://ph-files.imgix.net/67454171-c4c3-4b7b-bbbc-5e59510bc317.png?auto=format&amp;fit=max&amp;w=800" alt="Rocky"/></p><p>‏راکی درخواست‌های GitHub را بررسی می‌کند و می‌تواند برنامه شما را در جعبه ایمنی اجرا کند تا بررسی کند که چه چیزی در مرورگر تغییر کرده است. مدل بررسی خود را انتخاب کنید، کلید API خود را بیاورید یا از اعتبارات پیش پرداخت استفاده کنید. جعبه های شنی را در AWS، Google Cloud، Azure یا Fly.io اجرا کنید.</p><p>https://rocky.getversive.com/</p>]]></content:encoded>
     </item>
     <item>
-      <title>DeepSeek-V4.1-Flash-1214: ‏مدل زمینه 1M با وزن باز با اجرای ابزار موازی</title>
-      <link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link>
-      <guid isPermaLink="false">ph-1361005</guid>
-      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Open-weight 1M-context model with parallel tool execution</description>
-      <content:encoded><![CDATA[<p>‏<b>مدل زمینه 1M با وزن باز با اجرای ابزار موازی</b></p><p><img src="https://ph-files.imgix.net/057085e8-9b5b-4e90-bf4c-1ab589838c3a.jpeg?auto=format&amp;fit=max&amp;w=800" alt="DeepSeek-V4.1-Flash-1214"/></p><p>‏DeepSeek-V4.1-Flash-1214 یک مدل وزن باز دارای مجوز MIT با یک پنجره زمینه 1M توکن و حداکثر خروجی \>=256K است که برای کدنویسی سریعتر و عوامل استفاده از رایانه ساخته شده است. فراخوانی موازی ابزار رفت و برگشت و زمان انتظار را بدون افزایش طول خروجی کاهش می دهد، Terminal-Bench 4.1 را به 61.1، OSWorld V2.1 را به 83.3، SWE-sweep را به 13.1 و THU-ResearchMath را به 65.7 می رساند. شامل encoding.py و Rust/Python deepseek-recipe toolkit. وزنه ها را روی صورت در آغوش بگیرید.</p><p>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</p>]]></content:encoded>
+      <title>Circul: ‏روزهای جمع آوری زباله برای بیش از 1600 شهر در ژاپن</title>
+      <link>https://circul.jp/</link>
+      <guid isPermaLink="false">ph-1361224</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Garbage collection days for 1,600+ cities in Japan</description>
+      <content:encoded><![CDATA[<p>‏<b>روزهای جمع آوری زباله برای بیش از 1600 شهر در ژاپن</b></p><p><img src="https://ph-files.imgix.net/bc169177-f1f6-4e7c-a515-244729393984.png?auto=format&amp;fit=max&amp;w=800" alt="Circul"/></p><p>‏Circul نشان می دهد که کدام روز زباله در محله شما در ژاپن بیرون می رود. آدرس خود را انتخاب کنید تا روزهای قابل سوختن، پلاستیک، قوطی و کاغذ را ببینید، نحوه مرتب‌سازی یک مورد را جستجو کنید و یادآوری دریافت کنید. از منابع رسمی شهر ساخته شده است. رایگان در وب و آیفون.</p><p>https://circul.jp/</p>]]></content:encoded>
     </item>
     <item>
-      <title>HeyGen Identity Vault: ‏شباهت خود را از ایجاد آواتار غیرمجاز هوش مصنوعی محافظت کنید</title>
-      <link>https://app.heygen.com/try-avatar</link>
-      <guid isPermaLink="false">ph-1369847</guid>
-      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Protect your likeness from unauthorized AI avatar creation</description>
-      <content:encoded><![CDATA[<p>‏<b>شباهت خود را از ایجاد آواتار غیرمجاز هوش مصنوعی محافظت کنید</b></p><p><img src="https://ph-files.imgix.net/0745f105-afd6-4cf7-ba32-77623ea7c3fc.svg?auto=format&amp;fit=max&amp;w=800" alt="HeyGen Identity Vault"/></p><p>‏HeyGen Identity Vault به شما امکان کنترل نحوه استفاده از شباهت شما در ایجاد آواتار هوش مصنوعی را می دهد. هویت خود را با یک ویدیوی رضایت تأیید کنید، به‌طور خودکار آپلودهای غیرمجاز چهره‌تان را مسدود کنید، و به دیگران اجازه دهید فقط با رضایت ضبط‌شده شما، آواتارهایی از شما ایجاد کنند. ساخته شده در آواتارهای شخصی تأیید شده در HeyGen.</p><p>https://app.heygen.com/try-avatar</p>]]></content:encoded>
+      <title>Hue: ‏عامل هوش مصنوعی خود را در Gmail، Slack و موارد دیگر شبیه سازی شده آزمایش کنید</title>
+      <link>https://hue.run</link>
+      <guid isPermaLink="false">ph-1368124</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Test your AI agent in simulated Gmail, Slack and more</description>
+      <content:encoded><![CDATA[<p>‏<b>عامل هوش مصنوعی خود را در Gmail، Slack و موارد دیگر شبیه سازی شده آزمایش کنید</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/563747f6-b629-4206-904e-39051058f647/a03e0e64006d88c882fec5ae0e54c1b71b7209805ae4848692997d5a19b64595.png?auto=format&amp;fit=max&amp;w=800" alt="Hue"/></p><p>‏Hue به عامل هوش مصنوعی شما دنیایی شبیه‌سازی شده برای تمرین می‌دهد. یک شرکت را توصیف کنید و Hue نسخه‌هایی از برنامه‌هایی را که نماینده شما استفاده می‌کند، مانند Gmail، Slack، Notion و Salesforce را با ماه‌ها داده واقعی پر می‌کند. یا یک موقعیت واقعی را از روی ردپای نماینده خود بازسازی کنید. هر اجرا از یک حالت شروع می‌شود، بنابراین می‌توانید بدون دست زدن به حساب‌های واقعی، خرابی‌ها را بازتولید کنید، اصلاحات را بررسی کنید و نسخه‌ها را مقایسه کنید. دسترسی از طریق تیم Hue انجام می شود.</p><p>https://hue.run</p>]]></content:encoded>
     </item>
     <item>
-      <title>Perplexity for Engineering: ‏عامل کد نویسی که مدل های میانی را تغییر می دهد</title>
-      <link>https://www.perplexity.ai/hub/solutions/engineering</link>
-      <guid isPermaLink="false">ph-1368066</guid>
-      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>The coding agent that switches models mid-task</description>
-      <content:encoded><![CDATA[<p>‏<b>عامل کد نویسی که مدل های میانی را تغییر می دهد</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/5257f76d-d8a8-4b5b-ab24-870e604afd2f/73fd08678595eb7db9f51949ead20898138c76d7428cbb2fcab56fd75a50197f.png?auto=format&amp;fit=max&amp;w=800" alt="Perplexity for Engineering"/></p><p>‏Perplexity for Engineering یک عامل کدنویسی در اپلیکیشن Perplexity Mac و CLI است. بین مدل‌های مرزی در میانه کار جابه‌جا شوید، بدون از دست دادن زمینه، یا اجازه دهید یک مدل بنویسد در حالی که مدل دیگر مرور می‌کند. لپ‌تاپ‌ها، ایستگاه‌های کاری و سرورهای لینوکس یا GPU از راه دور را به هم وصل کنید و محل اجرا هر کار را انتخاب کنید. پس از بستن لپ‌تاپ، هم‌تیمی‌ها به کار خود ادامه می‌دهند و می‌توانید تفاوت‌های وب، Slack، iOS یا Android را مرور کنید. در برنامه های Pro و Max گنجانده شده است.</p><p>https://www.perplexity.ai/hub/solutions/engineering</p>]]></content:encoded>
+      <title>Upwind: ‏زمان اجرا Next.js منبع باز برای Cloudflare Workers</title>
+      <link>https://stayingupwind.com/docs</link>
+      <guid isPermaLink="false">ph-1364693</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Open-source Next.js runtime for Cloudflare Workers</description>
+      <content:encoded><![CDATA[<p>‏<b>زمان اجرا Next.js منبع باز برای Cloudflare Workers</b></p><p><img src="https://ph-files.imgix.net/9977075a-fc8b-40aa-ab72-b1d0a6cf236b.png?auto=format&amp;fit=max&amp;w=800" alt="Upwind"/></p><p>‏برنامه Next.js خود را از Vercel به Cloudflare Workers بدون تغییر کد برنامه خود منتقل کنید. نسخه Next.js و Turbopack خود را نگه دارید. اجزای کش و اقدامات سرور به کار خود ادامه می دهند. آن را به صورت محلی در 3 دستور امتحان کنید یا یک دستور نصب را در عامل کدنویسی خود بچسبانید.</p><p>https://stayingupwind.com/docs</p>]]></content:encoded>
     </item>
     <item>
-      <title>Once UI 3.x: ‏سیستم طراحی که عامل هوش مصنوعی شما می نویسد، بررسی می کند و اجرا می کند</title>
-      <link>https://once-ui.com</link>
-      <guid isPermaLink="false">ph-1348792</guid>
-      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>The design system your AI agent writes, checks and runs</description>
-      <content:encoded><![CDATA[<p>‏<b>سیستم طراحی که عامل هوش مصنوعی شما می نویسد، بررسی می کند و اجرا می کند</b></p><p><img src="https://ph-files.imgix.net/874694c6-fc20-4f87-8586-8e06493dd968.png?auto=format&amp;fit=max&amp;w=800" alt="Once UI 3.x"/></p><p>‏Once UI 3.x یک سیستم طراحی React منبع باز است که برای عوامل کدنویسی به همان اندازه برای افراد ساخته شده است.</p><p>‏نماینده شما از آن می نویسد: قوانین فشرده، یک کاتالوگ مؤلفه و بسته های کار، از طریق MCP یا از node\_modules. در مقابل آن بررسی می‌شود: یک‌بار-ui-validate-ai-code پرچم‌ها را تغییر نام داد، رنگ‌های هگزا و سبک‌های درون خطی. و می تواند از برنامه شما از طریق پل عامل استفاده کند.</p><p>‏همان اعلان، همان مدل: ساخت برنامه‌ها 29 درصد کمتر از shadcn/ui هزینه دارد. همه 42 برنامه عمومی هستند.</p><p>https://once-ui.com</p>]]></content:encoded>
+      <title>Rebound Mixtape: ‏یک میکس برای کسی یا برای کل دنیا بسازید</title>
+      <link>https://joinrebound.co/en/mixtape</link>
+      <guid isPermaLink="false">ph-1338601</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Make a mixtape for someone, or for the whole world</description>
+      <content:encoded><![CDATA[<p>‏<b>یک میکس برای کسی یا برای کل دنیا بسازید</b></p><p><img src="https://ph-files.imgix.net/322779ae-e02a-4366-8a9e-2e2fbf3c3116.png?auto=format&amp;fit=max&amp;w=800" alt="Rebound Mixtape"/></p><p>‏لیست پخش ساخته شده است. میکس تیپ برای کسی ساخته شده است. یک نوار واقعی، سمت A و سمت B بسازید. تقدیم را ضبط کنید، جلد را طراحی کنید. آن را به کسی بدهید که مهم است، یا آن را با تمام دنیا به اشتراک بگذارید و نور هر بازی را در نقشه خود تماشا کنید.</p><p>https://joinrebound.co/en/mixtape</p>]]></content:encoded>
     </item>
     <item>
-      <title>Ginnel: ‏نوار وظیفه، منوی استارت و کلیدهای رایانه شخصی برای مک شما</title>
-      <link>https://ginnel.onibaku.co.uk</link>
-      <guid isPermaLink="false">ph-1353756</guid>
-      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>A taskbar, Start menu and PC keys for your Mac</description>
-      <content:encoded><![CDATA[<p>‏<b>نوار وظیفه، منوی استارت و کلیدهای رایانه شخصی برای مک شما</b></p><p><img src="https://ph-files.imgix.net/66ac628d-e7ef-47c7-b43a-5f438e7f5da8.png?auto=format&amp;fit=max&amp;w=800" alt="Ginnel"/></p><p>‏Ginnel یک نوار وظیفه با یک دکمه در هر پنجره، یک منوی Start، یک تغییردهنده پنجره Alt-Tab، کلیدهای Win + arrow و کلیدهای به سبک PC را به macOS اضافه می کند. هر ویژگی سوئیچ مخصوص به خود را دارد. 14 روز آزمایشی رایگان، سپس 29 دلار یک بار برای 3 مک.</p><p>https://ginnel.onibaku.co.uk</p>]]></content:encoded>
+      <title>Helmo: ‏عوامل برنامه نویسی شما، در بریدگی مک بوک</title>
+      <link>https://helmo.harbordex.com</link>
+      <guid isPermaLink="false">ph-1360675</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Your coding agents, in the MacBook notch</description>
+      <content:encoded><![CDATA[<p>‏<b>عوامل برنامه نویسی شما، در بریدگی مک بوک</b></p><p><img src="https://ph-files.imgix.net/8a9030ab-d0cf-4f21-be30-c9c65a9e4185.png?auto=format&amp;fit=max&amp;w=800" alt="Helmo"/></p><p>‏Helmo یک برنامه بومی macOS است که در حین کار Claude Code، Codex و T3 Code در ناچ مک بوک پنهان می شود. هنگامی که یک نماینده به شما نیاز دارد، یک بال کوچک با یک شمارش بیرون می‌رود. درخواست را از همان ابتدا مجاز یا رد کنید.</p><p>https://helmo.harbordex.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>Wring 2.0: ‏قبل از چسباندن به هوش مصنوعی، اسرار را به صورت آفلاین در مک خود ویرایش کنید</title>
-      <link>https://getwring.app</link>
-      <guid isPermaLink="false">ph-1367776</guid>
-      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Redact secrets before you paste into AI, offline on your Mac</description>
-      <content:encoded><![CDATA[<p>‏<b>قبل از چسباندن به هوش مصنوعی، اسرار را به صورت آفلاین در مک خود ویرایش کنید</b></p><p><img src="https://ph-files.imgix.net/fd7a62d7-20f2-4195-a9d6-d98b2d94d955.png?auto=format&amp;fit=max&amp;w=800" alt="Wring 2.0"/></p><p>‏Wring 13 ابزار توسعه دهنده را در نوار منوی Mac شما قرار می دهد: JWT، JSON، regex، hashes، .env و موارد دیگر. جدید در 2.0: Safe Context Prep کلیدهای API، نشانه‌ها و گذرواژه‌های احتمالی را در گزارش‌ها و دستورات cURL پرچم‌گذاری می‌کند، بنابراین می‌توانید قبل از چسباندن در ChatGPT یا Claude، آنها را ویرایش کنید. برای رفتن به هر ابزاری، ⌘K را فشار دهید. همچنین جدید: خط به خط خطاهای JSONL، پیش نمایش پچ و مقایسه env. با مقادیر پنهان. همه چیز در مک شما به صورت آفلاین اجرا می شود. 4.99 دلار یک بار، بدون حساب.</p><p>https://getwring.app</p>]]></content:encoded>
+      <title>ZizkaDB: ‏پایگاه داده انطباق منبع باز برای عوامل هوش مصنوعی</title>
+      <link>https://github.com/ZIZKA-AI-SL/ZizkaDB</link>
+      <guid isPermaLink="false">ph-1347844</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Open-source compliance database for AI agents</description>
+      <content:encoded><![CDATA[<p>‏<b>پایگاه داده انطباق منبع باز برای عوامل هوش مصنوعی</b></p><p><img src="https://ph-files.imgix.net/44dc601b-399e-45e8-b1e6-219d7ec7dc93.png?auto=format&amp;fit=max&amp;w=800" alt="ZizkaDB"/></p><p>‏ZizkaDB سوابق غیرقابل دستکاری هر تصمیم عامل هوش مصنوعی را نگه می دارد.</p><p>‏هر رویداد از نظر رمزنگاری دارای هش زنجیره ای است، بنابراین حسابرسان می توانند تأیید کنند که هیچ چیز تغییر نکرده است. جلسات بازپخش، شواهد پشت هر مرحله را نشان می‌دهد و از قانون هوش مصنوعی اتحادیه اروپا، DORA و ثبت سوابق GDPR، از جمله پاک کردن، پشتیبانی می‌کند.</p><p>‏SDK های پایتون و TypeScript. منبع باز و خود میزبانی یا ابر مدیریت شده در اتحادیه اروپا. برای بانکداری، مراقبت های بهداشتی و دفاعی ساخته شده است.</p><p>https://github.com/ZIZKA-AI-SL/ZizkaDB</p>]]></content:encoded>
     </item>
     <item>
-      <title>ABBYY FineParser: ‏تجزیه اسناد خود میزبانی که توکن های LLM را تا 40 درصد کاهش می دهد</title>
-      <link>https://www.fineparser.ai/?utm_source=producthunt&amp;utm_medium=referral&amp;utm_campaign=pla-us-fineparser-producthunt-12-2026&amp;utm_content=listing</link>
-      <guid isPermaLink="false">ph-1350663</guid>
-      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Self-hosted document parsing that cuts LLM tokens by 40%</description>
-      <content:encoded><![CDATA[<p>‏<b>تجزیه اسناد خود میزبانی که توکن های LLM را تا 40 درصد کاهش می دهد</b></p><p><img src="https://ph-files.imgix.net/59606a46-422b-4dd7-a0e2-3363a2f52d4d.png?auto=format&amp;fit=max&amp;w=800" alt="ABBYY FineParser"/></p><p>‏FineParser PDF های آشفته را به داده های تمیز و ساختاری تبدیل می کند که LLM شما واقعاً می تواند از آن استفاده کند. یک کانتینر Docker را روی زیرساخت خود اجرا کنید، یک فایل را در یک API ساده HTTP ارسال کنید، و DocLang (یک نشانه‌گذاری برای LLM‌ها)، JSON با جعبه‌های محدودکننده دقیق پیکسل، یا متن ساده، با جداول و طرح‌بندی دست نخورده را برگردانید. DocLang هزینه های توکن LLM را تا 40 درصد کاهش می دهد. بدون SDK، بدون حساب ابری، بدون قفل. بر اساس بیش از 35 سال تخصص ABBYY در OCR ساخته شده است. رایگان با 1000 صفحه در ماه شروع کنید.</p><p>https://www.fineparser.ai/?utm_source=producthunt&amp;utm_medium=referral&amp;utm_campaign=pla-us-fineparser-producthunt-12-2026&amp;utm_content=listing</p>]]></content:encoded>
+      <title>Boop Diary: ‏یک دفتر خاطرات ابله که روزهای شما را برای شما ترسیم می کند</title>
+      <link>https://apps.apple.com/app/apple-store/id6818434144?pt=129545407&amp;ct=producthunt&amp;mt=8</link>
+      <guid isPermaLink="false">ph-1356177</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>A doodle diary that draws your days for you</description>
+      <content:encoded><![CDATA[<p>‏<b>یک دفتر خاطرات ابله که روزهای شما را برای شما ترسیم می کند</b></p><p><img src="https://ph-files.imgix.net/6b3d0dfe-f281-4cf7-843c-78cc7e66f387.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Boop Diary"/></p><p>‏ژورنال ها شبیه تکلیف هستند. Boop یک دفترچه خاطرات است که نقاشی می‌کند: یک عکس بگیرید و آن را دوباره با مداد رنگی ترسیم کنید، یک خط و آهنگ روز اضافه کنید، عادت‌های خود را علامت بزنید و هر روز تبدیل به یک ابله کوچک می‌شود. یک ماه یا یک سال کامل در یک صفحه جای می گیرد. سفرها به تمبر پستی روی کره زمین تبدیل می شوند. رایگان برای شروع.</p><p>https://apps.apple.com/app/apple-store/id6818434144?pt=129545407&amp;ct=producthunt&amp;mt=8</p>]]></content:encoded>
     </item>
     <item>
-      <title>NeedleVox: ‏4 مگابایت ورودی صوتی آفلاین مک برای Vibe Coding</title>
-      <link>https://needlevox.hooosberg.com/</link>
-      <guid isPermaLink="false">ph-1354884</guid>
-      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>4 MB offline Mac voice input for Vibe Coding</description>
-      <content:encoded><![CDATA[<p>‏<b>4 مگابایت ورودی صوتی آفلاین مک برای Vibe Coding</b></p><p><img src="https://ph-files.imgix.net/ed4ffef0-9d4d-4f4c-87f6-21aa60154eed.png?auto=format&amp;fit=max&amp;w=800" alt="NeedleVox"/></p><p>‏NeedleVox یک برنامه 4 مگابایتی بومی Swift برای تبدیل صدا به متن برای مک‌های Apple Silicon (macOS 26+) است. به موتور گفتار روی دستگاه اپل با 20 مگابایت رم ضربه می‌زند، پرکننده‌ها را در کمتر از 1 میلی‌ثانیه حذف می‌کند و واژگان فنی شما را با فایل‌های متن ساده محلی توسعه می‌دهد.</p><p>https://needlevox.hooosberg.com/</p>]]></content:encoded>
+      <title>Morgen MCP: ‏با پرسیدن از کلود یا ChatGPT، روز خود را برنامه ریزی کنید</title>
+      <link>https://www.morgen.so/mcp</link>
+      <guid isPermaLink="false">ph-1353771</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Plan your day by asking Claude or ChatGPT</description>
+      <content:encoded><![CDATA[<p>‏<b>با پرسیدن از کلود یا ChatGPT، روز خود را برنامه ریزی کنید</b></p><p><img src="https://ph-files.imgix.net/d0c77606-1ab0-4c7c-9afc-d38e0c0cfaa8.png?auto=format&amp;fit=max&amp;w=800" alt="Morgen MCP"/></p><p>‏Morgen MCP Claude، ChatGPT، Cursor و سایر برنامه‌های هوش مصنوعی را به تقویم‌ها و وظایف مورگن شما متصل می‌کند، بنابراین هوش مصنوعی شما می‌تواند همه تقویم‌های شما (Google، Outlook، iCloud، Fastmail و CalDAV) را به‌طور هم‌زمان ببیند و تغییر دهد و وظایف شما را در Todoist، Notion، Linear، ClickUp، To Do Taks و Microsoft بخواند. از آن بخواهید تا هفته شما را حول اولویت های شما تنظیم کند یا کار عمیق را هر روز صبح مسدود کند، و تغییرات در Morgen نشان داده می شود.</p><p>https://www.morgen.so/mcp</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fish Audio Realtime1-Mini : ‏عامل صوتی تمام دوبلکس وزن باز با تأخیر 77 میلی ثانیه</title>
+      <link>https://fish.audio/realtime1-mini</link>
+      <guid isPermaLink="false">ph-1361495</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Open-weight full-duplex voice agent with 77 ms latency</description>
+      <content:encoded><![CDATA[<p>‏<b>عامل صوتی تمام دوبلکس وزن باز با تأخیر 77 میلی ثانیه</b></p><p><img src="https://ph-files.imgix.net/2cc91bf8-2bbd-45c1-9950-c215f9c1f85b.png?auto=format&amp;fit=max&amp;w=800" alt="Fish Audio Realtime1-Mini "/></p><p>‏Fish Audio Realtime1-Mini یک پشته عامل صوتی تمام دوبلکس با وزن باز است که برای تماس‌های زنده ساخته شده است و مدل استدلال صوتی 35B-A3B (پارام‌های فعال 3B) را با Fish Audio ATD برای تشخیص نوبت 320 میلی‌ثانیه در 10 زبان جفت می‌کند. TTFT 77 تا 85 میلی‌ثانیه می‌رسد، امتیاز 84.9 در تحلیل مصنوعی S2S نسخه 2.1 (# 1 در Big Bench Audio در 99.7 و τ-Voice 2.0 در 80.7)، و 640 جلسه ATD همزمان در یک H200 ارائه می‌شود. آن را در fish.audio و fish.ai امتحان کنید، یا وزنه ها را در Hugging Face و GitHub بگیرید.</p><p>https://fish.audio/realtime1-mini</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Perch: ‏عوامل کدنویسی هوش مصنوعی شما، در بریدگی مک</title>
+      <link>https://perchnotch.vercel.app</link>
+      <guid isPermaLink="false">ph-1358824</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Your AI coding agents, in the Mac notch</description>
+      <content:encoded><![CDATA[<p>‏<b>عوامل کدنویسی هوش مصنوعی شما، در بریدگی مک</b></p><p><img src="https://ph-files.imgix.net/a6259865-1020-4edf-b04c-ccead423a566.png?auto=format&amp;fit=max&amp;w=800" alt="Perch"/></p><p>‏Perch عوامل برنامه نویسی در حال اجرا شما را در ناچ مک بوک نشان می دهد. ببینید Claude Code و Codex چه کاری انجام می دهند، کدام یک به شما نیاز دارد، و زمانی که هر طرح با سرعت فعلی شما خشک می شود. ده عامل به خودی خود پیدا می‌کند، وقتی دو نفر یک فایل را ویرایش می‌کنند به شما هشدار می‌دهد و آنچه را که در زمان غیبت شما اتفاق افتاده را دوباره پخش می‌کند. سوئیفت بومی. رایگان، با هر ویژگی گنجانده شده است. بدون نیاز به ورود به سیستم، بدون تجزیه و تحلیل.</p><p>https://perchnotch.vercel.app</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Tarry: ‏یک دستیار شخصی که هوش مصنوعی را روی رایانه شخصی شما اجرا می کند</title>
+      <link>https://tarry.here</link>
+      <guid isPermaLink="false">ph-1372290</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>A personal assistant that runs the AI on your own PC</description>
+      <content:encoded><![CDATA[<p>‏<b>یک دستیار شخصی که هوش مصنوعی را روی رایانه شخصی شما اجرا می کند</b></p><p><img src="https://ph-files.imgix.net/13178fa9-3436-4d22-9f0c-16d7438f17f5.png?auto=format&amp;fit=max&amp;w=800" alt="Tarry"/></p><p>‏از تلفن خود چت کنید و تاری Claude Code یا Codex را روی رایانه شخصی خود اجرا می کند، سپس نتیجه را به عنوان کارها، نشانک ها، رویدادهای تقویم و یادداشت هایی که می توانید ببینید ذخیره می کند. یک کاربر، یک کامپیوتر اصلی. رایگان و متن باز (MIT). پشتیبانی Ollama به زودی ارائه می شود.</p><p>https://tarry.here</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
