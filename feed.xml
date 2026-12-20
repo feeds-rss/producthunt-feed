@@ -5,7 +5,7 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 20 Dec 2026 00:28:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:53:57 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>polystatus.dev: ‏یک صفحه وضعیت رایگان برای سایت شما در چند ثانیه</title>
@@ -21,15 +21,7 @@
       <guid isPermaLink="false">ph-1303849</guid>
       <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
       <description>Bring your AI agent (Instinct, Hermes etc) to the meeting</description>
-      <content:encoded><![CDATA[<p>‏<b>عامل هوش مصنوعی خود (Instinct، Hermes و غیره) را به جلسه بیاورید</b></p><p><img src="https://ph-files.imgix.net/6c45a949-1140-4cd3-8b49-0dedd99fe313.png?auto=format&amp;fit=max&amp;w=800" alt="Botato"/></p><p>‏Hermes، OpenClaw، Grok Bot یا عاملی را که قبلاً از آن استفاده می‌کنید در تماس‌های Google Meet و Teams بیاورید (بزودی زوم کنید). آن را با صدای بلند یا با [@name] (https://www.producthunt.com/@name) بپرسید. در چت، با صدای بلند یا در اشتراک صفحه نمایش خود پاسخ می دهد، هر زبانی را ترجمه می کند و پس از تماس یادداشت می فرستد.</p><p>https://bota.to</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Helix GTM: ‏هر وظیفه GTM به عنوان یک ابزار هوش مصنوعی</title>
-      <link>https://gtmhelix.com/</link>
-      <guid isPermaLink="false">ph-1348128</guid>
-      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Each GTM task as an AI tool</description>
-      <content:encoded><![CDATA[<p>‏<b>هر وظیفه GTM به عنوان یک ابزار هوش مصنوعی</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/3e9f88a4-23e0-485f-8d43-f0b4b5e8edd3/da722c6d4e61f2d03be227da50a9f7c963d4f8dfcb45c8bec7b97f6ad64e69ba.png?auto=format&amp;fit=max&amp;w=800" alt="Helix GTM"/></p><p>‏برای بنیان‌گذاران، CMOها و CROها در شرکت‌های B2B در مرحله رشد: بازار را اندازه‌گیری کنید، موقعیت‌یابی را تیز کنید و بازپرداخت پولی را در داخل Claude، ChatGPT یا مرورگر خود آزمایش کنید. قوانین ثابت در کد: همان ورودی ها پاسخ یکسانی را می دهند. رایگان، بدون ورود به سیستم در وب.</p><p>https://gtmhelix.com/</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>عامل هوش مصنوعی خود (Instinct، Hermes و غیره) را به جلسه بیاورید</b></p><p><img src="https://ph-files.imgix.net/6c45a949-1140-4cd3-8b49-0dedd99fe313.png?auto=format&amp;fit=max&amp;w=800" alt="Botato"/></p><p>‏Hermes، OpenClaw، Grok Bot یا عاملی را که قبلاً از آن استفاده می‌کنید در تماس‌های Google Meet و Teams بیاورید (به زودی زوم کنید). آن را با صدای بلند یا با [@name] (https://www.producthunt.com/@name) بپرسید. در چت، با صدای بلند یا در اشتراک صفحه نمایش پاسخ می دهد، هر زبانی را ترجمه می کند و پس از تماس یادداشت می فرستد.</p><p>https://bota.to</p>]]></content:encoded>
     </item>
     <item>
       <title>Agentrail: ‏تجزیه و تحلیل، ارزیابی و دروازه برای کاربران عامل هوش مصنوعی</title>
@@ -38,6 +30,14 @@
       <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
       <description>Analytics, Evals &amp; Gateway for AI Agent Users</description>
       <content:encoded><![CDATA[<p>‏<b>تجزیه و تحلیل، ارزیابی و دروازه برای کاربران عامل هوش مصنوعی</b></p><p><img src="https://ph-files.imgix.net/77f51f68-e1c5-4fec-b855-d05714645cc2.png?auto=format&amp;fit=max&amp;w=800" alt="Agentrail"/></p><p>‏Agentrail پلتفرمی برای محصولاتی است که توسط عوامل هوش مصنوعی استفاده می شود. سفرهای زنده در سراسر وب، اسناد، API، CLI، MCP، WebMCP، A2A و ​​Poppy را ردیابی کنید، ارزیابی‌های جعبه ایمنی را در 9 مهار اجرا کنید و دسترسی زمان اجرا را با Actor Trust و Agent Gateway کنترل کنید. هسته منبع باز (Apache-2.0).</p><p>https://www.agentrail.co</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Helix GTM: ‏هر وظیفه GTM به عنوان یک ابزار هوش مصنوعی</title>
+      <link>https://gtmhelix.com/</link>
+      <guid isPermaLink="false">ph-1348128</guid>
+      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Each GTM task as an AI tool</description>
+      <content:encoded><![CDATA[<p>‏<b>هر وظیفه GTM به عنوان یک ابزار هوش مصنوعی</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/3e9f88a4-23e0-485f-8d43-f0b4b5e8edd3/da722c6d4e61f2d03be227da50a9f7c963d4f8dfcb45c8bec7b97f6ad64e69ba.png?auto=format&amp;fit=max&amp;w=800" alt="Helix GTM"/></p><p>‏برای بنیان‌گذاران، CMOها و CROها در شرکت‌های B2B در مرحله رشد: بازار را اندازه‌گیری کنید، موقعیت‌یابی را تیز کنید و بازپرداخت پولی را در داخل Claude، ChatGPT یا مرورگر خود آزمایش کنید. قوانین ثابت در کد: همان ورودی ها پاسخ یکسانی را می دهند. رایگان، بدون ورود به سیستم در وب.</p><p>https://gtmhelix.com/</p>]]></content:encoded>
     </item>
     <item>
       <title>Muse Realtime Voice: ‏مدل صدای بلادرنگ متا با بیش از 200 صدای از پیش تعیین شده</title>
@@ -64,14 +64,6 @@
       <content:encoded><![CDATA[<p>‏<b>مدل زمینه 1M با وزن باز با اجرای ابزار موازی</b></p><p><img src="https://ph-files.imgix.net/057085e8-9b5b-4e90-bf4c-1ab589838c3a.jpeg?auto=format&amp;fit=max&amp;w=800" alt="DeepSeek-V4.1-Flash-1214"/></p><p>‏DeepSeek-V4.1-Flash-1214 یک مدل وزن باز دارای مجوز MIT با یک پنجره زمینه 1M توکن و حداکثر خروجی \>=256K است که برای کدنویسی سریعتر و عوامل استفاده از رایانه ساخته شده است. فراخوانی موازی ابزار رفت و برگشت و زمان انتظار را بدون افزایش طول خروجی کاهش می دهد، Terminal-Bench 4.1 را به 61.1، OSWorld V2.1 را به 83.3، SWE-sweep را به 13.1 و THU-ResearchMath را به 65.7 می رساند. شامل encoding.py و Rust/Python deepseek-recipe toolkit. وزنه ها را روی صورت در آغوش بگیرید.</p><p>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</p>]]></content:encoded>
     </item>
     <item>
-      <title>Perplexity for Engineering: ‏عامل کد نویسی که مدل های میانی را تغییر می دهد</title>
-      <link>https://www.perplexity.ai/hub/solutions/engineering</link>
-      <guid isPermaLink="false">ph-1368066</guid>
-      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>The coding agent that switches models mid-task</description>
-      <content:encoded><![CDATA[<p>‏<b>عامل کد نویسی که مدل های میانی را تغییر می دهد</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/5257f76d-d8a8-4b5b-ab24-870e604afd2f/73fd08678595eb7db9f51949ead20898138c76d7428cbb2fcab56fd75a50197f.png?auto=format&amp;fit=max&amp;w=800" alt="Perplexity for Engineering"/></p><p>‏Perplexity for Engineering یک عامل کدنویسی در اپلیکیشن Perplexity Mac و CLI است. بین مدل‌های مرزی در میانه کار جابه‌جا شوید، بدون از دست دادن زمینه، یا اجازه دهید یک مدل بنویسد و مدل دیگر بررسی کند. لپ‌تاپ‌ها، ایستگاه‌های کاری و سرورهای لینوکس یا GPU از راه دور را به هم وصل کنید و محل اجرا هر کار را انتخاب کنید. پس از بستن لپ‌تاپ، هم‌تیمی‌ها به کار خود ادامه می‌دهند و می‌توانید تفاوت‌های وب، اسلک، iOS یا اندروید را مرور کنید. در برنامه های Pro و Max گنجانده شده است.</p><p>https://www.perplexity.ai/hub/solutions/engineering</p>]]></content:encoded>
-    </item>
-    <item>
       <title>HeyGen Identity Vault: ‏شباهت خود را از ایجاد آواتار غیرمجاز هوش مصنوعی محافظت کنید</title>
       <link>https://app.heygen.com/try-avatar</link>
       <guid isPermaLink="false">ph-1369847</guid>
@@ -80,12 +72,12 @@
       <content:encoded><![CDATA[<p>‏<b>شباهت خود را از ایجاد آواتار غیرمجاز هوش مصنوعی محافظت کنید</b></p><p><img src="https://ph-files.imgix.net/0745f105-afd6-4cf7-ba32-77623ea7c3fc.svg?auto=format&amp;fit=max&amp;w=800" alt="HeyGen Identity Vault"/></p><p>‏HeyGen Identity Vault به شما امکان کنترل نحوه استفاده از شباهت شما در ایجاد آواتار هوش مصنوعی را می دهد. هویت خود را با یک ویدیوی رضایت تأیید کنید، به‌طور خودکار آپلودهای غیرمجاز چهره‌تان را مسدود کنید، و به دیگران اجازه دهید فقط با رضایت ضبط‌شده شما، آواتارهایی از شما ایجاد کنند. ساخته شده در آواتارهای شخصی تأیید شده در HeyGen.</p><p>https://app.heygen.com/try-avatar</p>]]></content:encoded>
     </item>
     <item>
-      <title>Ginnel: ‏نوار وظیفه، منوی استارت و کلیدهای رایانه شخصی برای مک شما</title>
-      <link>https://ginnel.onibaku.co.uk</link>
-      <guid isPermaLink="false">ph-1353756</guid>
+      <title>Perplexity for Engineering: ‏عامل کد نویسی که مدل های میانی را تغییر می دهد</title>
+      <link>https://www.perplexity.ai/hub/solutions/engineering</link>
+      <guid isPermaLink="false">ph-1368066</guid>
       <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>A taskbar, Start menu and PC keys for your Mac</description>
-      <content:encoded><![CDATA[<p>‏<b>نوار وظیفه، منوی استارت و کلیدهای رایانه شخصی برای مک شما</b></p><p><img src="https://ph-files.imgix.net/66ac628d-e7ef-47c7-b43a-5f438e7f5da8.png?auto=format&amp;fit=max&amp;w=800" alt="Ginnel"/></p><p>‏Ginnel یک نوار وظیفه با یک دکمه در هر پنجره، یک منوی Start، یک تغییردهنده پنجره Alt-Tab، کلیدهای Win + arrow و کلیدهای به سبک PC را به macOS اضافه می کند. هر ویژگی سوئیچ مخصوص به خود را دارد. 14 روز آزمایشی رایگان، سپس 29 دلار یک بار برای 3 مک.</p><p>https://ginnel.onibaku.co.uk</p>]]></content:encoded>
+      <description>The coding agent that switches models mid-task</description>
+      <content:encoded><![CDATA[<p>‏<b>عامل کد نویسی که مدل های میانی را تغییر می دهد</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/5257f76d-d8a8-4b5b-ab24-870e604afd2f/73fd08678595eb7db9f51949ead20898138c76d7428cbb2fcab56fd75a50197f.png?auto=format&amp;fit=max&amp;w=800" alt="Perplexity for Engineering"/></p><p>‏Perplexity for Engineering یک عامل کدنویسی در اپلیکیشن Perplexity Mac و CLI است. بین مدل‌های مرزی در میانه کار جابه‌جا شوید، بدون از دست دادن زمینه، یا اجازه دهید یک مدل بنویسد در حالی که مدل دیگر مرور می‌کند. لپ‌تاپ‌ها، ایستگاه‌های کاری و سرورهای لینوکس یا GPU از راه دور را به هم وصل کنید و محل اجرا هر کار را انتخاب کنید. پس از بستن لپ‌تاپ، هم‌تیمی‌ها به کار خود ادامه می‌دهند و می‌توانید تفاوت‌های وب، Slack، iOS یا Android را مرور کنید. در برنامه های Pro و Max گنجانده شده است.</p><p>https://www.perplexity.ai/hub/solutions/engineering</p>]]></content:encoded>
     </item>
     <item>
       <title>Once UI 3.x: ‏سیستم طراحی که عامل هوش مصنوعی شما می نویسد، بررسی می کند و اجرا می کند</title>
@@ -96,12 +88,12 @@
       <content:encoded><![CDATA[<p>‏<b>سیستم طراحی که عامل هوش مصنوعی شما می نویسد، بررسی می کند و اجرا می کند</b></p><p><img src="https://ph-files.imgix.net/874694c6-fc20-4f87-8586-8e06493dd968.png?auto=format&amp;fit=max&amp;w=800" alt="Once UI 3.x"/></p><p>‏Once UI 3.x یک سیستم طراحی React منبع باز است که برای عوامل کدنویسی به همان اندازه برای افراد ساخته شده است.</p><p>‏نماینده شما از آن می نویسد: قوانین فشرده، یک کاتالوگ مؤلفه و بسته های کار، از طریق MCP یا از node\_modules. در مقابل آن بررسی می‌شود: یک‌بار-ui-validate-ai-code پرچم‌ها را تغییر نام داد، رنگ‌های هگزا و سبک‌های درون خطی. و می تواند از برنامه شما از طریق پل عامل استفاده کند.</p><p>‏همان اعلان، همان مدل: ساخت برنامه‌ها 29 درصد کمتر از shadcn/ui هزینه دارد. همه 42 برنامه عمومی هستند.</p><p>https://once-ui.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>ABBYY FineParser: ‏تجزیه اسناد خود میزبانی که توکن های LLM را تا 40 درصد کاهش می دهد</title>
-      <link>https://www.fineparser.ai/?utm_source=producthunt&amp;utm_medium=referral&amp;utm_campaign=pla-us-fineparser-producthunt-12-2026&amp;utm_content=listing</link>
-      <guid isPermaLink="false">ph-1350663</guid>
+      <title>Ginnel: ‏نوار وظیفه، منوی استارت و کلیدهای رایانه شخصی برای مک شما</title>
+      <link>https://ginnel.onibaku.co.uk</link>
+      <guid isPermaLink="false">ph-1353756</guid>
       <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Self-hosted document parsing that cuts LLM tokens by 40%</description>
-      <content:encoded><![CDATA[<p>‏<b>تجزیه اسناد خود میزبانی که توکن های LLM را تا 40 درصد کاهش می دهد</b></p><p><img src="https://ph-files.imgix.net/59606a46-422b-4dd7-a0e2-3363a2f52d4d.png?auto=format&amp;fit=max&amp;w=800" alt="ABBYY FineParser"/></p><p>‏FineParser PDF های آشفته را به داده های تمیز و ساختاری تبدیل می کند که LLM شما واقعاً می تواند از آن استفاده کند. یک کانتینر Docker را روی زیرساخت خود اجرا کنید، یک فایل را در یک API ساده HTTP ارسال کنید، و DocLang (یک نشانه‌گذاری برای LLM‌ها)، JSON با جعبه‌های محدودکننده دقیق پیکسل، یا متن ساده، با جداول و طرح‌بندی دست نخورده را برگردانید. DocLang هزینه های توکن LLM را تا 40 درصد کاهش می دهد. بدون SDK، بدون حساب ابری، بدون قفل. بر اساس بیش از 35 سال تخصص ABBYY در OCR ساخته شده است. رایگان با 1000 صفحه در ماه شروع کنید.</p><p>https://www.fineparser.ai/?utm_source=producthunt&amp;utm_medium=referral&amp;utm_campaign=pla-us-fineparser-producthunt-12-2026&amp;utm_content=listing</p>]]></content:encoded>
+      <description>A taskbar, Start menu and PC keys for your Mac</description>
+      <content:encoded><![CDATA[<p>‏<b>نوار وظیفه، منوی استارت و کلیدهای رایانه شخصی برای مک شما</b></p><p><img src="https://ph-files.imgix.net/66ac628d-e7ef-47c7-b43a-5f438e7f5da8.png?auto=format&amp;fit=max&amp;w=800" alt="Ginnel"/></p><p>‏Ginnel یک نوار وظیفه با یک دکمه در هر پنجره، یک منوی Start، یک تغییردهنده پنجره Alt-Tab، کلیدهای Win + arrow و کلیدهای به سبک PC را به macOS اضافه می کند. هر ویژگی سوئیچ مخصوص به خود را دارد. 14 روز آزمایشی رایگان، سپس 29 دلار یک بار برای 3 مک.</p><p>https://ginnel.onibaku.co.uk</p>]]></content:encoded>
     </item>
     <item>
       <title>Wring 2.0: ‏قبل از چسباندن به هوش مصنوعی، اسرار را به صورت آفلاین در مک خود ویرایش کنید</title>
@@ -112,12 +104,20 @@
       <content:encoded><![CDATA[<p>‏<b>قبل از چسباندن به هوش مصنوعی، اسرار را به صورت آفلاین در مک خود ویرایش کنید</b></p><p><img src="https://ph-files.imgix.net/fd7a62d7-20f2-4195-a9d6-d98b2d94d955.png?auto=format&amp;fit=max&amp;w=800" alt="Wring 2.0"/></p><p>‏Wring 13 ابزار توسعه دهنده را در نوار منوی Mac شما قرار می دهد: JWT، JSON، regex، hashes، .env و موارد دیگر. جدید در 2.0: Safe Context Prep کلیدهای API، نشانه‌ها و گذرواژه‌های احتمالی را در گزارش‌ها و دستورات cURL پرچم‌گذاری می‌کند، بنابراین می‌توانید قبل از چسباندن در ChatGPT یا Claude، آنها را ویرایش کنید. برای رفتن به هر ابزاری، ⌘K را فشار دهید. همچنین جدید: خط به خط خطاهای JSONL، پیش نمایش پچ و مقایسه env. با مقادیر پنهان. همه چیز در مک شما به صورت آفلاین اجرا می شود. 4.99 دلار یک بار، بدون حساب.</p><p>https://getwring.app</p>]]></content:encoded>
     </item>
     <item>
+      <title>ABBYY FineParser: ‏تجزیه اسناد خود میزبانی که توکن های LLM را تا 40 درصد کاهش می دهد</title>
+      <link>https://www.fineparser.ai/?utm_source=producthunt&amp;utm_medium=referral&amp;utm_campaign=pla-us-fineparser-producthunt-12-2026&amp;utm_content=listing</link>
+      <guid isPermaLink="false">ph-1350663</guid>
+      <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Self-hosted document parsing that cuts LLM tokens by 40%</description>
+      <content:encoded><![CDATA[<p>‏<b>تجزیه اسناد خود میزبانی که توکن های LLM را تا 40 درصد کاهش می دهد</b></p><p><img src="https://ph-files.imgix.net/59606a46-422b-4dd7-a0e2-3363a2f52d4d.png?auto=format&amp;fit=max&amp;w=800" alt="ABBYY FineParser"/></p><p>‏FineParser PDF های آشفته را به داده های تمیز و ساختاری تبدیل می کند که LLM شما واقعاً می تواند از آن استفاده کند. یک کانتینر Docker را روی زیرساخت خود اجرا کنید، یک فایل را در یک API ساده HTTP ارسال کنید، و DocLang (یک نشانه‌گذاری برای LLM‌ها)، JSON با جعبه‌های محدودکننده دقیق پیکسل، یا متن ساده، با جداول و طرح‌بندی دست نخورده را برگردانید. DocLang هزینه های توکن LLM را تا 40 درصد کاهش می دهد. بدون SDK، بدون حساب ابری، بدون قفل. بر اساس بیش از 35 سال تخصص ABBYY در OCR ساخته شده است. رایگان با 1000 صفحه در ماه شروع کنید.</p><p>https://www.fineparser.ai/?utm_source=producthunt&amp;utm_medium=referral&amp;utm_campaign=pla-us-fineparser-producthunt-12-2026&amp;utm_content=listing</p>]]></content:encoded>
+    </item>
+    <item>
       <title>NeedleVox: ‏4 مگابایت ورودی صوتی آفلاین مک برای Vibe Coding</title>
       <link>https://needlevox.hooosberg.com/</link>
       <guid isPermaLink="false">ph-1354884</guid>
       <pubDate>Sat, 19 Dec 2026 00:01:00 -0800</pubDate>
       <description>4 MB offline Mac voice input for Vibe Coding</description>
-      <content:encoded><![CDATA[<p>‏<b>4 مگابایت ورودی صوتی آفلاین مک برای Vibe Coding</b></p><p><img src="https://ph-files.imgix.net/ed4ffef0-9d4d-4f4c-87f6-21aa60154eed.png?auto=format&amp;fit=max&amp;w=800" alt="NeedleVox"/></p><p>‏NeedleVox یک برنامه صوتی به متن بومی Swift با حجم 4 مگابایت برای مک‌های Apple Silicon (macOS 26+) است. به موتور گفتار روی دستگاه اپل با 20 مگابایت رم ضربه می‌زند، پرکننده‌ها را در کمتر از 1 میلی‌ثانیه حذف می‌کند و واژگان فنی شما را با فایل‌های متن ساده محلی توسعه می‌دهد.</p><p>https://needlevox.hooosberg.com/</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>4 مگابایت ورودی صوتی آفلاین مک برای Vibe Coding</b></p><p><img src="https://ph-files.imgix.net/ed4ffef0-9d4d-4f4c-87f6-21aa60154eed.png?auto=format&amp;fit=max&amp;w=800" alt="NeedleVox"/></p><p>‏NeedleVox یک برنامه 4 مگابایتی بومی Swift برای تبدیل صدا به متن برای مک‌های Apple Silicon (macOS 26+) است. به موتور گفتار روی دستگاه اپل با 20 مگابایت رم ضربه می‌زند، پرکننده‌ها را در کمتر از 1 میلی‌ثانیه حذف می‌کند و واژگان فنی شما را با فایل‌های متن ساده محلی توسعه می‌دهد.</p><p>https://needlevox.hooosberg.com/</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
