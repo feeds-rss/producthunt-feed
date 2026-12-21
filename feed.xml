@@ -5,7 +5,7 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:18:59 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 07:00:10 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>ZizkaDB: ‏Open-source compliance database for AI agents</title>
@@ -56,20 +56,20 @@
       <content:encoded><![CDATA[<p>‏<b>Click a Finder window and your save dialog jumps there</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/dae61ec3-0450-40e3-a141-5474d27a01ad/096bbf506475c2652c1c940fac067ec601ef487d27822fa9a98ecdb173b8da04.webp?auto=format&amp;fit=max&amp;w=800" alt="FolderKlick"/></p><p>‏Mac open and save dialogs always start somewhere else, even when the folder you want is already open in Finder. FolderKlick fixes that: click any Finder window and the dialog jumps straight to it. A folder bar under every dialog holds your open folders and favorites, right-click dives into subfolders, the clock shows recent folders from every app, and ⌃⌥O does it all from the keyboard. Free and native for macOS 15+, with no account and no tracking.</p><p>https://benwie.ch/klick</p>]]></content:encoded>
     </item>
     <item>
-      <title>Perch: ‏Your AI coding agents, in the Mac notch</title>
-      <link>https://perchnotch.vercel.app</link>
-      <guid isPermaLink="false">ph-1358824</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Your AI coding agents, in the Mac notch</description>
-      <content:encoded><![CDATA[<p>‏<b>Your AI coding agents, in the Mac notch</b></p><p><img src="https://ph-files.imgix.net/a6259865-1020-4edf-b04c-ccead423a566.png?auto=format&amp;fit=max&amp;w=800" alt="Perch"/></p><p>‏Perch shows your running coding agents in the MacBook notch. See what Claude Code and Codex are doing, which one needs you, and when each plan will run dry at your current pace. It finds ten agents by itself, warns you when two edit the same file, and replays what happened while you were away. Native Swift. Free, with every feature included. No login needed, no analytics.</p><p>https://perchnotch.vercel.app</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Boop Diary: ‏A doodle diary that draws your days for you</title>
       <link>https://apps.apple.com/app/apple-store/id6818434144?pt=129545407&amp;ct=producthunt&amp;mt=8</link>
       <guid isPermaLink="false">ph-1356177</guid>
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
       <description>A doodle diary that draws your days for you</description>
       <content:encoded><![CDATA[<p>‏<b>A doodle diary that draws your days for you</b></p><p><img src="https://ph-files.imgix.net/6b3d0dfe-f281-4cf7-843c-78cc7e66f387.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Boop Diary"/></p><p>‏Journals feel like homework. Boop is a diary that draws: snap a photo and it's redrawn in crayon, add a line and the day's song, tick your habits, and each day becomes a small doodle. A month or a whole year fits on one page. Trips turn into postage stamps on a globe. Free to start.</p><p>https://apps.apple.com/app/apple-store/id6818434144?pt=129545407&amp;ct=producthunt&amp;mt=8</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Perch: ‏Your AI coding agents, in the Mac notch</title>
+      <link>https://perchnotch.vercel.app</link>
+      <guid isPermaLink="false">ph-1358824</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Your AI coding agents, in the Mac notch</description>
+      <content:encoded><![CDATA[<p>‏<b>Your AI coding agents, in the Mac notch</b></p><p><img src="https://ph-files.imgix.net/a6259865-1020-4edf-b04c-ccead423a566.png?auto=format&amp;fit=max&amp;w=800" alt="Perch"/></p><p>‏Perch shows your running coding agents in the MacBook notch. See what Claude Code and Codex are doing, which one needs you, and when each plan will run dry at your current pace. It finds ten agents by itself, warns you when two edit the same file, and replays what happened while you were away. Native Swift. Free, with every feature included. No login needed, no analytics.</p><p>https://perchnotch.vercel.app</p>]]></content:encoded>
     </item>
     <item>
       <title>Upwind: ‏Open-source Next.js runtime for Cloudflare Workers</title>
@@ -80,28 +80,20 @@
       <content:encoded><![CDATA[<p>‏<b>Open-source Next.js runtime for Cloudflare Workers</b></p><p><img src="https://ph-files.imgix.net/9977075a-fc8b-40aa-ab72-b1d0a6cf236b.png?auto=format&amp;fit=max&amp;w=800" alt="Upwind"/></p><p>‏Move your Next.js app from Vercel to Cloudflare Workers without changing your app code. Keep your Next.js version and Turbopack. Cache Components and Server Actions keep working. Try it locally in 3 commands or paste one setup prompt into your coding agent.</p><p>https://stayingupwind.com/docs</p>]]></content:encoded>
     </item>
     <item>
-      <title>Helmo: ‏Your coding agents, in the MacBook notch</title>
-      <link>https://helmo.harbordex.com</link>
-      <guid isPermaLink="false">ph-1360675</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Your coding agents, in the MacBook notch</description>
-      <content:encoded><![CDATA[<p>‏<b>Your coding agents, in the MacBook notch</b></p><p><img src="https://ph-files.imgix.net/8a9030ab-d0cf-4f21-be30-c9c65a9e4185.png?auto=format&amp;fit=max&amp;w=800" alt="Helmo"/></p><p>‏Helmo is a native macOS app that hides in the MacBook notch while Claude Code, Codex and T3 Code work. When an agent needs you, a small wing slides out with a count. Allow or deny the request right from the notch.</p><p>https://helmo.harbordex.com</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Codetik: ‏Small apps for big ideas</title>
-      <link>https://codetik.dev/</link>
-      <guid isPermaLink="false">ph-1306887</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Small apps for big ideas</description>
-      <content:encoded><![CDATA[<p>‏<b>Small apps for big ideas</b></p><p><img src="https://ph-files.imgix.net/18c154a0-c743-4bfd-b917-0cbf1089020b.png?auto=format&amp;fit=max&amp;w=800" alt="Codetik"/></p><p>‏Codetik is where games and tiny apps become content. Describe an idea and an AI agent builds it in minutes. Publish it, and a smart feed shows your tik to people who will love it. No installs, no app stores, no code, no marketing.</p><p>https://codetik.dev/</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Hue: ‏Test your AI agent in simulated Gmail, Slack and more</title>
       <link>https://hue.run</link>
       <guid isPermaLink="false">ph-1368124</guid>
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
       <description>Test your AI agent in simulated Gmail, Slack and more</description>
       <content:encoded><![CDATA[<p>‏<b>Test your AI agent in simulated Gmail, Slack and more</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/563747f6-b629-4206-904e-39051058f647/a03e0e64006d88c882fec5ae0e54c1b71b7209805ae4848692997d5a19b64595.png?auto=format&amp;fit=max&amp;w=800" alt="Hue"/></p><p>‏Hue gives your AI agent a simulated world to practice in. Describe a company and Hue fills copies of the apps your agent uses, like Gmail, Slack, Notion and Salesforce, with months of realistic data. Or rebuild a real situation from your agent's traces. Every run starts from the same state, so you can reproduce failures, check fixes and compare versions without touching real accounts. Access is through the Hue team.</p><p>https://hue.run</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Helmo: ‏Your coding agents, in the MacBook notch</title>
+      <link>https://helmo.harbordex.com</link>
+      <guid isPermaLink="false">ph-1360675</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Your coding agents, in the MacBook notch</description>
+      <content:encoded><![CDATA[<p>‏<b>Your coding agents, in the MacBook notch</b></p><p><img src="https://ph-files.imgix.net/8a9030ab-d0cf-4f21-be30-c9c65a9e4185.png?auto=format&amp;fit=max&amp;w=800" alt="Helmo"/></p><p>‏Helmo is a native macOS app that hides in the MacBook notch while Claude Code, Codex and T3 Code work. When an agent needs you, a small wing slides out with a count. Allow or deny the request right from the notch.</p><p>https://helmo.harbordex.com</p>]]></content:encoded>
     </item>
     <item>
       <title>Rocky: ‏AI Code Review With Your Own Models &amp; Cloud</title>
@@ -112,12 +104,12 @@
       <content:encoded><![CDATA[<p>‏<b>AI Code Review With Your Own Models &amp; Cloud</b></p><p><img src="https://ph-files.imgix.net/67454171-c4c3-4b7b-bbbc-5e59510bc317.png?auto=format&amp;fit=max&amp;w=800" alt="Rocky"/></p><p>‏Rocky reviews GitHub pull requests and can run your app in a sandbox to check what changed in the browser. Choose your review model, bring your own API key or use prepaid credits. Run sandboxes on AWS, Google Cloud, Azure or Fly.io.</p><p>https://rocky.getversive.com/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Circul: ‏Garbage collection days for 1,600+ cities in Japan</title>
-      <link>https://circul.jp/</link>
-      <guid isPermaLink="false">ph-1361224</guid>
+      <title>Codetik: ‏Small apps for big ideas</title>
+      <link>https://codetik.dev/</link>
+      <guid isPermaLink="false">ph-1306887</guid>
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Garbage collection days for 1,600+ cities in Japan</description>
-      <content:encoded><![CDATA[<p>‏<b>Garbage collection days for 1,600+ cities in Japan</b></p><p><img src="https://ph-files.imgix.net/bc169177-f1f6-4e7c-a515-244729393984.png?auto=format&amp;fit=max&amp;w=800" alt="Circul"/></p><p>‏Circul shows which garbage goes out on which day in your neighborhood in Japan. Pick your address to see burnable, plastics, cans and paper days, look up how to sort an item, and get reminders. Built from official city sources. Free on web and iPhone.</p><p>https://circul.jp/</p>]]></content:encoded>
+      <description>Small apps for big ideas</description>
+      <content:encoded><![CDATA[<p>‏<b>Small apps for big ideas</b></p><p><img src="https://ph-files.imgix.net/18c154a0-c743-4bfd-b917-0cbf1089020b.png?auto=format&amp;fit=max&amp;w=800" alt="Codetik"/></p><p>‏Codetik is where games and tiny apps become content. Describe an idea and an AI agent builds it in minutes. Publish it, and a smart feed shows your tik to people who will love it. No installs, no app stores, no code, no marketing.</p><p>https://codetik.dev/</p>]]></content:encoded>
     </item>
     <item>
       <title>Tarry: ‏A personal assistant that runs the AI on your own PC</title>
@@ -126,6 +118,14 @@
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
       <description>A personal assistant that runs the AI on your own PC</description>
       <content:encoded><![CDATA[<p>‏<b>A personal assistant that runs the AI on your own PC</b></p><p><img src="https://ph-files.imgix.net/13178fa9-3436-4d22-9f0c-16d7438f17f5.png?auto=format&amp;fit=max&amp;w=800" alt="Tarry"/></p><p>‏Chat from your phone, and Tarry runs Claude Code or Codex on your own PC, then saves the result as todos, bookmarks, calendar events and notes you can see. One user, one core PC. Free and open source (MIT). Ollama support is coming soon.</p><p>https://tarry.here</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Circul: ‏Garbage collection days for 1,600+ cities in Japan</title>
+      <link>https://circul.jp/</link>
+      <guid isPermaLink="false">ph-1361224</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Garbage collection days for 1,600+ cities in Japan</description>
+      <content:encoded><![CDATA[<p>‏<b>Garbage collection days for 1,600+ cities in Japan</b></p><p><img src="https://ph-files.imgix.net/bc169177-f1f6-4e7c-a515-244729393984.png?auto=format&amp;fit=max&amp;w=800" alt="Circul"/></p><p>‏Circul shows which garbage goes out on which day in your neighborhood in Japan. Pick your address to see burnable, plastics, cans and paper days, look up how to sort an item, and get reminders. Built from official city sources. Free on web and iPhone.</p><p>https://circul.jp/</p>]]></content:encoded>
     </item>
     <item>
       <title>Awake: ‏Keep your Mac awake when you need it</title>
@@ -142,6 +142,14 @@
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
       <description>Your Mac's notch, for coding agents and everyday tools</description>
       <content:encoded><![CDATA[<p>‏<b>Your Mac's notch, for coding agents and everyday tools</b></p><p><img src="https://ph-files.imgix.net/1de9adec-deaa-4fb7-895a-45726e05165e.png?auto=format&amp;fit=max&amp;w=800" alt="NotchOne"/></p><p>‏NotchOne turns your Mac's notch into a control surface. Free with no time limit: music, files with AirDrop, clipboard history, weather, timers and Pomodoro. Pro adds your coding agents: approve Claude Code, Codex, Cursor, Copilot CLI and more right from the notch, see every session at a glance, and track your 5-hour and 7-day usage limits. Works on Macs without a notch too. Pro is $2.99/month or $21 lifetime (launch price until Dec 31), with a 7-day Pro trial and no card needed.</p><p>https://notchone.app</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>EmbeddingGemma for Biomedicine: ‏Google's open biomedical embeddings, from 270M parameters</title>
+      <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed</link>
+      <guid isPermaLink="false">ph-1367803</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Google's open biomedical embeddings, from 270M parameters</description>
+      <content:encoded><![CDATA[<p>‏<b>Google's open biomedical embeddings, from 270M parameters</b></p><p><img src="https://ph-files.imgix.net/5e34a64a-3f08-4793-a147-aed2b8cf19d6.jpeg?auto=format&amp;fit=max&amp;w=800" alt="EmbeddingGemma for Biomedicine"/></p><p>‏EmbeddingGemma Biomed is Google's open embedding model for health AI developers. It turns clinical text, medical images and single-cell gene data into vectors in one shared 768-dimension space for search, classification and RAG. It comes in 270M text-only and 440M text-and-image sizes, plus a 740M unified checkpoint, with 8,192 tokens of context. Per Google, it wins 32 of 33 primary biomedical tasks over baselines.</p><p>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
