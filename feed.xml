@@ -5,151 +5,167 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:00:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:46:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>ZizkaDB: ‏Open-source compliance database for AI agents</title>
-      <link>https://github.com/ZIZKA-AI-SL/ZizkaDB</link>
-      <guid isPermaLink="false">ph-1347844</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Open-source compliance database for AI agents</description>
-      <content:encoded><![CDATA[<p>‏<b>Open-source compliance database for AI agents</b></p><p><img src="https://ph-files.imgix.net/44dc601b-399e-45e8-b1e6-219d7ec7dc93.png?auto=format&amp;fit=max&amp;w=800" alt="ZizkaDB"/></p><p>‏ZizkaDB keeps tamper-evident records of every AI agent decision.</p><p>‏Each event is cryptographically hash-chained, so auditors can verify nothing changed. Replay sessions, show the evidence behind each step, and support EU AI Act, DORA, and GDPR record-keeping, including erasure.</p><p>‏Python and TypeScript SDKs. Open source and self-hosted, or managed cloud hosted in the EU. Built for banking, healthcare, and defense.</p><p>https://github.com/ZIZKA-AI-SL/ZizkaDB</p>]]></content:encoded>
+      <title>Take Take Take: ‏Play chess, improve your game, and share your journey</title>
+      <link>https://taketaketake.com</link>
+      <guid isPermaLink="false">ph-1347771</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Play chess, improve your game, and share your journey</description>
+      <content:encoded><![CDATA[<p>‏<b>Play chess, improve your game, and share your journey</b></p><p><img src="https://ph-files.imgix.net/68988365-b635-46a0-8934-3585aa181104.png?auto=format&amp;fit=max&amp;w=800" alt="Take Take Take"/></p><p>‏Take Take Take is a platform for playing, learning and sharing chess. Play for free on web, iOS and Android, get game reviews, coach sessions and puzzles, and join a community of chess fans. Co-founded by Magnus Carlsen.</p><p>https://taketaketake.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>Morgen MCP: ‏Plan your day by asking Claude or ChatGPT</title>
-      <link>https://www.morgen.so/mcp</link>
-      <guid isPermaLink="false">ph-1353771</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Plan your day by asking Claude or ChatGPT</description>
-      <content:encoded><![CDATA[<p>‏<b>Plan your day by asking Claude or ChatGPT</b></p><p><img src="https://ph-files.imgix.net/d0c77606-1ab0-4c7c-9afc-d38e0c0cfaa8.png?auto=format&amp;fit=max&amp;w=800" alt="Morgen MCP"/></p><p>‏Morgen MCP connects Claude, ChatGPT, Cursor and other AI apps to your Morgen calendars and tasks, so your AI can see and change all your calendars at once (Google, Outlook, iCloud, Fastmail and CalDAV) and read your tasks in Todoist, Notion, Linear, ClickUp, Google Tasks and Microsoft To Do. Ask it to rearrange your week around your priorities or block deep work every morning, and the changes show up in Morgen.</p><p>https://www.morgen.so/mcp</p>]]></content:encoded>
+      <title>Koji: ‏Talk to 100 customers this week without booking one call</title>
+      <link>https://www.koji.so/</link>
+      <guid isPermaLink="false">ph-1349448</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Talk to 100 customers this week without booking one call</description>
+      <content:encoded><![CDATA[<p>‏<b>Talk to 100 customers this week without booking one call</b></p><p><img src="https://ph-files.imgix.net/3194ebf8-b2b2-4aef-a602-c90dfd533c72.webp?auto=format&amp;fit=max&amp;w=800" alt="Koji"/></p><p>‏Koji runs customer interviews for you. Say what you want to learn and it writes the study, invites people and talks to them by voice, chat or phone, asking why when answers are vague. You get findings, real quotes and next steps. Works in Claude.</p><p>https://www.koji.so/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Aureum: ‏Talk to satellites. Track what’s really happening on Earth.</title>
-      <link>https://aureum-eo.ai</link>
-      <guid isPermaLink="false">ph-1369872</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Talk to satellites. Track what’s really happening on Earth.</description>
-      <content:encoded><![CDATA[<p>‏<b>Talk to satellites. Track what’s really happening on Earth.</b></p><p><img src="https://ph-files.imgix.net/7b9479ff-c9e9-471b-935e-bb921dd0a2e1.gif?auto=format&amp;fit=max&amp;w=800" alt="Aureum"/></p><p>‏Aureum satellite intelligence answers your questions about what’s really happening at the places that matter to you: ports, factories, AI data centres & more. Other AIs just read the internet. Other maps just pin raw data on old imagery, leaving you digging.</p><p>https://aureum-eo.ai</p>]]></content:encoded>
+      <title>Boski: ‏Text a shopper that buys, tracks and handles your returns</title>
+      <link>https://boski.com</link>
+      <guid isPermaLink="false">ph-1363286</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Text a shopper that buys, tracks and handles your returns</description>
+      <content:encoded><![CDATA[<p>‏<b>Text a shopper that buys, tracks and handles your returns</b></p><p><img src="https://ph-files.imgix.net/d3f96598-905a-4044-ae84-151d10331725.png?auto=format&amp;fit=max&amp;w=800" alt="Boski"/></p><p>‏Text Boski "running shoes under $120" and it finds the best pair at the best price. It buys only after you say yes, then tracks the delivery and handles the return if they don't fit. It learns your style and sizes, watches your wishlist for price drops and deals with checkout forms and support chats. If Boski orders the wrong item, size or colour, Boski Protection pays to fix it, up to $200. Works on WhatsApp, iMessage, Telegram, iOS, Android, Mac and the web.</p><p>https://boski.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>Fish Audio Realtime1-Mini : ‏Open-weight full-duplex voice agent with 77 ms latency</title>
-      <link>https://fish.audio/realtime1-mini</link>
-      <guid isPermaLink="false">ph-1361495</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Open-weight full-duplex voice agent with 77 ms latency</description>
-      <content:encoded><![CDATA[<p>‏<b>Open-weight full-duplex voice agent with 77 ms latency</b></p><p><img src="https://ph-files.imgix.net/2cc91bf8-2bbd-45c1-9950-c215f9c1f85b.png?auto=format&amp;fit=max&amp;w=800" alt="Fish Audio Realtime1-Mini "/></p><p>‏Fish Audio Realtime1-Mini is an open-weight full-duplex voice agent stack built for live calls, pairing a 35B-A3B audio reasoning model (3B active params) with Fish Audio ATD for 320 ms turn detection across 10 languages. It hits 77-85 ms TTFT, scores 84.9 on Artificial Analysis S2S v2.1 (#1 on Big Bench Audio at 99.7 and τ-Voice 2.0 at 80.7), and serves 640 concurrent ATD sessions on one H200. Try it at fish.audio and fish.ai, or grab the weights on Hugging Face and GitHub.</p><p>https://fish.audio/realtime1-mini</p>]]></content:encoded>
+      <title>Raycast Agents: ‏Run Claude Code and Codex in one Mac app</title>
+      <link>https://www.raycast.com/agents</link>
+      <guid isPermaLink="false">ph-1373303</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Run Claude Code and Codex in one Mac app</description>
+      <content:encoded><![CDATA[<p>‏<b>Run Claude Code and Codex in one Mac app</b></p><p><img src="https://ph-files.imgix.net/c19604c8-42f3-4fed-afff-5db92b9779d5.png?auto=format&amp;fit=max&amp;w=800" alt="Raycast Agents"/></p><p>‏Raycast Agents is a new Mac app for working with Claude Code and Codex. Turn a Linear issue into a pull request, build a dashboard from your data, or have an agent check your inbox every morning. Connect your tools and share what you build. It’s free for personal use with your existing Claude or ChatGPT subscription. Shared projects and threads are in early access.</p><p>https://www.raycast.com/agents</p>]]></content:encoded>
     </item>
     <item>
-      <title>Rebound Mixtape: ‏Make a mixtape for someone, or for the whole world</title>
-      <link>https://joinrebound.co/en/mixtape</link>
-      <guid isPermaLink="false">ph-1338601</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Make a mixtape for someone, or for the whole world</description>
-      <content:encoded><![CDATA[<p>‏<b>Make a mixtape for someone, or for the whole world</b></p><p><img src="https://ph-files.imgix.net/322779ae-e02a-4366-8a9e-2e2fbf3c3116.png?auto=format&amp;fit=max&amp;w=800" alt="Rebound Mixtape"/></p><p>‏Playlists are made. Mixtapes are made for someone. Make a real tape, side A and side B. Record a dedication, design the cover. Give it to someone who matters, or share it with the whole world and watch every play light up on your map.</p><p>https://joinrebound.co/en/mixtape</p>]]></content:encoded>
+      <title>Pitch MCP: ‏Pull context from your tools and generate on-brand decks</title>
+      <link>https://pitch.com/mcp?productId=app.pitch.com&amp;ucc=Wwhv7IOJwOd&amp;celloN=RmxvcmVudA</link>
+      <guid isPermaLink="false">ph-1324216</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Pull context from your tools and generate on-brand decks</description>
+      <content:encoded><![CDATA[<p>‏<b>Pull context from your tools and generate on-brand decks</b></p><p><img src="https://ph-files.imgix.net/149b6a63-3a8e-4796-bcfe-aa01b93fab03.png?auto=format&amp;fit=max&amp;w=800" alt="Pitch MCP"/></p><p>‏Pitch is the agentic presentation platform where professionals collaborate on, create, and deliver winning slide decks — all while staying on brand. Introducing Pitch's MCP and API, you can now ask your AI to pull context from the tools you're already using and generate on-brand, editable, and ready-to-share decks. Get started for free at pitch.com</p><p>https://pitch.com/mcp?productId=app.pitch.com&amp;ucc=Wwhv7IOJwOd&amp;celloN=RmxvcmVudA</p>]]></content:encoded>
     </item>
     <item>
-      <title>FolderKlick: ‏Click a Finder window and your save dialog jumps there</title>
-      <link>https://benwie.ch/klick</link>
-      <guid isPermaLink="false">ph-1368090</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Click a Finder window and your save dialog jumps there</description>
-      <content:encoded><![CDATA[<p>‏<b>Click a Finder window and your save dialog jumps there</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/dae61ec3-0450-40e3-a141-5474d27a01ad/096bbf506475c2652c1c940fac067ec601ef487d27822fa9a98ecdb173b8da04.webp?auto=format&amp;fit=max&amp;w=800" alt="FolderKlick"/></p><p>‏Mac open and save dialogs always start somewhere else, even when the folder you want is already open in Finder. FolderKlick fixes that: click any Finder window and the dialog jumps straight to it. A folder bar under every dialog holds your open folders and favorites, right-click dives into subfolders, the clock shows recent folders from every app, and ⌃⌥O does it all from the keyboard. Free and native for macOS 15+, with no account and no tracking.</p><p>https://benwie.ch/klick</p>]]></content:encoded>
+      <title>Gemini Helium: ‏Faster AI for everyday tasks and parallel agents</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</link>
+      <guid isPermaLink="false">ph-1369965</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Faster AI for everyday tasks and parallel agents</description>
+      <content:encoded><![CDATA[<p>‏<b>Faster AI for everyday tasks and parallel agents</b></p><p><img src="https://ph-files.imgix.net/e99f47ad-3bec-47f6-b645-6ad6ba848f30.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Gemini Helium"/></p><p>‏Gemini Helium is Google's faster, more efficient AI model, succeeding Hydrogen. Built for demanding everyday tasks, large-scale workloads and parallel AI agents, it delivers improved performance and efficiency.</p><p>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Boop Diary: ‏A doodle diary that draws your days for you</title>
-      <link>https://apps.apple.com/app/apple-store/id6818434144?pt=129545407&amp;ct=producthunt&amp;mt=8</link>
-      <guid isPermaLink="false">ph-1356177</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>A doodle diary that draws your days for you</description>
-      <content:encoded><![CDATA[<p>‏<b>A doodle diary that draws your days for you</b></p><p><img src="https://ph-files.imgix.net/6b3d0dfe-f281-4cf7-843c-78cc7e66f387.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Boop Diary"/></p><p>‏Journals feel like homework. Boop is a diary that draws: snap a photo and it's redrawn in crayon, add a line and the day's song, tick your habits, and each day becomes a small doodle. A month or a whole year fits on one page. Trips turn into postage stamps on a globe. Free to start.</p><p>https://apps.apple.com/app/apple-store/id6818434144?pt=129545407&amp;ct=producthunt&amp;mt=8</p>]]></content:encoded>
+      <title>Suno Spin: ‏Slide on any ingredient of your song to reshape it live</title>
+      <link>https://suno.com/spin</link>
+      <guid isPermaLink="false">ph-1373877</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Slide on any ingredient of your song to reshape it live</description>
+      <content:encoded><![CDATA[<p>‏<b>Slide on any ingredient of your song to reshape it live</b></p><p><img src="https://ph-files.imgix.net/d6f7ce79-1849-42c5-b4ba-80ec86170b5c.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Suno Spin"/></p><p>‏Start with a preset, a playlist or a song you made on Suno. Mix genres, adjust instruments and switch vocals with sliders and taps. Spin continuously generates new songs based on your choices, no prompting needed.</p><p>https://suno.com/spin</p>]]></content:encoded>
     </item>
     <item>
-      <title>Perch: ‏Your AI coding agents, in the Mac notch</title>
-      <link>https://perchnotch.vercel.app</link>
-      <guid isPermaLink="false">ph-1358824</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Your AI coding agents, in the Mac notch</description>
-      <content:encoded><![CDATA[<p>‏<b>Your AI coding agents, in the Mac notch</b></p><p><img src="https://ph-files.imgix.net/a6259865-1020-4edf-b04c-ccead423a566.png?auto=format&amp;fit=max&amp;w=800" alt="Perch"/></p><p>‏Perch shows your running coding agents in the MacBook notch. See what Claude Code and Codex are doing, which one needs you, and when each plan will run dry at your current pace. It finds ten agents by itself, warns you when two edit the same file, and replays what happened while you were away. Native Swift. Free, with every feature included. No login needed, no analytics.</p><p>https://perchnotch.vercel.app</p>]]></content:encoded>
+      <title>Tembo Bots: ‏Hire AI teammates that own whole jobs, like QA or on-call</title>
+      <link>https://www.tembo.io/bots</link>
+      <guid isPermaLink="false">ph-1363742</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Hire AI teammates that own whole jobs, like QA or on-call</description>
+      <content:encoded><![CDATA[<p>‏<b>Hire AI teammates that own whole jobs, like QA or on-call</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/dc248e6a-f782-465d-9c6a-1605058a2853/53ff99b71c078b481c3e479447be746566358197dd3c5402f826cf14a06337e9.png?auto=format&amp;fit=max&amp;w=800" alt="Tembo Bots"/></p><p>‏Stop managing sessions. Hire AI teammates that own whole jobs, like QA, on-call or a migration. Give one a goal, like "get checkout onto the new payments SDK before Friday." It splits the work into sessions, runs them on Claude Code, Codex, Cursor or any coding agent with the AI subscriptions you already pay for, and comes back when pull requests are ready for review. It wakes on a schedule or an event like a failed build, works with your other teammates, and asks only when a decision is yours.</p><p>https://www.tembo.io/bots</p>]]></content:encoded>
     </item>
     <item>
-      <title>Upwind: ‏Open-source Next.js runtime for Cloudflare Workers</title>
-      <link>https://stayingupwind.com/docs</link>
-      <guid isPermaLink="false">ph-1364693</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Open-source Next.js runtime for Cloudflare Workers</description>
-      <content:encoded><![CDATA[<p>‏<b>Open-source Next.js runtime for Cloudflare Workers</b></p><p><img src="https://ph-files.imgix.net/9977075a-fc8b-40aa-ab72-b1d0a6cf236b.png?auto=format&amp;fit=max&amp;w=800" alt="Upwind"/></p><p>‏Move your Next.js app from Vercel to Cloudflare Workers without changing your app code. Keep your Next.js version and Turbopack. Cache Components and Server Actions keep working. Try it locally in 3 commands or paste one setup prompt into your coding agent.</p><p>https://stayingupwind.com/docs</p>]]></content:encoded>
+      <title>Elyx: ‏Design in your repo, by hand or with any AI agent</title>
+      <link>https://elyx.design/</link>
+      <guid isPermaLink="false">ph-1368006</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Design in your repo, by hand or with any AI agent</description>
+      <content:encoded><![CDATA[<p>‏<b>Design in your repo, by hand or with any AI agent</b></p><p><img src="https://ph-files.imgix.net/d4b1fef4-b2fc-4b5f-a23e-3a345b0da20e.png?auto=format&amp;fit=max&amp;w=800" alt="Elyx"/></p><p>‏Design in your repo, by hand or with any AI agent. Elyx saves every screen as a readable .elyx file next to your code. Compare directions side by side on an infinite canvas and fix details by eye. Hand the work to a team of Jets, Elyx's built-in agents, or run it from Claude Code, Codex or any agent with the free CLI. Then share a link anyone can comment on. The editor and CLI are free on macOS, Windows and Linux.</p><p>https://elyx.design/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Hue: ‏Test your AI agent in simulated Gmail, Slack and more</title>
-      <link>https://hue.run</link>
-      <guid isPermaLink="false">ph-1368124</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Test your AI agent in simulated Gmail, Slack and more</description>
-      <content:encoded><![CDATA[<p>‏<b>Test your AI agent in simulated Gmail, Slack and more</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/563747f6-b629-4206-904e-39051058f647/a03e0e64006d88c882fec5ae0e54c1b71b7209805ae4848692997d5a19b64595.png?auto=format&amp;fit=max&amp;w=800" alt="Hue"/></p><p>‏Hue gives your AI agent a simulated world to practice in. Describe a company and Hue fills copies of the apps your agent uses, like Gmail, Slack, Notion and Salesforce, with months of realistic data. Or rebuild a real situation from your agent's traces. Every run starts from the same state, so you can reproduce failures, check fixes and compare versions without touching real accounts. Access is through the Hue team.</p><p>https://hue.run</p>]]></content:encoded>
+      <title>AgentWeb: ‏The action layer for agents across the signed-in web</title>
+      <link>https://www.agentweb.us</link>
+      <guid isPermaLink="false">ph-1371368</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>The action layer for agents across the signed-in web</description>
+      <content:encoded><![CDATA[<p>‏<b>The action layer for agents across the signed-in web</b></p><p><img src="https://ph-files.imgix.net/02f04e45-331b-40e3-a49f-5a1c4d3152f8.png?auto=format&amp;fit=max&amp;w=800" alt="AgentWeb"/></p><p>‏AgentWeb is the action layer for agents. It lets agents take action on behalf of your customers on websites that don't have APIs, and builds deeper APIs for sites that do, like LinkedIn and Amazon. It gets through bot protection on basically any website. Built for builders and startup teams that rely on browser use or computer use. Open to everyone: sign up and try it.</p><p>https://www.agentweb.us</p>]]></content:encoded>
     </item>
     <item>
-      <title>Helmo: ‏Your coding agents, in the MacBook notch</title>
-      <link>https://helmo.harbordex.com</link>
-      <guid isPermaLink="false">ph-1360675</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Your coding agents, in the MacBook notch</description>
-      <content:encoded><![CDATA[<p>‏<b>Your coding agents, in the MacBook notch</b></p><p><img src="https://ph-files.imgix.net/8a9030ab-d0cf-4f21-be30-c9c65a9e4185.png?auto=format&amp;fit=max&amp;w=800" alt="Helmo"/></p><p>‏Helmo is a native macOS app that hides in the MacBook notch while Claude Code, Codex and T3 Code work. When an agent needs you, a small wing slides out with a count. Allow or deny the request right from the notch.</p><p>https://helmo.harbordex.com</p>]]></content:encoded>
+      <title>OpenWaka: ‏An open-source AI employee for your whole team</title>
+      <link>https://openwaka.com/</link>
+      <guid isPermaLink="false">ph-1364713</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>An open-source AI employee for your whole team</description>
+      <content:encoded><![CDATA[<p>‏<b>An open-source AI employee for your whole team</b></p><p><img src="https://ph-files.imgix.net/a3319e4a-20d4-4c86-b214-5a23b689379d.png?auto=format&amp;fit=max&amp;w=800" alt="OpenWaka"/></p><p>‏OpenWaka is your team’s AI employee and the open-source alternative to Viktor.</p><p>‏Hire Waka in Slack, WhatsApp or Telegram and connect your apps. With 1,700+ app integrations and 6,000+ external data APIs, Waka can research competitors, analyze business data, generate reports and find sales leads.</p><p>‏Give Waka a job and get the finished work back. Share skills and memory across your team, or self-host OpenWaka on Vercel.</p><p>https://openwaka.com/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Rocky: ‏AI Code Review With Your Own Models &amp; Cloud</title>
-      <link>https://rocky.getversive.com/</link>
-      <guid isPermaLink="false">ph-1369142</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>AI Code Review With Your Own Models &amp; Cloud</description>
-      <content:encoded><![CDATA[<p>‏<b>AI Code Review With Your Own Models &amp; Cloud</b></p><p><img src="https://ph-files.imgix.net/67454171-c4c3-4b7b-bbbc-5e59510bc317.png?auto=format&amp;fit=max&amp;w=800" alt="Rocky"/></p><p>‏Rocky reviews GitHub pull requests and can run your app in a sandbox to check what changed in the browser. Choose your review model, bring your own API key or use prepaid credits. Run sandboxes on AWS, Google Cloud, Azure or Fly.io.</p><p>https://rocky.getversive.com/</p>]]></content:encoded>
+      <title>CodeRabbit Secure: ‏Agentic security to fix hidden risks in your code</title>
+      <link>https://www.coderabbit.ai/secure?utm_campaign=dub_affiliate&amp;utm_term=fmerian&amp;via=security&amp;dub_id=gf95e3HC4TgBj3ip&amp;ref=producthunt&amp;utm_source=producthunt</link>
+      <guid isPermaLink="false">ph-1303257</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Agentic security to fix hidden risks in your code</description>
+      <content:encoded><![CDATA[<p>‏<b>Agentic security to fix hidden risks in your code</b></p><p><img src="https://ph-files.imgix.net/2a4a8862-e21c-4cdd-9502-f98dfb3a1f4e.jpeg?auto=format&amp;fit=max&amp;w=800" alt="CodeRabbit Secure"/></p><p>‏CodeRabbit Secure uses semantic analysis and agentic reasoning to find and help fix security vulnerabilities in your codebase. It reasons about how your application works, assesses real-world risk, and brings agentic security into your team’s development workflow.</p><p>https://www.coderabbit.ai/secure?utm_campaign=dub_affiliate&amp;utm_term=fmerian&amp;via=security&amp;dub_id=gf95e3HC4TgBj3ip&amp;ref=producthunt&amp;utm_source=producthunt</p>]]></content:encoded>
     </item>
     <item>
-      <title>Codetik: ‏Small apps for big ideas</title>
-      <link>https://codetik.dev/</link>
-      <guid isPermaLink="false">ph-1306887</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Small apps for big ideas</description>
-      <content:encoded><![CDATA[<p>‏<b>Small apps for big ideas</b></p><p><img src="https://ph-files.imgix.net/18c154a0-c743-4bfd-b917-0cbf1089020b.png?auto=format&amp;fit=max&amp;w=800" alt="Codetik"/></p><p>‏Codetik is where games and tiny apps become content. Describe an idea and an AI agent builds it in minutes. Publish it, and a smart feed shows your tik to people who will love it. No installs, no app stores, no code, no marketing.</p><p>https://codetik.dev/</p>]]></content:encoded>
+      <title>SEO MCP by Screpy: ‏Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex</title>
+      <link>https://screpy.com/feature/seo-mcp/</link>
+      <guid isPermaLink="false">ph-1372935</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex</description>
+      <content:encoded><![CDATA[<p>‏<b>Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex</b></p><p><img src="https://ph-files.imgix.net/87edf640-ad92-40df-b591-8bee6ffe2a0f.gif?auto=format&amp;fit=max&amp;w=800" alt="SEO MCP by Screpy"/></p><p>‏Connect your SEO data to ChatGPT, Claude, Cursor, and other AI assistants through Screpy MCP. Ask why your traffic dropped, find broken links, uncover backlink opportunities, and see how AI mentions your brand. With 64 SEO tools available directly in your conversation, you can investigate issues, track keywords, and launch site audits without switching tabs.</p><p>https://screpy.com/feature/seo-mcp/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Tarry: ‏A personal assistant that runs the AI on your own PC</title>
-      <link>https://tarry.here</link>
-      <guid isPermaLink="false">ph-1372290</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>A personal assistant that runs the AI on your own PC</description>
-      <content:encoded><![CDATA[<p>‏<b>A personal assistant that runs the AI on your own PC</b></p><p><img src="https://ph-files.imgix.net/13178fa9-3436-4d22-9f0c-16d7438f17f5.png?auto=format&amp;fit=max&amp;w=800" alt="Tarry"/></p><p>‏Chat from your phone, and Tarry runs Claude Code or Codex on your own PC, then saves the result as todos, bookmarks, calendar events and notes you can see. One user, one core PC. Free and open source (MIT). Ollama support is coming soon.</p><p>https://tarry.here</p>]]></content:encoded>
+      <title>Year of Travel: ‏Your year of travel, drawn on a globe</title>
+      <link>https://yearoftravel.com</link>
+      <guid isPermaLink="false">ph-1372108</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Your year of travel, drawn on a globe</description>
+      <content:encoded><![CDATA[<p>‏<b>Your year of travel, drawn on a globe</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/c8285802-8905-4fe1-a910-98de43b285d5/914d8e41ad2015a61c7b571ca1192ecaef0c3b6efdcf09edfa42fd2331465de2.png?auto=format&amp;fit=max&amp;w=800" alt="Year of Travel"/></p><p>‏Tell it where you went, in plain words or by hand, and watch your year draw itself on a stylised globe. Every flight, train, drive, bus, ferry and bike ride gets its own line, photos and notes pop up where they happened, and a year in review adds up the distance, countries and longest leg. Pick one of ten looks, then share it as a poster or a video. Free to make, no account needed: your trips stay in your browser.</p><p>https://yearoftravel.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>Circul: ‏Garbage collection days for 1,600+ cities in Japan</title>
-      <link>https://circul.jp/</link>
-      <guid isPermaLink="false">ph-1361224</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Garbage collection days for 1,600+ cities in Japan</description>
-      <content:encoded><![CDATA[<p>‏<b>Garbage collection days for 1,600+ cities in Japan</b></p><p><img src="https://ph-files.imgix.net/bc169177-f1f6-4e7c-a515-244729393984.png?auto=format&amp;fit=max&amp;w=800" alt="Circul"/></p><p>‏Circul shows which garbage goes out on which day in your neighborhood in Japan. Pick your address to see burnable, plastics, cans and paper days, look up how to sort an item, and get reminders. Built from official city sources. Free on web and iPhone.</p><p>https://circul.jp/</p>]]></content:encoded>
+      <title>Readwise Books: ‏Buy, read, and track all your books in one beautiful place</title>
+      <link>https://readwise.io/books</link>
+      <guid isPermaLink="false">ph-1373831</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Buy, read, and track all your books in one beautiful place</description>
+      <content:encoded><![CDATA[<p>‏<b>Buy, read, and track all your books in one beautiful place</b></p><p><img src="https://ph-files.imgix.net/c9f88faf-712a-455c-b552-c222d255f179.webp?auto=format&amp;fit=max&amp;w=800" alt="Readwise Books"/></p><p>‏Readwise Books automatically tracks your reading time, pace and progress. Read your own EPUBs, connect your Kindle and Audible libraries, or log a reading session with a paperback by taking photos of the pages.</p><p>https://readwise.io/books</p>]]></content:encoded>
     </item>
     <item>
-      <title>Awake: ‏Keep your Mac awake when you need it</title>
-      <link>https://awake.dawidw.pl</link>
-      <guid isPermaLink="false">ph-1363173</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Keep your Mac awake when you need it</description>
-      <content:encoded><![CDATA[<p>‏<b>Keep your Mac awake when you need it</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/85b361f8-462f-4cb3-9f20-a49e7ae03e88/1928520c5555ea4f7ad21891c4817cce3fbb8247633925663e92e17f1db3299c.png?auto=format&amp;fit=max&amp;w=800" alt="Awake"/></p><p>‏A small native menu bar app that keeps your Mac awake when you ask.</p><p>‏Leave it on, set a sunset timer, pick a time of day, or stay awake until a chosen app quits. Optional login start, menu bar countdown, display sleep, and off-on-battery.</p><p>‏Native Swift and SwiftUI for macOS 13 or later. A one-time purchase of $5.</p><p>https://awake.dawidw.pl</p>]]></content:encoded>
+      <title>Cape: ‏Visual canvas for agents + humans to design together</title>
+      <link>https://cape.so/</link>
+      <guid isPermaLink="false">ph-1373532</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Visual canvas for agents + humans to design together</description>
+      <content:encoded><![CDATA[<p>‏<b>Visual canvas for agents + humans to design together</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/598db86e-bcc8-45ed-84e6-20f07b5a4a5e/04992c8f0062e8f026ca58fc8e7c10703caa98ef508a6eea07d4c65b33b99523.png?auto=format&amp;fit=max&amp;w=800" alt="Cape"/></p><p>‏Ask Claude Code, Cursor or Codex to design three versions of a screen side by side. Edit any layer yourself or pin a comment right where you want a change. Select a frame and ask your agent to build it with your own components. Cape is a native Mac app written in Rust. Your designs live on your Mac as HTML and CSS. Local files and MCP calls are free and unlimited. No Cape account needed.</p><p>https://cape.so/</p>]]></content:encoded>
     </item>
     <item>
-      <title>NotchOne: ‏Your Mac's notch, for coding agents and everyday tools</title>
-      <link>https://notchone.app</link>
-      <guid isPermaLink="false">ph-1362727</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Your Mac's notch, for coding agents and everyday tools</description>
-      <content:encoded><![CDATA[<p>‏<b>Your Mac's notch, for coding agents and everyday tools</b></p><p><img src="https://ph-files.imgix.net/1de9adec-deaa-4fb7-895a-45726e05165e.png?auto=format&amp;fit=max&amp;w=800" alt="NotchOne"/></p><p>‏NotchOne turns your Mac's notch into a control surface. Free with no time limit: music, files with AirDrop, clipboard history, weather, timers and Pomodoro. Pro adds your coding agents: approve Claude Code, Codex, Cursor, Copilot CLI and more right from the notch, see every session at a glance, and track your 5-hour and 7-day usage limits. Works on Macs without a notch too. Pro is $2.99/month or $21 lifetime (launch price until Dec 31), with a 7-day Pro trial and no card needed.</p><p>https://notchone.app</p>]]></content:encoded>
+      <title>Descript Expand Frame &amp; Erase: ‏Reframe videos and remove objects without a reshoot</title>
+      <link>https://www.descript.com</link>
+      <guid isPermaLink="false">ph-1373229</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Reframe videos and remove objects without a reshoot</description>
+      <content:encoded><![CDATA[<p>‏<b>Reframe videos and remove objects without a reshoot</b></p><p><img src="https://ph-files.imgix.net/df3a14aa-2153-4f54-87d6-6c4e372a6269.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Descript Expand Frame &amp; Erase"/></p><p>‏Turn a horizontal shot into a vertical clip by extending the scene beyond its edges. Descript also lets you select a distraction, like a boom mic, and erase or replace it. Erase & replace uses AI credits in the Descript app.</p><p>https://www.descript.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>EmbeddingGemma for Biomedicine: ‏Google's open biomedical embeddings, from 270M parameters</title>
-      <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed</link>
-      <guid isPermaLink="false">ph-1367803</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Google's open biomedical embeddings, from 270M parameters</description>
-      <content:encoded><![CDATA[<p>‏<b>Google's open biomedical embeddings, from 270M parameters</b></p><p><img src="https://ph-files.imgix.net/5e34a64a-3f08-4793-a147-aed2b8cf19d6.jpeg?auto=format&amp;fit=max&amp;w=800" alt="EmbeddingGemma for Biomedicine"/></p><p>‏EmbeddingGemma Biomed is Google's open embedding model for health AI developers. It turns clinical text, medical images and single-cell gene data into vectors in one shared 768-dimension space for search, classification and RAG. It comes in 270M text-only and 440M text-and-image sizes, plus a 740M unified checkpoint, with 8,192 tokens of context. Per Google, it wins 32 of 33 primary biomedical tasks over baselines.</p><p>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed</p>]]></content:encoded>
+      <title>A1152 Mouse Performance: ‏Bring your 20-year-old wired Apple Mouse up to speed</title>
+      <link>https://apps.microsoft.com/detail/9mzlwm3cdqjh?cid=DevShareMCLPCS&amp;hl=en-US&amp;gl=US</link>
+      <guid isPermaLink="false">ph-1373903</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Bring your 20-year-old wired Apple Mouse up to speed</description>
+      <content:encoded><![CDATA[<p>‏<b>Bring your 20-year-old wired Apple Mouse up to speed</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/3bbbca76-f707-49c7-b588-cf80afbd23ae/471fd7f575f45d6eceabb2fe244f517b66f23b3330005fdf4af1b0870014435a.png?auto=format&amp;fit=max&amp;w=800" alt="A1152 Mouse Performance"/></p><p>‏Turn a $5 wired Apple Mouse (A1152, 2005–2012) into a modern Windows mouse. Hold a key to right-click, use the scroll ball for tabs, volume, zoom or window switching, map the side squeeze, tune speed and acceleration with guided calibration, and pick from 8 high-res cursor sets. Save profiles for code, writing and design.</p><p>‏Independent app by Northeastern Software Services LLC. Not affiliated with Apple Inc.</p><p>https://apps.microsoft.com/detail/9mzlwm3cdqjh?cid=DevShareMCLPCS&amp;hl=en-US&amp;gl=US</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lake Browser: ‏Private iPhone browser where your data + AI stays on device</title>
+      <link>https://apps.apple.com/app/id6833694926</link>
+      <guid isPermaLink="false">ph-1366624</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Private iPhone browser where your data + AI stays on device</description>
+      <content:encoded><![CDATA[<p>‏<b>Private iPhone browser where your data + AI stays on device</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/346f30f6-a7e3-44c2-b5bc-432b81a2bfa7/fe7b207009f75921fdc0e2eafaa4c0ebb22e9584f831f7be1d9035de562b37a3.png?auto=format&amp;fit=max&amp;w=800" alt="Lake Browser"/></p><p>‏Lake is a private browser for iPhone that's a joy to use.</p><p>‏Most browsers send your data to remote AI models. Lake keeps your history, searches and tabs on your phone, and its AI runs there too.</p><p>‏No account. Ads and trackers blocked. Free, and "Data Not Collected" on the App Store.</p><p>‏Your data belongs to you, and only you.</p><p>https://apps.apple.com/app/id6833694926</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Add to Sheets for Chrome: ‏Save to Google Sheets without switching tabs</title>
+      <link>https://www.addtosheets.com/</link>
+      <guid isPermaLink="false">ph-1372999</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Save to Google Sheets without switching tabs</description>
+      <content:encoded><![CDATA[<p>‏<b>Save to Google Sheets without switching tabs</b></p><p><img src="https://ph-files.imgix.net/a1990478-eb76-4b50-9060-b3250e10b148.png?auto=format&amp;fit=max&amp;w=800" alt="Add to Sheets for Chrome"/></p><p>‏Right-click to save text, links, images and more directly to Google Sheets without switching tabs. Collect email addresses across multiple tabs, save entire rows of data and import web tables with their links intact.</p><p>‏Now you can also capture part of any page and save it directly to a Google Sheets cell or a Google Drive folder for free. With Pro, automatically log screenshot links, page URLs and timestamps in the same row.</p><p>https://www.addtosheets.com/</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
