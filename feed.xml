@@ -5,143 +5,143 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 20 Dec 2026 20:27:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:18:59 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>ZizkaDB: ‏پایگاه داده انطباق منبع باز برای عوامل هوش مصنوعی</title>
+      <title>ZizkaDB: ‏Open-source compliance database for AI agents</title>
       <link>https://github.com/ZIZKA-AI-SL/ZizkaDB</link>
       <guid isPermaLink="false">ph-1347844</guid>
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
       <description>Open-source compliance database for AI agents</description>
-      <content:encoded><![CDATA[<p>‏<b>پایگاه داده انطباق منبع باز برای عوامل هوش مصنوعی</b></p><p><img src="https://ph-files.imgix.net/44dc601b-399e-45e8-b1e6-219d7ec7dc93.png?auto=format&amp;fit=max&amp;w=800" alt="ZizkaDB"/></p><p>‏ZizkaDB سوابق غیرقابل دستکاری هر تصمیم عامل هوش مصنوعی را نگه می دارد.</p><p>‏هر رویداد از نظر رمزنگاری دارای هش زنجیره ای است، بنابراین حسابرسان می توانند تأیید کنند که هیچ چیز تغییر نکرده است. جلسات بازپخش، شواهد پشت هر مرحله را نشان می‌دهد و از قانون هوش مصنوعی اتحادیه اروپا، DORA و ثبت سوابق GDPR، از جمله پاک کردن، پشتیبانی می‌کند.</p><p>‏SDK های پایتون و TypeScript. منبع باز و خود میزبانی یا ابر مدیریت شده در اتحادیه اروپا. برای بانکداری، مراقبت های بهداشتی و دفاعی ساخته شده است.</p><p>https://github.com/ZIZKA-AI-SL/ZizkaDB</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>Open-source compliance database for AI agents</b></p><p><img src="https://ph-files.imgix.net/44dc601b-399e-45e8-b1e6-219d7ec7dc93.png?auto=format&amp;fit=max&amp;w=800" alt="ZizkaDB"/></p><p>‏ZizkaDB keeps tamper-evident records of every AI agent decision.</p><p>‏Each event is cryptographically hash-chained, so auditors can verify nothing changed. Replay sessions, show the evidence behind each step, and support EU AI Act, DORA, and GDPR record-keeping, including erasure.</p><p>‏Python and TypeScript SDKs. Open source and self-hosted, or managed cloud hosted in the EU. Built for banking, healthcare, and defense.</p><p>https://github.com/ZIZKA-AI-SL/ZizkaDB</p>]]></content:encoded>
     </item>
     <item>
-      <title>Morgen MCP: ‏با پرسیدن از کلود یا ChatGPT، روز خود را برنامه ریزی کنید</title>
+      <title>Morgen MCP: ‏Plan your day by asking Claude or ChatGPT</title>
       <link>https://www.morgen.so/mcp</link>
       <guid isPermaLink="false">ph-1353771</guid>
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
       <description>Plan your day by asking Claude or ChatGPT</description>
-      <content:encoded><![CDATA[<p>‏<b>با پرسیدن از کلود یا ChatGPT، روز خود را برنامه ریزی کنید</b></p><p><img src="https://ph-files.imgix.net/d0c77606-1ab0-4c7c-9afc-d38e0c0cfaa8.png?auto=format&amp;fit=max&amp;w=800" alt="Morgen MCP"/></p><p>‏Morgen MCP Claude، ChatGPT، Cursor و سایر برنامه‌های هوش مصنوعی را به تقویم‌ها و وظایف مورگن شما متصل می‌کند، بنابراین هوش مصنوعی شما می‌تواند همه تقویم‌های شما (Google، Outlook، iCloud، Fastmail و CalDAV) را به‌طور هم‌زمان ببیند و تغییر دهد و وظایف شما را در Todoist، Notion، Linear، ClickUp، To Do Taks و Microsoft بخواند. از آن بخواهید که هفته شما را حول اولویت های شما تنظیم کند یا کار عمیق را هر روز صبح مسدود کند، و تغییرات در Morgen نشان داده می شود.</p><p>https://www.morgen.so/mcp</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>Plan your day by asking Claude or ChatGPT</b></p><p><img src="https://ph-files.imgix.net/d0c77606-1ab0-4c7c-9afc-d38e0c0cfaa8.png?auto=format&amp;fit=max&amp;w=800" alt="Morgen MCP"/></p><p>‏Morgen MCP connects Claude, ChatGPT, Cursor and other AI apps to your Morgen calendars and tasks, so your AI can see and change all your calendars at once (Google, Outlook, iCloud, Fastmail and CalDAV) and read your tasks in Todoist, Notion, Linear, ClickUp, Google Tasks and Microsoft To Do. Ask it to rearrange your week around your priorities or block deep work every morning, and the changes show up in Morgen.</p><p>https://www.morgen.so/mcp</p>]]></content:encoded>
     </item>
     <item>
-      <title>Aureum: ‏با ماهواره ها صحبت کنید ردیابی آنچه واقعاً روی زمین اتفاق می افتد.</title>
+      <title>Aureum: ‏Talk to satellites. Track what’s really happening on Earth.</title>
       <link>https://aureum-eo.ai</link>
       <guid isPermaLink="false">ph-1369872</guid>
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
       <description>Talk to satellites. Track what’s really happening on Earth.</description>
-      <content:encoded><![CDATA[<p>‏<b>با ماهواره ها صحبت کنید ردیابی آنچه واقعاً روی زمین اتفاق می افتد.</b></p><p><img src="https://ph-files.imgix.net/7b9479ff-c9e9-471b-935e-bb921dd0a2e1.gif?auto=format&amp;fit=max&amp;w=800" alt="Aureum"/></p><p>‏هوش ماهواره‌ای Aureum به سؤالات شما در مورد آنچه واقعاً در مکان‌هایی که برای شما مهم است رخ می‌دهد پاسخ می‌دهد: بنادر، کارخانه‌ها، مراکز داده هوش مصنوعی و موارد دیگر. سایر هوش مصنوعی ها فقط اینترنت را می خوانند. نقشه‌های دیگر فقط داده‌های خام را روی تصاویر قدیمی سنجاق می‌کنند و شما را مجبور به حفاری می‌کنند.</p><p>https://aureum-eo.ai</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>Talk to satellites. Track what’s really happening on Earth.</b></p><p><img src="https://ph-files.imgix.net/7b9479ff-c9e9-471b-935e-bb921dd0a2e1.gif?auto=format&amp;fit=max&amp;w=800" alt="Aureum"/></p><p>‏Aureum satellite intelligence answers your questions about what’s really happening at the places that matter to you: ports, factories, AI data centres & more. Other AIs just read the internet. Other maps just pin raw data on old imagery, leaving you digging.</p><p>https://aureum-eo.ai</p>]]></content:encoded>
     </item>
     <item>
-      <title>Fish Audio Realtime1-Mini : ‏عامل صوتی تمام دوبلکس وزن باز با تأخیر 77 میلی ثانیه</title>
+      <title>Fish Audio Realtime1-Mini : ‏Open-weight full-duplex voice agent with 77 ms latency</title>
       <link>https://fish.audio/realtime1-mini</link>
       <guid isPermaLink="false">ph-1361495</guid>
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
       <description>Open-weight full-duplex voice agent with 77 ms latency</description>
-      <content:encoded><![CDATA[<p>‏<b>عامل صوتی تمام دوبلکس وزن باز با تأخیر 77 میلی ثانیه</b></p><p><img src="https://ph-files.imgix.net/2cc91bf8-2bbd-45c1-9950-c215f9c1f85b.png?auto=format&amp;fit=max&amp;w=800" alt="Fish Audio Realtime1-Mini "/></p><p>‏Fish Audio Realtime1-Mini یک پشته عامل صوتی تمام دوبلکس با وزن باز است که برای تماس‌های زنده ساخته شده است و مدل استدلال صوتی 35B-A3B (پارام‌های فعال 3B) را با Fish Audio ATD برای تشخیص نوبت 320 میلی‌ثانیه در 10 زبان جفت می‌کند. TTFT 77 تا 85 میلی‌ثانیه می‌رسد، امتیاز 84.9 در تحلیل مصنوعی S2S نسخه 2.1 (# 1 در Big Bench Audio در 99.7 و τ-Voice 2.0 در 80.7)، و 640 جلسه ATD همزمان در یک H200 ارائه می‌شود. آن را در fish.audio و fish.ai امتحان کنید، یا وزنه ها را در Hugging Face و GitHub بگیرید.</p><p>https://fish.audio/realtime1-mini</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>Open-weight full-duplex voice agent with 77 ms latency</b></p><p><img src="https://ph-files.imgix.net/2cc91bf8-2bbd-45c1-9950-c215f9c1f85b.png?auto=format&amp;fit=max&amp;w=800" alt="Fish Audio Realtime1-Mini "/></p><p>‏Fish Audio Realtime1-Mini is an open-weight full-duplex voice agent stack built for live calls, pairing a 35B-A3B audio reasoning model (3B active params) with Fish Audio ATD for 320 ms turn detection across 10 languages. It hits 77-85 ms TTFT, scores 84.9 on Artificial Analysis S2S v2.1 (#1 on Big Bench Audio at 99.7 and τ-Voice 2.0 at 80.7), and serves 640 concurrent ATD sessions on one H200. Try it at fish.audio and fish.ai, or grab the weights on Hugging Face and GitHub.</p><p>https://fish.audio/realtime1-mini</p>]]></content:encoded>
     </item>
     <item>
-      <title>Rebound Mixtape: ‏یک میکس برای کسی یا برای کل دنیا بسازید</title>
+      <title>Rebound Mixtape: ‏Make a mixtape for someone, or for the whole world</title>
       <link>https://joinrebound.co/en/mixtape</link>
       <guid isPermaLink="false">ph-1338601</guid>
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
       <description>Make a mixtape for someone, or for the whole world</description>
-      <content:encoded><![CDATA[<p>‏<b>یک میکس برای کسی یا برای کل دنیا بسازید</b></p><p><img src="https://ph-files.imgix.net/322779ae-e02a-4366-8a9e-2e2fbf3c3116.png?auto=format&amp;fit=max&amp;w=800" alt="Rebound Mixtape"/></p><p>‏لیست پخش ساخته شده است. میکس تیپ برای کسی ساخته شده است. یک نوار واقعی، سمت A و سمت B بسازید. تقدیم را ضبط کنید، جلد را طراحی کنید. آن را به کسی بدهید که مهم است، یا آن را با تمام دنیا به اشتراک بگذارید و نور هر بازی را در نقشه خود تماشا کنید.</p><p>https://joinrebound.co/en/mixtape</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>Make a mixtape for someone, or for the whole world</b></p><p><img src="https://ph-files.imgix.net/322779ae-e02a-4366-8a9e-2e2fbf3c3116.png?auto=format&amp;fit=max&amp;w=800" alt="Rebound Mixtape"/></p><p>‏Playlists are made. Mixtapes are made for someone. Make a real tape, side A and side B. Record a dedication, design the cover. Give it to someone who matters, or share it with the whole world and watch every play light up on your map.</p><p>https://joinrebound.co/en/mixtape</p>]]></content:encoded>
     </item>
     <item>
-      <title>FolderKlick: ‏روی یک پنجره Finder کلیک کنید و محاوره ذخیره شما در آنجا پرش می کند</title>
+      <title>FolderKlick: ‏Click a Finder window and your save dialog jumps there</title>
       <link>https://benwie.ch/klick</link>
       <guid isPermaLink="false">ph-1368090</guid>
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
       <description>Click a Finder window and your save dialog jumps there</description>
-      <content:encoded><![CDATA[<p>‏<b>روی یک پنجره Finder کلیک کنید و محاوره ذخیره شما در آنجا پرش می کند</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/dae61ec3-0450-40e3-a141-5474d27a01ad/096bbf506475c2652c1c940fac067ec601ef487d27822fa9a98ecdb173b8da04.webp?auto=format&amp;fit=max&amp;w=800" alt="FolderKlick"/></p><p>‏مکالمه‌های باز و ذخیره مک همیشه از جای دیگری شروع می‌شوند، حتی زمانی که پوشه مورد نظر شما از قبل در Finder باز است. FolderKlick رفع می کند که: روی هر پنجره Finder کلیک کنید و گفتگو مستقیماً به آن می پرد. یک نوار پوشه در زیر هر دیالوگ پوشه‌های باز و موارد دلخواه شما را نگه می‌دارد، روی زیرپوشه‌ها کلیک راست کنید، ساعت پوشه‌های اخیر را از هر برنامه نشان می‌دهد، و ⌃⌥O همه این کارها را از صفحه‌کلید انجام می‌دهد. رایگان و بومی برای macOS 15+، بدون حساب و بدون ردیابی.</p><p>https://benwie.ch/klick</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>Click a Finder window and your save dialog jumps there</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/dae61ec3-0450-40e3-a141-5474d27a01ad/096bbf506475c2652c1c940fac067ec601ef487d27822fa9a98ecdb173b8da04.webp?auto=format&amp;fit=max&amp;w=800" alt="FolderKlick"/></p><p>‏Mac open and save dialogs always start somewhere else, even when the folder you want is already open in Finder. FolderKlick fixes that: click any Finder window and the dialog jumps straight to it. A folder bar under every dialog holds your open folders and favorites, right-click dives into subfolders, the clock shows recent folders from every app, and ⌃⌥O does it all from the keyboard. Free and native for macOS 15+, with no account and no tracking.</p><p>https://benwie.ch/klick</p>]]></content:encoded>
     </item>
     <item>
-      <title>Perch: ‏عوامل کدنویسی هوش مصنوعی شما، در بریدگی مک</title>
+      <title>Perch: ‏Your AI coding agents, in the Mac notch</title>
       <link>https://perchnotch.vercel.app</link>
       <guid isPermaLink="false">ph-1358824</guid>
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
       <description>Your AI coding agents, in the Mac notch</description>
-      <content:encoded><![CDATA[<p>‏<b>عوامل کدنویسی هوش مصنوعی شما، در بریدگی مک</b></p><p><img src="https://ph-files.imgix.net/a6259865-1020-4edf-b04c-ccead423a566.png?auto=format&amp;fit=max&amp;w=800" alt="Perch"/></p><p>‏Perch عوامل برنامه نویسی در حال اجرا شما را در ناچ مک بوک نشان می دهد. ببینید Claude Code و Codex در حال انجام چه کاری هستند، کدام یک به شما نیاز دارد و چه زمانی هر طرح با سرعت فعلی شما خشک می شود. ده عامل را به خودی خود پیدا می‌کند، وقتی دو نفر یک فایل را ویرایش می‌کنند به شما هشدار می‌دهد و آنچه را که در زمان غیبت شما اتفاق افتاده را دوباره پخش می‌کند. سوئیفت بومی. رایگان، با هر ویژگی گنجانده شده است. بدون نیاز به ورود به سیستم، بدون تجزیه و تحلیل.</p><p>https://perchnotch.vercel.app</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>Your AI coding agents, in the Mac notch</b></p><p><img src="https://ph-files.imgix.net/a6259865-1020-4edf-b04c-ccead423a566.png?auto=format&amp;fit=max&amp;w=800" alt="Perch"/></p><p>‏Perch shows your running coding agents in the MacBook notch. See what Claude Code and Codex are doing, which one needs you, and when each plan will run dry at your current pace. It finds ten agents by itself, warns you when two edit the same file, and replays what happened while you were away. Native Swift. Free, with every feature included. No login needed, no analytics.</p><p>https://perchnotch.vercel.app</p>]]></content:encoded>
     </item>
     <item>
-      <title>Boop Diary: ‏دفتر خاطرات ابله که روزهای شما را برای شما ترسیم می کند</title>
+      <title>Boop Diary: ‏A doodle diary that draws your days for you</title>
       <link>https://apps.apple.com/app/apple-store/id6818434144?pt=129545407&amp;ct=producthunt&amp;mt=8</link>
       <guid isPermaLink="false">ph-1356177</guid>
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
       <description>A doodle diary that draws your days for you</description>
-      <content:encoded><![CDATA[<p>‏<b>دفتر خاطرات ابله که روزهای شما را برای شما ترسیم می کند</b></p><p><img src="https://ph-files.imgix.net/6b3d0dfe-f281-4cf7-843c-78cc7e66f387.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Boop Diary"/></p><p>‏ژورنال ها شبیه تکلیف هستند. Boop یک دفترچه خاطرات است که نقاشی می‌کند: یک عکس بگیرید و آن را دوباره با مداد رنگی ترسیم کنید، یک خط و آهنگ روز اضافه کنید، عادت‌های خود را علامت بزنید و هر روز تبدیل به یک ابله کوچک می‌شود. یک ماه یا یک سال کامل در یک صفحه جای می گیرد. سفرها به تمبر پستی روی کره زمین تبدیل می شوند. رایگان برای شروع.</p><p>https://apps.apple.com/app/apple-store/id6818434144?pt=129545407&amp;ct=producthunt&amp;mt=8</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>A doodle diary that draws your days for you</b></p><p><img src="https://ph-files.imgix.net/6b3d0dfe-f281-4cf7-843c-78cc7e66f387.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Boop Diary"/></p><p>‏Journals feel like homework. Boop is a diary that draws: snap a photo and it's redrawn in crayon, add a line and the day's song, tick your habits, and each day becomes a small doodle. A month or a whole year fits on one page. Trips turn into postage stamps on a globe. Free to start.</p><p>https://apps.apple.com/app/apple-store/id6818434144?pt=129545407&amp;ct=producthunt&amp;mt=8</p>]]></content:encoded>
     </item>
     <item>
-      <title>Helmo: ‏عوامل برنامه نویسی شما، در بریدگی مک بوک</title>
-      <link>https://helmo.harbordex.com</link>
-      <guid isPermaLink="false">ph-1360675</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Your coding agents, in the MacBook notch</description>
-      <content:encoded><![CDATA[<p>‏<b>عوامل برنامه نویسی شما، در بریدگی مک بوک</b></p><p><img src="https://ph-files.imgix.net/8a9030ab-d0cf-4f21-be30-c9c65a9e4185.png?auto=format&amp;fit=max&amp;w=800" alt="Helmo"/></p><p>‏Helmo یک برنامه بومی macOS است که در حین کار Claude Code، Codex و T3 Code در ناچ مک بوک پنهان می شود. وقتی یک نماینده به شما نیاز دارد، یک بال کوچک با یک شمارش بیرون می‌رود. درخواست را از همان ابتدا مجاز یا رد کنید.</p><p>https://helmo.harbordex.com</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Upwind: ‏زمان اجرا Next.js منبع باز برای Cloudflare Workers</title>
+      <title>Upwind: ‏Open-source Next.js runtime for Cloudflare Workers</title>
       <link>https://stayingupwind.com/docs</link>
       <guid isPermaLink="false">ph-1364693</guid>
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
       <description>Open-source Next.js runtime for Cloudflare Workers</description>
-      <content:encoded><![CDATA[<p>‏<b>زمان اجرا Next.js منبع باز برای Cloudflare Workers</b></p><p><img src="https://ph-files.imgix.net/9977075a-fc8b-40aa-ab72-b1d0a6cf236b.png?auto=format&amp;fit=max&amp;w=800" alt="Upwind"/></p><p>‏برنامه Next.js خود را از Vercel به Cloudflare Workers بدون تغییر کد برنامه خود منتقل کنید. نسخه Next.js و Turbopack خود را نگه دارید. اجزای کش و اقدامات سرور به کار خود ادامه می دهند. آن را به صورت محلی در 3 دستور امتحان کنید یا یک دستور نصب را در عامل کد نویسی خود بچسبانید.</p><p>https://stayingupwind.com/docs</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>Open-source Next.js runtime for Cloudflare Workers</b></p><p><img src="https://ph-files.imgix.net/9977075a-fc8b-40aa-ab72-b1d0a6cf236b.png?auto=format&amp;fit=max&amp;w=800" alt="Upwind"/></p><p>‏Move your Next.js app from Vercel to Cloudflare Workers without changing your app code. Keep your Next.js version and Turbopack. Cache Components and Server Actions keep working. Try it locally in 3 commands or paste one setup prompt into your coding agent.</p><p>https://stayingupwind.com/docs</p>]]></content:encoded>
     </item>
     <item>
-      <title>Hue: ‏عامل هوش مصنوعی خود را در Gmail، Slack و موارد دیگر شبیه سازی شده آزمایش کنید</title>
-      <link>https://hue.run</link>
-      <guid isPermaLink="false">ph-1368124</guid>
+      <title>Helmo: ‏Your coding agents, in the MacBook notch</title>
+      <link>https://helmo.harbordex.com</link>
+      <guid isPermaLink="false">ph-1360675</guid>
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Test your AI agent in simulated Gmail, Slack and more</description>
-      <content:encoded><![CDATA[<p>‏<b>عامل هوش مصنوعی خود را در Gmail، Slack و موارد دیگر شبیه سازی شده آزمایش کنید</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/563747f6-b629-4206-904e-39051058f647/a03e0e64006d88c882fec5ae0e54c1b71b7209805ae4848692997d5a19b64595.png?auto=format&amp;fit=max&amp;w=800" alt="Hue"/></p><p>‏Hue به عامل هوش مصنوعی شما دنیایی شبیه‌سازی شده برای تمرین می‌دهد. یک شرکت را توصیف کنید و Hue نسخه‌هایی از برنامه‌هایی را که نماینده شما استفاده می‌کند، مانند Gmail، Slack، Notion و Salesforce را با ماه‌ها داده واقعی پر می‌کند. یا یک موقعیت واقعی را از روی ردپای نماینده خود بازسازی کنید. هر اجرا از یک حالت شروع می‌شود، بنابراین می‌توانید بدون دست زدن به حساب‌های واقعی، خرابی‌ها را بازتولید کنید، اصلاحات را بررسی کنید و نسخه‌ها را مقایسه کنید. دسترسی از طریق تیم Hue انجام می شود.</p><p>https://hue.run</p>]]></content:encoded>
+      <description>Your coding agents, in the MacBook notch</description>
+      <content:encoded><![CDATA[<p>‏<b>Your coding agents, in the MacBook notch</b></p><p><img src="https://ph-files.imgix.net/8a9030ab-d0cf-4f21-be30-c9c65a9e4185.png?auto=format&amp;fit=max&amp;w=800" alt="Helmo"/></p><p>‏Helmo is a native macOS app that hides in the MacBook notch while Claude Code, Codex and T3 Code work. When an agent needs you, a small wing slides out with a count. Allow or deny the request right from the notch.</p><p>https://helmo.harbordex.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>Codetik: ‏برنامه های کوچک برای ایده های بزرگ</title>
+      <title>Codetik: ‏Small apps for big ideas</title>
       <link>https://codetik.dev/</link>
       <guid isPermaLink="false">ph-1306887</guid>
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
       <description>Small apps for big ideas</description>
-      <content:encoded><![CDATA[<p>‏<b>برنامه های کوچک برای ایده های بزرگ</b></p><p><img src="https://ph-files.imgix.net/18c154a0-c743-4bfd-b917-0cbf1089020b.png?auto=format&amp;fit=max&amp;w=800" alt="Codetik"/></p><p>‏Codetik جایی است که بازی ها و برنامه های کوچک به محتوا تبدیل می شوند. یک ایده را توصیف کنید و یک عامل هوش مصنوعی آن را در عرض چند دقیقه می سازد. آن را منتشر کنید و یک فید هوشمند تیک شما را به افرادی که آن را دوست دارند نشان می دهد. بدون نصب، بدون فروشگاه برنامه، بدون کد، بدون بازاریابی.</p><p>https://codetik.dev/</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>Small apps for big ideas</b></p><p><img src="https://ph-files.imgix.net/18c154a0-c743-4bfd-b917-0cbf1089020b.png?auto=format&amp;fit=max&amp;w=800" alt="Codetik"/></p><p>‏Codetik is where games and tiny apps become content. Describe an idea and an AI agent builds it in minutes. Publish it, and a smart feed shows your tik to people who will love it. No installs, no app stores, no code, no marketing.</p><p>https://codetik.dev/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Rocky: ‏بررسی کد هوش مصنوعی با مدل‌ها و ابرهای خودتان</title>
+      <title>Hue: ‏Test your AI agent in simulated Gmail, Slack and more</title>
+      <link>https://hue.run</link>
+      <guid isPermaLink="false">ph-1368124</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Test your AI agent in simulated Gmail, Slack and more</description>
+      <content:encoded><![CDATA[<p>‏<b>Test your AI agent in simulated Gmail, Slack and more</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/563747f6-b629-4206-904e-39051058f647/a03e0e64006d88c882fec5ae0e54c1b71b7209805ae4848692997d5a19b64595.png?auto=format&amp;fit=max&amp;w=800" alt="Hue"/></p><p>‏Hue gives your AI agent a simulated world to practice in. Describe a company and Hue fills copies of the apps your agent uses, like Gmail, Slack, Notion and Salesforce, with months of realistic data. Or rebuild a real situation from your agent's traces. Every run starts from the same state, so you can reproduce failures, check fixes and compare versions without touching real accounts. Access is through the Hue team.</p><p>https://hue.run</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Rocky: ‏AI Code Review With Your Own Models &amp; Cloud</title>
       <link>https://rocky.getversive.com/</link>
       <guid isPermaLink="false">ph-1369142</guid>
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
       <description>AI Code Review With Your Own Models &amp; Cloud</description>
-      <content:encoded><![CDATA[<p>‏<b>بررسی کد هوش مصنوعی با مدل‌ها و ابرهای خودتان</b></p><p><img src="https://ph-files.imgix.net/67454171-c4c3-4b7b-bbbc-5e59510bc317.png?auto=format&amp;fit=max&amp;w=800" alt="Rocky"/></p><p>‏راکی درخواست‌های GitHub را بررسی می‌کند و می‌تواند برنامه شما را در جعبه ایمنی اجرا کند تا بررسی کند که چه چیزی در مرورگر تغییر کرده است. مدل بررسی خود را انتخاب کنید، کلید API خود را بیاورید یا از اعتبارات پیش پرداخت استفاده کنید. سندباکس ها را در AWS، Google Cloud، Azure یا Fly.io اجرا کنید.</p><p>https://rocky.getversive.com/</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>AI Code Review With Your Own Models &amp; Cloud</b></p><p><img src="https://ph-files.imgix.net/67454171-c4c3-4b7b-bbbc-5e59510bc317.png?auto=format&amp;fit=max&amp;w=800" alt="Rocky"/></p><p>‏Rocky reviews GitHub pull requests and can run your app in a sandbox to check what changed in the browser. Choose your review model, bring your own API key or use prepaid credits. Run sandboxes on AWS, Google Cloud, Azure or Fly.io.</p><p>https://rocky.getversive.com/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Circul: ‏روزهای جمع آوری زباله برای بیش از 1600 شهر در ژاپن</title>
+      <title>Circul: ‏Garbage collection days for 1,600+ cities in Japan</title>
       <link>https://circul.jp/</link>
       <guid isPermaLink="false">ph-1361224</guid>
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
       <description>Garbage collection days for 1,600+ cities in Japan</description>
-      <content:encoded><![CDATA[<p>‏<b>روزهای جمع آوری زباله برای بیش از 1600 شهر در ژاپن</b></p><p><img src="https://ph-files.imgix.net/bc169177-f1f6-4e7c-a515-244729393984.png?auto=format&amp;fit=max&amp;w=800" alt="Circul"/></p><p>‏Circul نشان می دهد که کدام روز زباله در همسایگی شما در ژاپن بیرون می رود. آدرس خود را انتخاب کنید تا روزهای قابل سوختن، پلاستیک، قوطی و کاغذ را ببینید، نحوه مرتب‌سازی یک مورد را جستجو کنید و یادآوری دریافت کنید. از منابع رسمی شهر ساخته شده است. رایگان در وب و آیفون.</p><p>https://circul.jp/</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>Garbage collection days for 1,600+ cities in Japan</b></p><p><img src="https://ph-files.imgix.net/bc169177-f1f6-4e7c-a515-244729393984.png?auto=format&amp;fit=max&amp;w=800" alt="Circul"/></p><p>‏Circul shows which garbage goes out on which day in your neighborhood in Japan. Pick your address to see burnable, plastics, cans and paper days, look up how to sort an item, and get reminders. Built from official city sources. Free on web and iPhone.</p><p>https://circul.jp/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Awake: ‏مک خود را در صورت نیاز بیدار نگه دارید</title>
-      <link>https://awake.dawidw.pl</link>
-      <guid isPermaLink="false">ph-1363173</guid>
-      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Keep your Mac awake when you need it</description>
-      <content:encoded><![CDATA[<p>‏<b>مک خود را در صورت نیاز بیدار نگه دارید</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/85b361f8-462f-4cb3-9f20-a49e7ae03e88/1928520c5555ea4f7ad21891c4817cce3fbb8247633925663e92e17f1db3299c.png?auto=format&amp;fit=max&amp;w=800" alt="Awake"/></p><p>‏یک برنامه نوار منوی بومی کوچک که مک شما را هنگام درخواست بیدار نگه می دارد.</p><p>‏آن را روشن بگذارید، یک تایمر غروب آفتاب تنظیم کنید، زمانی از روز را انتخاب کنید یا تا زمانی که برنامه انتخابی خارج شود، بیدار بمانید. شروع ورود به سیستم اختیاری، شمارش معکوس نوار منو، خواب نمایشگر و خاموش کردن باتری.</p><p>‏Swift بومی و SwiftUI برای macOS 13 یا جدیدتر. یک بار خرید 5 دلاری.</p><p>https://awake.dawidw.pl</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Tarry: ‏یک دستیار شخصی که هوش مصنوعی را روی رایانه شخصی شما اجرا می کند</title>
+      <title>Tarry: ‏A personal assistant that runs the AI on your own PC</title>
       <link>https://tarry.here</link>
       <guid isPermaLink="false">ph-1372290</guid>
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
       <description>A personal assistant that runs the AI on your own PC</description>
-      <content:encoded><![CDATA[<p>‏<b>یک دستیار شخصی که هوش مصنوعی را روی رایانه شخصی شما اجرا می کند</b></p><p><img src="https://ph-files.imgix.net/13178fa9-3436-4d22-9f0c-16d7438f17f5.png?auto=format&amp;fit=max&amp;w=800" alt="Tarry"/></p><p>‏از تلفن خود چت کنید و تاری Claude Code یا Codex را روی رایانه شخصی خود اجرا می کند، سپس نتیجه را به عنوان کارها، نشانک ها، رویدادهای تقویم و یادداشت هایی که می توانید ببینید ذخیره می کند. یک کاربر، یک کامپیوتر اصلی. رایگان و متن باز (MIT). پشتیبانی Ollama به زودی ارائه می شود.</p><p>https://tarry.here</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>A personal assistant that runs the AI on your own PC</b></p><p><img src="https://ph-files.imgix.net/13178fa9-3436-4d22-9f0c-16d7438f17f5.png?auto=format&amp;fit=max&amp;w=800" alt="Tarry"/></p><p>‏Chat from your phone, and Tarry runs Claude Code or Codex on your own PC, then saves the result as todos, bookmarks, calendar events and notes you can see. One user, one core PC. Free and open source (MIT). Ollama support is coming soon.</p><p>https://tarry.here</p>]]></content:encoded>
     </item>
     <item>
-      <title>NotchOne: ‏بریدگی مک شما، برای عوامل کدنویسی و ابزارهای روزمره</title>
+      <title>Awake: ‏Keep your Mac awake when you need it</title>
+      <link>https://awake.dawidw.pl</link>
+      <guid isPermaLink="false">ph-1363173</guid>
+      <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Keep your Mac awake when you need it</description>
+      <content:encoded><![CDATA[<p>‏<b>Keep your Mac awake when you need it</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/85b361f8-462f-4cb3-9f20-a49e7ae03e88/1928520c5555ea4f7ad21891c4817cce3fbb8247633925663e92e17f1db3299c.png?auto=format&amp;fit=max&amp;w=800" alt="Awake"/></p><p>‏A small native menu bar app that keeps your Mac awake when you ask.</p><p>‏Leave it on, set a sunset timer, pick a time of day, or stay awake until a chosen app quits. Optional login start, menu bar countdown, display sleep, and off-on-battery.</p><p>‏Native Swift and SwiftUI for macOS 13 or later. A one-time purchase of $5.</p><p>https://awake.dawidw.pl</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>NotchOne: ‏Your Mac's notch, for coding agents and everyday tools</title>
       <link>https://notchone.app</link>
       <guid isPermaLink="false">ph-1362727</guid>
       <pubDate>Sun, 20 Dec 2026 00:01:00 -0800</pubDate>
       <description>Your Mac's notch, for coding agents and everyday tools</description>
-      <content:encoded><![CDATA[<p>‏<b>بریدگی مک شما، برای عوامل کدنویسی و ابزارهای روزمره</b></p><p><img src="https://ph-files.imgix.net/1de9adec-deaa-4fb7-895a-45726e05165e.png?auto=format&amp;fit=max&amp;w=800" alt="NotchOne"/></p><p>‏NotchOne بریدگی مک شما را به یک سطح کنترل تبدیل می کند. رایگان بدون محدودیت زمانی: موسیقی، فایل های دارای AirDrop، تاریخچه کلیپ بورد، آب و هوا، تایمر و Pomodoro. Pro عوامل برنامه نویسی شما را اضافه می کند: Claude Code، Codex، Cursor، Copilot CLI و موارد دیگر را مستقیماً تأیید کنید، هر جلسه را در یک نگاه ببینید و محدودیت های استفاده 5 ساعته و 7 روزه خود را دنبال کنید. بر روی مک ها بدون بریدگی نیز کار می کند. Pro 2.99 دلار در ماه یا 21 دلار مادام العمر است (قیمت راه اندازی تا 31 دسامبر)، با 7 روز آزمایشی Pro و بدون نیاز به کارت.</p><p>https://notchone.app</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>Your Mac's notch, for coding agents and everyday tools</b></p><p><img src="https://ph-files.imgix.net/1de9adec-deaa-4fb7-895a-45726e05165e.png?auto=format&amp;fit=max&amp;w=800" alt="NotchOne"/></p><p>‏NotchOne turns your Mac's notch into a control surface. Free with no time limit: music, files with AirDrop, clipboard history, weather, timers and Pomodoro. Pro adds your coding agents: approve Claude Code, Codex, Cursor, Copilot CLI and more right from the notch, see every session at a glance, and track your 5-hour and 7-day usage limits. Works on Macs without a notch too. Pro is $2.99/month or $21 lifetime (launch price until Dec 31), with a 7-day Pro trial and no card needed.</p><p>https://notchone.app</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
