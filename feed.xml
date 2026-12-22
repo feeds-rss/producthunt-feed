@@ -5,7 +5,7 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 21 Dec 2026 23:34:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:39:34 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Take Take Take: ‏Play chess, improve your game, and share your journey</title>
@@ -64,20 +64,20 @@
       <content:encoded><![CDATA[<p>‏<b>Slide on any ingredient of your song to reshape it live</b></p><p><img src="https://ph-files.imgix.net/d6f7ce79-1849-42c5-b4ba-80ec86170b5c.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Suno Spin"/></p><p>‏Start with a preset, a playlist or a song you made on Suno. Mix genres, adjust instruments and switch vocals with sliders and taps. Spin continuously generates new songs based on your choices, no prompting needed.</p><p>https://suno.com/spin</p>]]></content:encoded>
     </item>
     <item>
-      <title>Elyx: ‏Design in your repo, by hand or with any AI agent</title>
-      <link>https://elyx.design/</link>
-      <guid isPermaLink="false">ph-1368006</guid>
-      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Design in your repo, by hand or with any AI agent</description>
-      <content:encoded><![CDATA[<p>‏<b>Design in your repo, by hand or with any AI agent</b></p><p><img src="https://ph-files.imgix.net/d4b1fef4-b2fc-4b5f-a23e-3a345b0da20e.png?auto=format&amp;fit=max&amp;w=800" alt="Elyx"/></p><p>‏Design in your repo, by hand or with any AI agent. Elyx saves every screen as a readable .elyx file next to your code. Compare directions side by side on an infinite canvas and fix details by eye. Hand the work to a team of Jets, Elyx's built-in agents, or run it from Claude Code, Codex or any agent with the free CLI. Then share a link anyone can comment on. The editor and CLI are free on macOS, Windows and Linux.</p><p>https://elyx.design/</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Tembo Bots: ‏Hire AI teammates that own whole jobs, like QA or on-call</title>
       <link>https://www.tembo.io/bots</link>
       <guid isPermaLink="false">ph-1363742</guid>
       <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
       <description>Hire AI teammates that own whole jobs, like QA or on-call</description>
       <content:encoded><![CDATA[<p>‏<b>Hire AI teammates that own whole jobs, like QA or on-call</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/dc248e6a-f782-465d-9c6a-1605058a2853/53ff99b71c078b481c3e479447be746566358197dd3c5402f826cf14a06337e9.png?auto=format&amp;fit=max&amp;w=800" alt="Tembo Bots"/></p><p>‏Stop managing sessions. Hire AI teammates that own whole jobs, like QA, on-call or a migration. Give one a goal, like "get checkout onto the new payments SDK before Friday." It splits the work into sessions, runs them on Claude Code, Codex, Cursor or any coding agent with the AI subscriptions you already pay for, and comes back when pull requests are ready for review. It wakes on a schedule or an event like a failed build, works with your other teammates, and asks only when a decision is yours.</p><p>https://www.tembo.io/bots</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Elyx: ‏Design in your repo, by hand or with any AI agent</title>
+      <link>https://elyx.design/</link>
+      <guid isPermaLink="false">ph-1368006</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Design in your repo, by hand or with any AI agent</description>
+      <content:encoded><![CDATA[<p>‏<b>Design in your repo, by hand or with any AI agent</b></p><p><img src="https://ph-files.imgix.net/d4b1fef4-b2fc-4b5f-a23e-3a345b0da20e.png?auto=format&amp;fit=max&amp;w=800" alt="Elyx"/></p><p>‏Design in your repo, by hand or with any AI agent. Elyx saves every screen as a readable .elyx file next to your code. Compare directions side by side on an infinite canvas and fix details by eye. Hand the work to a team of Jets, Elyx's built-in agents, or run it from Claude Code, Codex or any agent with the free CLI. Then share a link anyone can comment on. The editor and CLI are free on macOS, Windows and Linux.</p><p>https://elyx.design/</p>]]></content:encoded>
     </item>
     <item>
       <title>AgentWeb: ‏The action layer for agents across the signed-in web</title>
@@ -88,20 +88,20 @@
       <content:encoded><![CDATA[<p>‏<b>The action layer for agents across the signed-in web</b></p><p><img src="https://ph-files.imgix.net/02f04e45-331b-40e3-a49f-5a1c4d3152f8.png?auto=format&amp;fit=max&amp;w=800" alt="AgentWeb"/></p><p>‏AgentWeb is the action layer for agents. It lets agents take action on behalf of your customers on websites that don't have APIs, and builds deeper APIs for sites that do, like LinkedIn and Amazon. It gets through bot protection on basically any website. Built for builders and startup teams that rely on browser use or computer use. Open to everyone: sign up and try it.</p><p>https://www.agentweb.us</p>]]></content:encoded>
     </item>
     <item>
-      <title>Year of Travel: ‏Your year of travel, drawn on a globe</title>
-      <link>https://yearoftravel.com</link>
-      <guid isPermaLink="false">ph-1372108</guid>
-      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Your year of travel, drawn on a globe</description>
-      <content:encoded><![CDATA[<p>‏<b>Your year of travel, drawn on a globe</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/c8285802-8905-4fe1-a910-98de43b285d5/914d8e41ad2015a61c7b571ca1192ecaef0c3b6efdcf09edfa42fd2331465de2.png?auto=format&amp;fit=max&amp;w=800" alt="Year of Travel"/></p><p>‏Tell it where you went, in plain words or by hand, and watch your year draw itself on a stylised globe. Every flight, train, drive, bus, ferry and bike ride gets its own line, photos and notes pop up where they happened, and a year in review adds up the distance, countries and longest leg. Pick one of ten looks, then share it as a poster or a video. Free to make, no account needed: your trips stay in your browser.</p><p>https://yearoftravel.com</p>]]></content:encoded>
-    </item>
-    <item>
       <title>CodeRabbit Secure: ‏Agentic security to fix hidden risks in your code</title>
       <link>https://www.coderabbit.ai/secure?utm_campaign=dub_affiliate&amp;utm_term=fmerian&amp;via=security&amp;dub_id=gf95e3HC4TgBj3ip&amp;ref=producthunt&amp;utm_source=producthunt</link>
       <guid isPermaLink="false">ph-1303257</guid>
       <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
       <description>Agentic security to fix hidden risks in your code</description>
       <content:encoded><![CDATA[<p>‏<b>Agentic security to fix hidden risks in your code</b></p><p><img src="https://ph-files.imgix.net/2a4a8862-e21c-4cdd-9502-f98dfb3a1f4e.jpeg?auto=format&amp;fit=max&amp;w=800" alt="CodeRabbit Secure"/></p><p>‏CodeRabbit Secure uses semantic analysis and agentic reasoning to find and help fix security vulnerabilities in your codebase. It reasons about how your application works, assesses real-world risk, and brings agentic security into your team’s development workflow.</p><p>https://www.coderabbit.ai/secure?utm_campaign=dub_affiliate&amp;utm_term=fmerian&amp;via=security&amp;dub_id=gf95e3HC4TgBj3ip&amp;ref=producthunt&amp;utm_source=producthunt</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Year of Travel: ‏Your year of travel, drawn on a globe</title>
+      <link>https://yearoftravel.com</link>
+      <guid isPermaLink="false">ph-1372108</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Your year of travel, drawn on a globe</description>
+      <content:encoded><![CDATA[<p>‏<b>Your year of travel, drawn on a globe</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/c8285802-8905-4fe1-a910-98de43b285d5/914d8e41ad2015a61c7b571ca1192ecaef0c3b6efdcf09edfa42fd2331465de2.png?auto=format&amp;fit=max&amp;w=800" alt="Year of Travel"/></p><p>‏Tell it where you went, in plain words or by hand, and watch your year draw itself on a stylised globe. Every flight, train, drive, bus, ferry and bike ride gets its own line, photos and notes pop up where they happened, and a year in review adds up the distance, countries and longest leg. Pick one of ten looks, then share it as a poster or a video. Free to make, no account needed: your trips stay in your browser.</p><p>https://yearoftravel.com</p>]]></content:encoded>
     </item>
     <item>
       <title>OpenWaka: ‏An open-source AI employee for your whole team</title>
@@ -112,20 +112,20 @@
       <content:encoded><![CDATA[<p>‏<b>An open-source AI employee for your whole team</b></p><p><img src="https://ph-files.imgix.net/a3319e4a-20d4-4c86-b214-5a23b689379d.png?auto=format&amp;fit=max&amp;w=800" alt="OpenWaka"/></p><p>‏OpenWaka is your team’s AI employee and the open-source alternative to Viktor.</p><p>‏Hire Waka in Slack, WhatsApp or Telegram and connect your apps. With 1,700+ app integrations and 6,000+ external data APIs, Waka can research competitors, analyze business data, generate reports and find sales leads.</p><p>‏Give Waka a job and get the finished work back. Share skills and memory across your team, or self-host OpenWaka on Vercel.</p><p>https://openwaka.com/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Readwise Books: ‏Buy, read, and track all your books in one beautiful place</title>
-      <link>https://readwise.io/books</link>
-      <guid isPermaLink="false">ph-1373831</guid>
-      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Buy, read, and track all your books in one beautiful place</description>
-      <content:encoded><![CDATA[<p>‏<b>Buy, read, and track all your books in one beautiful place</b></p><p><img src="https://ph-files.imgix.net/d2d43850-9984-49d6-85ed-eb762fa37956.webp?auto=format&amp;fit=max&amp;w=800" alt="Readwise Books"/></p><p>‏Readwise Books automatically tracks your reading time, pace and progress. Read your own EPUBs, connect your Kindle and Audible libraries, or log a reading session with a paperback by taking photos of the pages.</p><p>https://readwise.io/books</p>]]></content:encoded>
-    </item>
-    <item>
       <title>SEO MCP by Screpy: ‏Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex</title>
       <link>https://screpy.com/feature/seo-mcp/</link>
       <guid isPermaLink="false">ph-1372935</guid>
       <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
       <description>Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex</description>
       <content:encoded><![CDATA[<p>‏<b>Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex</b></p><p><img src="https://ph-files.imgix.net/87edf640-ad92-40df-b591-8bee6ffe2a0f.gif?auto=format&amp;fit=max&amp;w=800" alt="SEO MCP by Screpy"/></p><p>‏Connect your SEO data to ChatGPT, Claude, Cursor, and other AI assistants through Screpy MCP. Ask why your traffic dropped, find broken links, uncover backlink opportunities, and see how AI mentions your brand. With 64 SEO tools available directly in your conversation, you can investigate issues, track keywords, and launch site audits without switching tabs.</p><p>https://screpy.com/feature/seo-mcp/</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Readwise Books: ‏Buy, read, and track all your books in one beautiful place</title>
+      <link>https://readwise.io/books</link>
+      <guid isPermaLink="false">ph-1373831</guid>
+      <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Buy, read, and track all your books in one beautiful place</description>
+      <content:encoded><![CDATA[<p>‏<b>Buy, read, and track all your books in one beautiful place</b></p><p><img src="https://ph-files.imgix.net/d2d43850-9984-49d6-85ed-eb762fa37956.webp?auto=format&amp;fit=max&amp;w=800" alt="Readwise Books"/></p><p>‏Readwise Books automatically tracks your reading time, pace and progress. Read your own EPUBs, connect your Kindle and Audible libraries, or log a reading session with a paperback by taking photos of the pages.</p><p>https://readwise.io/books</p>]]></content:encoded>
     </item>
     <item>
       <title>Cape: ‏Visual canvas for agents + humans to design together</title>
@@ -136,12 +136,12 @@
       <content:encoded><![CDATA[<p>‏<b>Visual canvas for agents + humans to design together</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/598db86e-bcc8-45ed-84e6-20f07b5a4a5e/04992c8f0062e8f026ca58fc8e7c10703caa98ef508a6eea07d4c65b33b99523.png?auto=format&amp;fit=max&amp;w=800" alt="Cape"/></p><p>‏Ask Claude Code, Cursor or Codex to design three versions of a screen side by side. Edit any layer yourself or pin a comment right where you want a change. Select a frame and ask your agent to build it with your own components. Cape is a native Mac app written in Rust. Your designs live on your Mac as HTML and CSS. Local files and MCP calls are free and unlimited. No Cape account needed.</p><p>https://cape.so/</p>]]></content:encoded>
     </item>
     <item>
-      <title>WhatsUp: ‏Find the AI agent making your Mac run hot</title>
-      <link>https://www.satyx.dev/apps/whats-up</link>
-      <guid isPermaLink="false">ph-1373419</guid>
+      <title>Add to Sheets for Chrome: ‏Save to Google Sheets without switching tabs</title>
+      <link>https://www.addtosheets.com/</link>
+      <guid isPermaLink="false">ph-1372999</guid>
       <pubDate>Mon, 21 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Find the AI agent making your Mac run hot</description>
-      <content:encoded><![CDATA[<p>‏<b>Find the AI agent making your Mac run hot</b></p><p><img src="https://ph-files.imgix.net/b3f39802-ca65-4a65-b8b6-85004722646f.png?auto=format&amp;fit=max&amp;w=800" alt="WhatsUp"/></p><p>‏Your Mac’s fans kick in. Activity Monitor says “node” twelve times. WhatsUp shows which AI agent started each process, what it’s doing and how much CPU and RAM it’s using. Pause a build without killing the session. Works with Claude Code, Codex, Cursor, Gemini CLI, Copilot and more. Free and open source for macOS 26+.</p><p>https://www.satyx.dev/apps/whats-up</p>]]></content:encoded>
+      <description>Save to Google Sheets without switching tabs</description>
+      <content:encoded><![CDATA[<p>‏<b>Save to Google Sheets without switching tabs</b></p><p><img src="https://ph-files.imgix.net/a1990478-eb76-4b50-9060-b3250e10b148.png?auto=format&amp;fit=max&amp;w=800" alt="Add to Sheets for Chrome"/></p><p>‏Right-click to save text, links, images and more directly to Google Sheets without switching tabs. Collect email addresses across multiple tabs, save entire rows of data and import web tables with their links intact.</p><p>‏Now you can also capture part of any page and save it directly to a Google Sheets cell or a Google Drive folder for free. With Pro, automatically log screenshot links, page URLs and timestamps in the same row.</p><p>https://www.addtosheets.com/</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
