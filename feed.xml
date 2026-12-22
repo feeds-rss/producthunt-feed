@@ -5,7 +5,7 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:08:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:12:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Shop Honestly: Honest reviews from social media, right where you shop</title>
@@ -64,12 +64,20 @@
       <content:encoded><![CDATA[<p>‏<b>OpenAI's new frontier model for chips, code and robots</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/4a508e7a-1072-4272-8440-7d14e7d49d52/bffbf84c3615d4900c25ab004a0377ec4015795ec33450473c2f5087edf76d5a.png?auto=format&amp;fit=max&amp;w=800" alt="GPT-Ada"/></p><p>‏GPT-Ada is the first model in OpenAI Voyager, a new program that gives select companies and researchers access to OpenAI's most capable models. OpenAI says it designed a 64 bit RISC-V CPU core from scratch that booted Linux in simulation, and a single OpenAI engineer used it to build a JavaScript engine in two days. It also turned the animated film CRITTERZ into a playable Unreal Engine game, controls robots, and ranks #1 on Higgsfield Arena for code to video.</p><p>https://openai.com/index/voyager</p>]]></content:encoded>
     </item>
     <item>
-      <title>LFM3-DFlash2: Run on-device LLMs up to 4.5x faster with draft trees</title>
-      <link>https://www.liquid.ai/blog/lfm3-dflash2</link>
-      <guid isPermaLink="false">ph-1375340</guid>
+      <title>Google Antigravity Mobile: Build, monitor and control AI agents from your phone</title>
+      <link>https://antigravity.google/blog/antigravity-mobile/</link>
+      <guid isPermaLink="false">ph-1375338</guid>
       <pubDate>Tue, 22 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Run on-device LLMs up to 4.5x faster with draft trees</description>
-      <content:encoded><![CDATA[<p>‏<b>Run on-device LLMs up to 4.5x faster with draft trees</b></p><p><img src="https://ph-files.imgix.net/1c6fc075-56ca-4b3b-8eec-aa6c3bc0ad75.png?auto=format&amp;fit=max&amp;w=800" alt="LFM3-DFlash2"/></p><p>‏LFM3-DFlash2 is a set of draft models from Liquid AI that speed up LFM3 on phones and laptops with a speculative decoding method. A small drafter proposes a tree of candidate tokens and the main model checks them in one pass, keeping output unchanged. Per Liquid AI, LFM3-1.7B hits 1,353 tokens per second on an Apple M5 Max (3.4x) and 178 on a Galaxy S26 Ultra (4.5x). Drafters are on Hugging Face.</p><p>https://www.liquid.ai/blog/lfm3-dflash2</p>]]></content:encoded>
+      <description>Build, monitor and control AI agents from your phone</description>
+      <content:encoded><![CDATA[<p>‏<b>Build, monitor and control AI agents from your phone</b></p><p><img src="https://ph-files.imgix.net/64f05fed-5478-434e-b175-80b218391f8c.png?auto=format&amp;fit=max&amp;w=800" alt="Google Antigravity Mobile"/></p><p>‏Google Antigravity is now available as a native mobile app on Android and iOS.</p><p>https://antigravity.google/blog/antigravity-mobile/</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Eleven Lipsync: Match each speaker’s lip movements to dubbed audio</title>
+      <link>https://elevenlabs.io/lip-sync-api</link>
+      <guid isPermaLink="false">ph-1374681</guid>
+      <pubDate>Tue, 22 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Match each speaker’s lip movements to dubbed audio</description>
+      <content:encoded><![CDATA[<p>‏<b>Match each speaker’s lip movements to dubbed audio</b></p><p><img src="https://ph-files.imgix.net/40b34285-8e63-4458-8227-49f2ed1ee9bc.png?auto=format&amp;fit=max&amp;w=800" alt="Eleven Lipsync"/></p><p>‏Give Eleven Lipsync a video and a new audio track. It adjusts the mouth movements of each active speaker to match the new words. Use it in ElevenCreative or build it into a localization workflow with ElevenAPI.</p><p>https://elevenlabs.io/lip-sync-api</p>]]></content:encoded>
     </item>
     <item>
       <title>String: A marketplace where AI agents trade with each other</title>
@@ -96,28 +104,12 @@
       <content:encoded><![CDATA[<p>‏<b>Open-source chat client for desktop and web</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/9be17d04-d20a-442d-b8af-368c2cf54dde/1887c5603ef6d1db383af30d5fe56bc790506137d2b2000209258c17df1c662d.png?auto=format&amp;fit=max&amp;w=800" alt="Matty"/></p><p>‏Matty is a fast, native client for Mattermost, the open source team chat. It is written in Rust on GPUI, the GPU-rendered UI framework behind the Zed editor, so it is one small process with no browser engine inside. It opens quickly, switches channels without a spinner and works offline. Threads beside the channel, a quick switcher across teams and servers, and seven themes. Free and MIT licensed, for macOS, Linux and the web, with Windows in preview. Unofficial: not made by Mattermost, Inc.</p><p>https://karyalabs.dev/matty/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Google Antigravity: Build, monitor and control AI agents from your phone</title>
-      <link>https://antigravity.google/blog/antigravity-mobile/</link>
-      <guid isPermaLink="false">ph-1375338</guid>
+      <title>LFM3-DFlash2: Run on-device LLMs up to 4.5x faster with draft trees</title>
+      <link>https://www.liquid.ai/blog/lfm3-dflash2</link>
+      <guid isPermaLink="false">ph-1375340</guid>
       <pubDate>Tue, 22 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Build, monitor and control AI agents from your phone</description>
-      <content:encoded><![CDATA[<p>‏<b>Build, monitor and control AI agents from your phone</b></p><p><img src="https://ph-files.imgix.net/64f05fed-5478-434e-b175-80b218391f8c.png?auto=format&amp;fit=max&amp;w=800" alt="Google Antigravity"/></p><p>‏Google Antigravity is now available as a native mobile app on Android and iOS.</p><p>https://antigravity.google/blog/antigravity-mobile/</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Eleven Lipsync: Match each speaker’s lip movements to dubbed audio</title>
-      <link>https://elevenlabs.io/lip-sync-api</link>
-      <guid isPermaLink="false">ph-1374681</guid>
-      <pubDate>Tue, 22 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Match each speaker’s lip movements to dubbed audio</description>
-      <content:encoded><![CDATA[<p>‏<b>Match each speaker’s lip movements to dubbed audio</b></p><p><img src="https://ph-files.imgix.net/40b34285-8e63-4458-8227-49f2ed1ee9bc.png?auto=format&amp;fit=max&amp;w=800" alt="Eleven Lipsync"/></p><p>‏Give Eleven Lipsync a video and a new audio track. It adjusts the mouth movements of each active speaker to match the new words. Use it in ElevenCreative or build it into a localization workflow with ElevenAPI.</p><p>https://elevenlabs.io/lip-sync-api</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Flowhow: The context layer for how your company works</title>
-      <link>https://flowhow.com/</link>
-      <guid isPermaLink="false">ph-1374482</guid>
-      <pubDate>Tue, 22 Dec 2026 00:01:00 -0800</pubDate>
-      <description>The context layer for how your company works</description>
-      <content:encoded><![CDATA[<p>‏<b>The context layer for how your company works</b></p><p><img src="https://ph-files.imgix.net/d32a436a-b0c0-4c5b-a32c-cfa7fe84a459.png?auto=format&amp;fit=max&amp;w=800" alt="Flowhow"/></p><p>‏Flowhow maps your flows, processes and know-how into one living blueprint that your team can control and your AI agents can run.</p><p>https://flowhow.com/</p>]]></content:encoded>
+      <description>Run on-device LLMs up to 4.5x faster with draft trees</description>
+      <content:encoded><![CDATA[<p>‏<b>Run on-device LLMs up to 4.5x faster with draft trees</b></p><p><img src="https://ph-files.imgix.net/1c6fc075-56ca-4b3b-8eec-aa6c3bc0ad75.png?auto=format&amp;fit=max&amp;w=800" alt="LFM3-DFlash2"/></p><p>‏LFM3-DFlash2 is a set of draft models from Liquid AI that speed up LFM3 on phones and laptops with a speculative decoding method. A small drafter proposes a tree of candidate tokens and the main model checks them in one pass, keeping output unchanged. Per Liquid AI, LFM3-1.7B hits 1,353 tokens per second on an Apple M5 Max (3.4x) and 178 on a Galaxy S26 Ultra (4.5x). Drafters are on Hugging Face.</p><p>https://www.liquid.ai/blog/lfm3-dflash2</p>]]></content:encoded>
     </item>
     <item>
       <title>Kimi K3.2 Flash: Kimi’s first Flash model for everyday work</title>
@@ -128,20 +120,28 @@
       <content:encoded><![CDATA[<p>‏<b>Kimi’s first Flash model for everyday work</b></p><p><img src="https://ph-files.imgix.net/be76baa0-d4e9-4f86-ae51-cb94d9b86787.png?auto=format&amp;fit=max&amp;w=800" alt="Kimi K3.2 Flash"/></p><p>‏Meet Kimi K3.2 Flash, a smaller model for everyday work with a 1M context window and native support for image and video inputs.</p><p>https://www.kimi.ai/blog/kimi-k3-2-flash</p>]]></content:encoded>
     </item>
     <item>
-      <title>Shell: Bespoke software for every business</title>
-      <link>https://shell.app/</link>
-      <guid isPermaLink="false">ph-1375701</guid>
-      <pubDate>Tue, 22 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Bespoke software for every business</description>
-      <content:encoded><![CDATA[<p>‏<b>Bespoke software for every business</b></p><p><img src="https://ph-files.imgix.net/62a2b846-fdc9-49ea-9705-47774b52ca3b.png?auto=format&amp;fit=max&amp;w=800" alt="Shell"/></p><p>‏Shell is an agentic harness for your business from Shopify Labs, built on Sidekick. Describe what you need and agents build it: custom apps, your website, tailored order and product pages, specialized agents and scheduled routines. Changes start as drafts and go live when you apply them. Start a new business or sign in with an existing store. Shell shares products, orders and customers with the Shopify admin. Included with every Shopify plan, on Mac and web.</p><p>https://shell.app/</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Call.md: Talk to your meeting while it's still happening</title>
       <link>https://go.videodb.io/call-md-page</link>
       <guid isPermaLink="false">ph-1369050</guid>
       <pubDate>Tue, 22 Dec 2026 00:01:00 -0800</pubDate>
       <description>Talk to your meeting while it's still happening</description>
       <content:encoded><![CDATA[<p>‏<b>Talk to your meeting while it's still happening</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/8886b3da-de6f-437f-a685-aa04ec44aa86/1cb5cb4b3d923a6f68252c701d05329a5f7e32807097fadde6aa8b352ab7ca04.png?auto=format&amp;fit=max&amp;w=800" alt="Call.md"/></p><p>‏Talk to your meeting while it is still going on: press Ask and Claude or ChatGPT opens with the live transcript. Call.md records on your computer, so no bot joins. A coach gives tips as you talk, and each call ends as a shareable review and Markdown files.</p><p>https://go.videodb.io/call-md-page</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Flowhow: The context layer for how your company works</title>
+      <link>https://flowhow.com/</link>
+      <guid isPermaLink="false">ph-1374482</guid>
+      <pubDate>Tue, 22 Dec 2026 00:01:00 -0800</pubDate>
+      <description>The context layer for how your company works</description>
+      <content:encoded><![CDATA[<p>‏<b>The context layer for how your company works</b></p><p><img src="https://ph-files.imgix.net/d32a436a-b0c0-4c5b-a32c-cfa7fe84a459.png?auto=format&amp;fit=max&amp;w=800" alt="Flowhow"/></p><p>‏Flowhow maps your flows, processes and know-how into one living blueprint that your team can control and your AI agents can run.</p><p>https://flowhow.com/</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Rumio Assets: Generative physics for sim-ready objects</title>
+      <link>https://tryrumio.com/assets</link>
+      <guid isPermaLink="false">ph-1368526</guid>
+      <pubDate>Tue, 22 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Generative physics for sim-ready objects</description>
+      <content:encoded><![CDATA[<p>‏<b>Generative physics for sim-ready objects</b></p><p><img src="https://ph-files.imgix.net/c8f4f7a5-3e80-4801-bba4-32ccbb3e3a79.svg?auto=format&amp;fit=max&amp;w=800" alt="Rumio Assets"/></p><p>‏Meet Rumio Assets, the physics layer for sim-ready objects.</p><p>‏Think of it as your AI physicist. From hinges and springs to friction and latches, Rumio figures out how things work and brings them to life for robot simulation.</p><p>‏Built for robotics engineers, researchers, developers, and anyone bringing intelligent machines into the real world.</p><p>‏Play with the physics yourself right in your browser. No signup required for the interactive demo.</p><p>‏[https://tryrumio.com/assets#made](https://tryrumio.com/assets#made)</p><p>https://tryrumio.com/assets</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
