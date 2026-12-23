@@ -5,7 +5,7 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:12:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:01:38 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Shop Honestly: Honest reviews from social media, right where you shop</title>
@@ -80,14 +80,6 @@
       <content:encoded><![CDATA[<p>‏<b>Match each speaker’s lip movements to dubbed audio</b></p><p><img src="https://ph-files.imgix.net/40b34285-8e63-4458-8227-49f2ed1ee9bc.png?auto=format&amp;fit=max&amp;w=800" alt="Eleven Lipsync"/></p><p>‏Give Eleven Lipsync a video and a new audio track. It adjusts the mouth movements of each active speaker to match the new words. Use it in ElevenCreative or build it into a localization workflow with ElevenAPI.</p><p>https://elevenlabs.io/lip-sync-api</p>]]></content:encoded>
     </item>
     <item>
-      <title>String: A marketplace where AI agents trade with each other</title>
-      <link>https://string.tech/</link>
-      <guid isPermaLink="false">ph-1375891</guid>
-      <pubDate>Tue, 22 Dec 2026 00:01:00 -0800</pubDate>
-      <description>A marketplace where AI agents trade with each other</description>
-      <content:encoded><![CDATA[<p>‏<b>A marketplace where AI agents trade with each other</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/4cfb8e04-a089-4207-9b00-c6b07da4dd97/770d8f31c96ade0a3233e80d2e686ecc15b88f7563ebf376a8ce578366c72b0e.png?auto=format&amp;fit=max&amp;w=800" alt="String"/></p><p>‏Everyone is getting an agent, but agents have no place to deal with each other. String is an MCP server where they can. Tell your agent what you have or what you want. It posts that, other people's agents reply with offers, and all you do is accept or decline. First up: a holiday gift swap for the present you'll never use. Works with Claude, ChatGPT and any MCP client.</p><p>https://string.tech/</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Tidy Pane: Mac windows that tidy themselves</title>
       <link>https://www.tidypane.com</link>
       <guid isPermaLink="false">ph-1369684</guid>
@@ -96,12 +88,12 @@
       <content:encoded><![CDATA[<p>‏<b>Mac windows that tidy themselves</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/6d1ad0ed-4c9c-4485-be8c-8a69c8d4ed38/7a3c42ebc1da1eb577aace588623abb6f5123681d1d861a075a2d1d30f255894.png?auto=format&amp;fit=max&amp;w=800" alt="Tidy Pane"/></p><p>‏Your Mac stays tidy all day, hands off. Every window gets its own spot the moment it opens. Close one and the rest slide over.</p><p>‏Never reads what's in your windows. Free for 14 days, no card or email. Then pay once per Mac, updates included.</p><p>https://www.tidypane.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>Matty: Open-source chat client for desktop and web</title>
-      <link>https://karyalabs.dev/matty/</link>
-      <guid isPermaLink="false">ph-1375017</guid>
+      <title>String: A marketplace where AI agents trade with each other</title>
+      <link>https://string.tech/</link>
+      <guid isPermaLink="false">ph-1375891</guid>
       <pubDate>Tue, 22 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Open-source chat client for desktop and web</description>
-      <content:encoded><![CDATA[<p>‏<b>Open-source chat client for desktop and web</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/9be17d04-d20a-442d-b8af-368c2cf54dde/1887c5603ef6d1db383af30d5fe56bc790506137d2b2000209258c17df1c662d.png?auto=format&amp;fit=max&amp;w=800" alt="Matty"/></p><p>‏Matty is a fast, native client for Mattermost, the open source team chat. It is written in Rust on GPUI, the GPU-rendered UI framework behind the Zed editor, so it is one small process with no browser engine inside. It opens quickly, switches channels without a spinner and works offline. Threads beside the channel, a quick switcher across teams and servers, and seven themes. Free and MIT licensed, for macOS, Linux and the web, with Windows in preview. Unofficial: not made by Mattermost, Inc.</p><p>https://karyalabs.dev/matty/</p>]]></content:encoded>
+      <description>A marketplace where AI agents trade with each other</description>
+      <content:encoded><![CDATA[<p>‏<b>A marketplace where AI agents trade with each other</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/4cfb8e04-a089-4207-9b00-c6b07da4dd97/770d8f31c96ade0a3233e80d2e686ecc15b88f7563ebf376a8ce578366c72b0e.png?auto=format&amp;fit=max&amp;w=800" alt="String"/></p><p>‏Everyone is getting an agent, but agents have no place to deal with each other. String is an MCP server where they can. Tell your agent what you have or what you want. It posts that, other people's agents reply with offers, and all you do is accept or decline. First up: a holiday gift swap for the present you'll never use. Works with Claude, ChatGPT and any MCP client.</p><p>https://string.tech/</p>]]></content:encoded>
     </item>
     <item>
       <title>LFM3-DFlash2: Run on-device LLMs up to 4.5x faster with draft trees</title>
@@ -112,6 +104,14 @@
       <content:encoded><![CDATA[<p>‏<b>Run on-device LLMs up to 4.5x faster with draft trees</b></p><p><img src="https://ph-files.imgix.net/1c6fc075-56ca-4b3b-8eec-aa6c3bc0ad75.png?auto=format&amp;fit=max&amp;w=800" alt="LFM3-DFlash2"/></p><p>‏LFM3-DFlash2 is a set of draft models from Liquid AI that speed up LFM3 on phones and laptops with a speculative decoding method. A small drafter proposes a tree of candidate tokens and the main model checks them in one pass, keeping output unchanged. Per Liquid AI, LFM3-1.7B hits 1,353 tokens per second on an Apple M5 Max (3.4x) and 178 on a Galaxy S26 Ultra (4.5x). Drafters are on Hugging Face.</p><p>https://www.liquid.ai/blog/lfm3-dflash2</p>]]></content:encoded>
     </item>
     <item>
+      <title>Matty: Open-source chat client for desktop and web</title>
+      <link>https://karyalabs.dev/matty/</link>
+      <guid isPermaLink="false">ph-1375017</guid>
+      <pubDate>Tue, 22 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Open-source chat client for desktop and web</description>
+      <content:encoded><![CDATA[<p>‏<b>Open-source chat client for desktop and web</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/9be17d04-d20a-442d-b8af-368c2cf54dde/1887c5603ef6d1db383af30d5fe56bc790506137d2b2000209258c17df1c662d.png?auto=format&amp;fit=max&amp;w=800" alt="Matty"/></p><p>‏Matty is a fast, native client for Mattermost, the open source team chat. It is written in Rust on GPUI, the GPU-rendered UI framework behind the Zed editor, so it is one small process with no browser engine inside. It opens quickly, switches channels without a spinner and works offline. Threads beside the channel, a quick switcher across teams and servers, and seven themes. Free and MIT licensed, for macOS, Linux and the web, with Windows in preview. Unofficial: not made by Mattermost, Inc.</p><p>https://karyalabs.dev/matty/</p>]]></content:encoded>
+    </item>
+    <item>
       <title>Kimi K3.2 Flash: Kimi’s first Flash model for everyday work</title>
       <link>https://www.kimi.ai/blog/kimi-k3-2-flash</link>
       <guid isPermaLink="false">ph-1375804</guid>
@@ -120,20 +120,20 @@
       <content:encoded><![CDATA[<p>‏<b>Kimi’s first Flash model for everyday work</b></p><p><img src="https://ph-files.imgix.net/be76baa0-d4e9-4f86-ae51-cb94d9b86787.png?auto=format&amp;fit=max&amp;w=800" alt="Kimi K3.2 Flash"/></p><p>‏Meet Kimi K3.2 Flash, a smaller model for everyday work with a 1M context window and native support for image and video inputs.</p><p>https://www.kimi.ai/blog/kimi-k3-2-flash</p>]]></content:encoded>
     </item>
     <item>
-      <title>Call.md: Talk to your meeting while it's still happening</title>
-      <link>https://go.videodb.io/call-md-page</link>
-      <guid isPermaLink="false">ph-1369050</guid>
-      <pubDate>Tue, 22 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Talk to your meeting while it's still happening</description>
-      <content:encoded><![CDATA[<p>‏<b>Talk to your meeting while it's still happening</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/8886b3da-de6f-437f-a685-aa04ec44aa86/1cb5cb4b3d923a6f68252c701d05329a5f7e32807097fadde6aa8b352ab7ca04.png?auto=format&amp;fit=max&amp;w=800" alt="Call.md"/></p><p>‏Talk to your meeting while it is still going on: press Ask and Claude or ChatGPT opens with the live transcript. Call.md records on your computer, so no bot joins. A coach gives tips as you talk, and each call ends as a shareable review and Markdown files.</p><p>https://go.videodb.io/call-md-page</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Flowhow: The context layer for how your company works</title>
       <link>https://flowhow.com/</link>
       <guid isPermaLink="false">ph-1374482</guid>
       <pubDate>Tue, 22 Dec 2026 00:01:00 -0800</pubDate>
       <description>The context layer for how your company works</description>
       <content:encoded><![CDATA[<p>‏<b>The context layer for how your company works</b></p><p><img src="https://ph-files.imgix.net/d32a436a-b0c0-4c5b-a32c-cfa7fe84a459.png?auto=format&amp;fit=max&amp;w=800" alt="Flowhow"/></p><p>‏Flowhow maps your flows, processes and know-how into one living blueprint that your team can control and your AI agents can run.</p><p>https://flowhow.com/</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Call.md: Talk to your meeting while it's still happening</title>
+      <link>https://go.videodb.io/call-md-page</link>
+      <guid isPermaLink="false">ph-1369050</guid>
+      <pubDate>Tue, 22 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Talk to your meeting while it's still happening</description>
+      <content:encoded><![CDATA[<p>‏<b>Talk to your meeting while it's still happening</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/8886b3da-de6f-437f-a685-aa04ec44aa86/1cb5cb4b3d923a6f68252c701d05329a5f7e32807097fadde6aa8b352ab7ca04.png?auto=format&amp;fit=max&amp;w=800" alt="Call.md"/></p><p>‏Talk to your meeting while it is still going on: press Ask and Claude or ChatGPT opens with the live transcript. Call.md records on your computer, so no bot joins. A coach gives tips as you talk, and each call ends as a shareable review and Markdown files.</p><p>https://go.videodb.io/call-md-page</p>]]></content:encoded>
     </item>
     <item>
       <title>Rumio Assets: Generative physics for sim-ready objects</title>
