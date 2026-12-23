@@ -5,31 +5,15 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 23 Dec 2026 08:19:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 16:17:12 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>SpareScope: Turn a spare phone into a PCB microscope in your browser</title>
-      <link>https://github.com/jishnumahanta/sparescope</link>
-      <guid isPermaLink="false">ph-1377271</guid>
+      <title>Playyy: Create editable designs, decks &amp; sites on one AI canvas</title>
+      <link>https://playyy.ai/</link>
+      <guid isPermaLink="false">ph-1376114</guid>
       <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Turn a spare phone into a PCB microscope in your browser</description>
-      <content:encoded><![CDATA[<p>‏<b>Turn a spare phone into a PCB microscope in your browser</b></p><p><img src="https://ph-files.imgix.net/45ac29ac-9f86-4bf4-a885-77e2791c6653.png?auto=format&amp;fit=max&amp;w=800" alt="SpareScope"/></p><p>‏Inspect circuit boards on any screen, using a phone you already have. SpareScope streams its camera to a browser over Wi-Fi, reads chip markings, measures in millimetres and saves inspection reports. Free Android APK. On iPhone, build it with Xcode.</p><p>https://github.com/jishnumahanta/sparescope</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Devin for iPhone and iPad: Start, steer and merge coding agent work from your phone</title>
-      <link>https://devin.ai/mobile</link>
-      <guid isPermaLink="false">ph-1377568</guid>
-      <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Start, steer and merge coding agent work from your phone</description>
-      <content:encoded><![CDATA[<p>‏<b>Start, steer and merge coding agent work from your phone</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/a2ecb6a4-040c-4f51-a227-e30d8b184da7/523f78c4f82724f83de5cceb14b0b2face91c5a80d985e2febe43df88ec3fe0f.png?auto=format&amp;fit=max&amp;w=800" alt="Devin for iPhone and iPad"/></p><p>‏Devin is Cognition's AI software engineer. With the new iPhone and iPad app you start a session by typing or talking, get a notification when Devin needs you, then review and merge the pull request in the app. Every session runs on its own cloud computer, so work continues when the app is closed. Free to download, with paid Devin plans available in the app.</p><p>https://devin.ai/mobile</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>RunEvr Collaborative Boards: Interactive Boards for calls, review and collaboration</title>
-      <link>https://runevr.com/boards</link>
-      <guid isPermaLink="false">ph-1355655</guid>
-      <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Interactive Boards for calls, review and collaboration</description>
-      <content:encoded><![CDATA[<p>‏<b>Interactive Boards for calls, review and collaboration</b></p><p><img src="https://ph-files.imgix.net/7be41a3e-0ed0-459e-b125-091c427cd455.gif?auto=format&amp;fit=max&amp;w=800" alt="RunEvr Collaborative Boards"/></p><p>‏Boards are designed for reviewing and collaborating on any media - photos, videos, text, 3D models, and more.</p><p>‏Jump into a call right inside your Board, watch videos in sync, and discuss every detail without switching tools.</p><p>‏Share a Board with anyone and start collaborating instantly - no setup needed.</p><p>‏Connect MCP to bring ideas and visuals from Claude, ChatGPT or other AI to Boards.</p><p>https://runevr.com/boards</p>]]></content:encoded>
+      <description>Create editable designs, decks &amp; sites on one AI canvas</description>
+      <content:encoded><![CDATA[<p>‏<b>Create editable designs, decks &amp; sites on one AI canvas</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/bcc8f4a8-6f36-42ac-8e5f-24c17f1758f3/8f580bb023bfe690feb4737998b07c22e07ddaad9e14a116c5d148ad7a8775d8.png?auto=format&amp;fit=max&amp;w=800" alt="Playyy"/></p><p>‏Playyy is the go-to creative AI for every marketer: great design, no designer needed. Ask once and get posts, product images, slides, docs and sites that look designed and match as one set. Every design opens as real layers: change any word, photo or shape, or circle one part and say what to change, and the rest stays put. Paste your website and Playyy puts your logo, colors and fonts on every design. Drop in a PDF, Word, PowerPoint or Excel file and get a design you can edit and export.</p><p>https://playyy.ai/</p>]]></content:encoded>
     </item>
     <item>
       <title>Mistral 5: Open-weight frontier models for agentic and coding workloads</title>
@@ -40,28 +24,28 @@
       <content:encoded><![CDATA[<p>‏<b>Open-weight frontier models for agentic and coding workloads</b></p><p><img src="https://ph-files.imgix.net/1ff4be4f-b4f5-49c1-bc93-5547aa35e464.png?auto=format&amp;fit=max&amp;w=800" alt="Mistral 5"/></p><p>‏Mistral AI unveils the NemoChonks — Mistral 5 Nano and Flash — two ultra-efficient open models delivering frontier-class performance at a fraction of the size and cost. Developed with NVIDIA, these models excel in cyber defense, refuse malicious tasks at industry-leading rates, and offer unmatched value for AI workloads, with previews available today under a flexible open-weight license.</p><p>https://mistral.ai/news/mistral-5/</p>]]></content:encoded>
     </item>
     <item>
+      <title>RunEvr Collaborative Boards: Interactive Boards for calls, review and collaboration</title>
+      <link>https://runevr.com/boards</link>
+      <guid isPermaLink="false">ph-1355655</guid>
+      <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Interactive Boards for calls, review and collaboration</description>
+      <content:encoded><![CDATA[<p>‏<b>Interactive Boards for calls, review and collaboration</b></p><p><img src="https://ph-files.imgix.net/7be41a3e-0ed0-459e-b125-091c427cd455.gif?auto=format&amp;fit=max&amp;w=800" alt="RunEvr Collaborative Boards"/></p><p>‏Boards are designed for reviewing and collaborating on any media - photos, videos, text, 3D models, and more.</p><p>‏Jump into a call right inside your Board, watch videos in sync, and discuss every detail without switching tools.</p><p>‏Share a Board with anyone and start collaborating instantly - no setup needed.</p><p>‏Connect MCP to bring ideas and visuals from Claude, ChatGPT or other AI to Boards.</p><p>https://runevr.com/boards</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Devin for iPhone and iPad: Start, steer and merge coding agent work from your phone</title>
+      <link>https://devin.ai/mobile</link>
+      <guid isPermaLink="false">ph-1377568</guid>
+      <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Start, steer and merge coding agent work from your phone</description>
+      <content:encoded><![CDATA[<p>‏<b>Start, steer and merge coding agent work from your phone</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/a2ecb6a4-040c-4f51-a227-e30d8b184da7/523f78c4f82724f83de5cceb14b0b2face91c5a80d985e2febe43df88ec3fe0f.png?auto=format&amp;fit=max&amp;w=800" alt="Devin for iPhone and iPad"/></p><p>‏Devin is Cognition's AI software engineer. With the new iPhone and iPad app you start a session by typing or talking, get a notification when Devin needs you, then review and merge the pull request in the app. Every session runs on its own cloud computer, so work continues when the app is closed. Free to download, with paid Devin plans available in the app.</p><p>https://devin.ai/mobile</p>]]></content:encoded>
+    </item>
+    <item>
       <title>YoLearn Live Tutor: Live AI tutors who talk, sketch &amp; teach from your textbooks</title>
       <link>https://www.yolearn.ai</link>
       <guid isPermaLink="false">ph-1368467</guid>
       <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
       <description>Live AI tutors who talk, sketch &amp; teach from your textbooks</description>
       <content:encoded><![CDATA[<p>‏<b>Live AI tutors who talk, sketch &amp; teach from your textbooks</b></p><p><img src="https://ph-files.imgix.net/07462b3f-f6ac-46a6-a79a-bc1172bb3fa3.png?auto=format&amp;fit=max&amp;w=800" alt="YoLearn Live Tutor"/></p><p>‏Talk face to face with live AI tutors, one for each subject, who explain while sketching on a canvas. Grounded in NCERT books (India's national school textbooks) for CBSE grades 6 to 12, in 22 Indian languages. Pick any topic or question, learn by conversation, practise with AI tools. Remembers you.</p><p>https://www.yolearn.ai</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Statefold: Run Claude Code, Codex and more in the cloud, on your plan</title>
-      <link>https://statefold.sh</link>
-      <guid isPermaLink="false">ph-1372456</guid>
-      <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Run Claude Code, Codex and more in the cloud, on your plan</description>
-      <content:encoded><![CDATA[<p>‏<b>Run Claude Code, Codex and more in the cloud, on your plan</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/8a15b9e1-6766-4ecf-9ab7-606f616c97ed/8a9d1f2762dd0b0ca3015f4dc79ea52c435c04d2f8eb2c88af39c53107b2504d.png?auto=format&amp;fit=max&amp;w=800" alt="Statefold"/></p><p>‏Your coding agents shouldn't stop when your laptop does. Statefold gives each one its own cloud computer and runs it on the plan you already pay for. When CI fails or a reviewer comments, it picks up the work in the same thread. New: Leads. Give a thread a job, like billing or releases, and it runs the agents in that area and brings you the decisions. Need more hands? Start a swarm of up to 100 agents. Review and merge from your phone. Link GitHub or GitLab for $10 of free machine time.</p><p>https://statefold.sh</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Axiom MCP: Agent-native machine data observability</title>
-      <link>https://partners.axiom.co/mcp</link>
-      <guid isPermaLink="false">ph-1364126</guid>
-      <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Agent-native machine data observability</description>
-      <content:encoded><![CDATA[<p>‏<b>Agent-native machine data observability</b></p><p><img src="https://ph-files.imgix.net/0f19aea2-28d6-4711-b774-3a74fd883d8a.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Axiom MCP"/></p><p>‏Wire your AI agents to the same data your engineers query, with the same languages. Axiom's MCP server is designed around how agents actually use machine data: wide schemas, sensible cell budgets, and full access scope.</p><p>https://partners.axiom.co/mcp</p>]]></content:encoded>
     </item>
     <item>
       <title>Things MCP: Let your AI assistant organize your to-dos in Things</title>
@@ -72,12 +56,20 @@
       <content:encoded><![CDATA[<p>‏<b>Let your AI assistant organize your to-dos in Things</b></p><p><img src="https://ph-files.imgix.net/e543fdff-86cb-45bd-82cc-334ac1a081ff.png?auto=format&amp;fit=max&amp;w=800" alt="Things MCP"/></p><p>‏Let your AI assistant organize your to-dos in Things, with official MCP support from Cultured Code. On your Mac, ChatGPT or Claude can sort your Inbox, reschedule to-dos and build out whole projects. The cloud server lets ChatGPT, Claude or Grok add to-dos from anywhere, but it can't read your existing ones. Everything is off until you turn it on. In public beta with Things 3.26.</p><p>https://culturedcode.com/things/blog/2026/12/hi-there-mcp/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Ideogram 4.6 Layerize: Turn any flat image into editable layers, text included</title>
-      <link>https://ideogram.ai/models/ideogram-4.6-layerize/</link>
-      <guid isPermaLink="false">ph-1377233</guid>
+      <title>Claude 3D Builds: Describe an object and get a 3D model you can print</title>
+      <link>https://claude.com/resources/articles/claude-3d-builds</link>
+      <guid isPermaLink="false">ph-1376100</guid>
       <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Turn any flat image into editable layers, text included</description>
-      <content:encoded><![CDATA[<p>‏<b>Turn any flat image into editable layers, text included</b></p><p><img src="https://ph-files.imgix.net/3729e07b-c484-462f-bfd7-958e2f09ee6a.x-icon?auto=format&amp;fit=max&amp;w=800" alt="Ideogram 4.6 Layerize"/></p><p>‏Ideogram 4.6 Layerize turns a flattened image, like an ad, into separate editable layers for products, text and backgrounds. Per Ideogram, it rebuilds hidden areas behind objects and returns text as SVG layers with matched fonts, so you can retext or translate headlines. Use it in the Ideogram app or the API. API pricing is $0.04 per image plus $0.03 per foreground layer, capped at $0.94.</p><p>https://ideogram.ai/models/ideogram-4.6-layerize/</p>]]></content:encoded>
+      <description>Describe an object and get a 3D model you can print</description>
+      <content:encoded><![CDATA[<p>‏<b>Describe an object and get a 3D model you can print</b></p><p><img src="https://ph-files.imgix.net/c975791f-6128-46e8-9e93-37678fc2a6ab.png?auto=format&amp;fit=max&amp;w=800" alt="Claude 3D Builds"/></p><p>‏Tell Claude what you want to make, or share a photo, sketch or CAD file, and it builds a 3D model. Change it by chatting, see how it moves in a simulation, and get an early estimate of where it might bend or break. Then export STL or 3MF for 3D printing, or STEP for other CAD software. No CAD experience needed. In beta on Claude Pro, Max and Ultra.</p><p>https://claude.com/resources/articles/claude-3d-builds</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Speechless: Silent Dictation for Mac</title>
+      <link>https://speechless.ajt.dev/</link>
+      <guid isPermaLink="false">ph-1376837</guid>
+      <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Silent Dictation for Mac</description>
+      <content:encoded><![CDATA[<p>‏<b>Silent Dictation for Mac</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/5c6f2553-0aa1-4919-9bf9-779cb107c462/c0e93dc6073eb750ddce352ba71059fc00bdaa37f0ea1c622d06b4a4c4bcdb36.gif?auto=format&amp;fit=max&amp;w=800" alt="Speechless"/></p><p>‏Give Codex the full context without giving it to the whole office. You shouldn’t have to duck into a phone booth every time you want to talk through a bug. Just mouth your prompt at your desk. Speechless reads your lips using your Mac’s camera and types it for you. The mic stays off. English dictation runs offline on Apple silicon Macs with macOS 14 or later.</p><p>https://speechless.ajt.dev/</p>]]></content:encoded>
     </item>
     <item>
       <title>Muse Glimmer 1.5: Open-weight 30B AI for local coding and agents</title>
@@ -96,20 +88,12 @@
       <content:encoded><![CDATA[<p>‏<b>Companion app for the AI agents on your Mac or PC</b></p><p><img src="https://ph-files.imgix.net/7907a828-aa91-4daa-8e8c-5d540041674c.png?auto=format&amp;fit=max&amp;w=800" alt="Osaurus for iPhone and iPad"/></p><p>‏The companion app for Osaurus on your Mac or Windows PC. Call your agents, ask about a photo, build and run workflows (Mac), and generate images from your phone. Local-first, peer-to-peer, and end-to-end encrypted, powered by iroh. No account, no subscription.</p><p>https://osaurus.ai/ios</p>]]></content:encoded>
     </item>
     <item>
-      <title>Bob: Open-source 3D engine your AI agent can drive</title>
-      <link>https://github.com/Bndrwe/bob</link>
-      <guid isPermaLink="false">ph-1377569</guid>
+      <title>Cherrypick: Turn visual references into AI-ready design instructions</title>
+      <link>https://cherrypick.tolgahanbora.com/</link>
+      <guid isPermaLink="false">ph-1376805</guid>
       <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Open-source 3D engine your AI agent can drive</description>
-      <content:encoded><![CDATA[<p>‏<b>Open-source 3D engine your AI agent can drive</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/44952228-f886-4451-81c5-b998b6cb618c/c1a00bbbf750e4d6ad0b7b6ec6581275f552bcd0a6e9630ab32d5ad921ff6ba3.png?auto=format&amp;fit=max&amp;w=800" alt="Bob"/></p><p>‏Bob is a 3D modeling, lighting and rendering engine built for AI agents. You describe what you want, your agent writes a short script, and Bob reports back on every part so the agent can spot and fix its own mistakes. You get images, GIFs, video or models as GLB, STL, OBJ and 3MF for Blender, game engines or 3D printing. It's one 1.16 MB file, works from the shell or as an MCP server, and is MIT licensed. Native on 64-bit Linux, with macOS and Windows through Docker or WSL.</p><p>https://github.com/Bndrwe/bob</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Starship Tracker: See where SpaceX's Starship is and replay every flight</title>
-      <link>https://starship-tracker-six.vercel.app</link>
-      <guid isPermaLink="false">ph-1376637</guid>
-      <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
-      <description>See where SpaceX's Starship is and replay every flight</description>
-      <content:encoded><![CDATA[<p>‏<b>See where SpaceX's Starship is and replay every flight</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/9fce3841-1c70-441d-b9d6-71c5cf25cc15/5384ff9e2aaecc6ef32f9625d8855d54eb5c5fe1535f6a2dc504d27e5c3c4b8e.png?auto=format&amp;fit=max&amp;w=800" alt="Starship Tracker"/></p><p>‏Follow Starship around the Earth on a 3D globe, with a small map showing the nearest cities. Replay all 16 flights from liftoff to landing, and scrub through booster separation, reentry and tower catches. Works on phones and desktop. Positions in orbit are estimated, and every number says where it comes from. Free and unofficial, not affiliated with SpaceX.</p><p>https://starship-tracker-six.vercel.app</p>]]></content:encoded>
+      <description>Turn visual references into AI-ready design instructions</description>
+      <content:encoded><![CDATA[<p>‏<b>Turn visual references into AI-ready design instructions</b></p><p><img src="https://ph-files.imgix.net/c5a8ebea-5144-406e-8b62-b4baf98a9f10.png?auto=format&amp;fit=max&amp;w=800" alt="Cherrypick"/></p><p>‏Capture visual references, annotate details, and create design briefs for AI coding tools. Includes a Chrome extension and MCP support.</p><p>https://cherrypick.tolgahanbora.com/</p>]]></content:encoded>
     </item>
     <item>
       <title>Lelu: Guardrails for Claude Code, Codex and AI Agents</title>
@@ -120,28 +104,68 @@
       <content:encoded><![CDATA[<p>‏<b>Guardrails for Claude Code, Codex and AI Agents</b></p><p><img src="https://ph-files.imgix.net/11eb8cd6-b519-421f-ad9a-ae09a02cfc65.svg?auto=format&amp;fit=max&amp;w=800" alt="Lelu"/></p><p>‏Stop Claude Code before it runs rm -rf ~. Lelu is an open-source authorization engine that checks what AI agents do before they do it, with human approval and an audit log. New: run lelu-mcp as a local MCP server, or as a proxy in front of any MCP server, so risky calls wait for you. Approvals cover only the exact arguments you saw.</p><p>https://lelu-ai.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>Cherrypick: Turn visual references into AI-ready design instructions</title>
-      <link>https://cherrypick.tolgahanbora.com/</link>
-      <guid isPermaLink="false">ph-1376805</guid>
+      <title>Tesla Dive: Control your Mac from your Tesla, by touch or voice</title>
+      <link>https://tesladive.ai/</link>
+      <guid isPermaLink="false">ph-1371957</guid>
       <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Turn visual references into AI-ready design instructions</description>
-      <content:encoded><![CDATA[<p>‏<b>Turn visual references into AI-ready design instructions</b></p><p><img src="https://ph-files.imgix.net/c5a8ebea-5144-406e-8b62-b4baf98a9f10.png?auto=format&amp;fit=max&amp;w=800" alt="Cherrypick"/></p><p>‏Capture visual references, annotate details, and create design briefs for AI coding tools. Includes a Chrome extension and MCP support.</p><p>https://cherrypick.tolgahanbora.com/</p>]]></content:encoded>
+      <description>Control your Mac from your Tesla, by touch or voice</description>
+      <content:encoded><![CDATA[<p>‏<b>Control your Mac from your Tesla, by touch or voice</b></p><p><img src="https://ph-files.imgix.net/fd3c5cc9-22b6-42bc-9eaf-b6b86baaa0fe.png?auto=format&amp;fit=max&amp;w=800" alt="Tesla Dive"/></p><p>‏Control your Mac from your parked Tesla’s browser. Tap a window or say “Open X.com” and watch it happen on the car’s screen. Your Mac stays at home with your apps and files. Nothing to install in the car. Tesla Dive is free and open source. Requires an Apple silicon Mac with macOS 14+. For voice, install Skydive (macOS 26 and an eligible ChatGPT plan), Opensky or Freefall separately on your Mac. You can use your own DeepSeek API key in Opensky or Freefall. Provider fees may apply.</p><p>https://tesladive.ai/</p>]]></content:encoded>
     </item>
     <item>
-      <title>MusicXML Singer: Hear every choir part sung, by you or by your AI agent</title>
-      <link>https://vehpus.github.io/singing-synthesis/</link>
-      <guid isPermaLink="false">ph-1376435</guid>
+      <title>Ideogram 4.6 Layerize: Turn any flat image into editable layers, text included</title>
+      <link>https://ideogram.ai/models/ideogram-4.6-layerize/</link>
+      <guid isPermaLink="false">ph-1377233</guid>
       <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Hear every choir part sung, by you or by your AI agent</description>
-      <content:encoded><![CDATA[<p>‏<b>Hear every choir part sung, by you or by your AI agent</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/81f343a2-0da8-48b4-898b-9a6be855088c/4d974a8ceac2b1f339fa50e385b2a938a906ca204478056f9124e405c715ea3b.png?auto=format&amp;fit=max&amp;w=800" alt="MusicXML Singer"/></p><p>‏Upload a MusicXML choir score (.musicxml/.mxl) and each part is sung by its own synthetic voice. Play parts together, solo your own, fix lyrics and download WAVs. Four voices from two open-source engines run in your browser, and every voice sings all 119 languages, with a language for each word in mixed-language songs. AI agents can use it too: the page offers WebMCP tools, and there’s a Claude Code plugin and an Agent Skill. No sign-up, no server, works on phones. Free and GPL-3.0.</p><p>https://vehpus.github.io/singing-synthesis/</p>]]></content:encoded>
+      <description>Turn any flat image into editable layers, text included</description>
+      <content:encoded><![CDATA[<p>‏<b>Turn any flat image into editable layers, text included</b></p><p><img src="https://ph-files.imgix.net/3729e07b-c484-462f-bfd7-958e2f09ee6a.x-icon?auto=format&amp;fit=max&amp;w=800" alt="Ideogram 4.6 Layerize"/></p><p>‏Ideogram 4.6 Layerize turns a flattened image, like an ad, into separate editable layers for products, text and backgrounds. Per Ideogram, it rebuilds hidden areas behind objects and returns text as SVG layers with matched fonts, so you can retext or translate headlines. Use it in the Ideogram app or the API. API pricing is $0.04 per image plus $0.03 per foreground layer, capped at $0.94.</p><p>https://ideogram.ai/models/ideogram-4.6-layerize/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Playyy: Create editable designs, decks &amp; sites on one AI canvas</title>
-      <link>https://playyy.ai/</link>
-      <guid isPermaLink="false">ph-1376114</guid>
+      <title>Bob: Open-source 3D engine your AI agent can drive</title>
+      <link>https://github.com/Bndrwe/bob</link>
+      <guid isPermaLink="false">ph-1377569</guid>
       <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Create editable designs, decks &amp; sites on one AI canvas</description>
-      <content:encoded><![CDATA[<p>‏<b>Create editable designs, decks &amp; sites on one AI canvas</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/bcc8f4a8-6f36-42ac-8e5f-24c17f1758f3/8f580bb023bfe690feb4737998b07c22e07ddaad9e14a116c5d148ad7a8775d8.png?auto=format&amp;fit=max&amp;w=800" alt="Playyy"/></p><p>‏Playyy is the go-to creative AI for every marketer: great design, no designer needed. Ask once and get posts, product images, slides, docs and sites that look designed and match as one set. Every design opens as real layers: change any word, photo or shape, or circle one part and say what to change, and the rest stays put. Paste your website and Playyy puts your logo, colors and fonts on every design. Drop in a PDF, Word, PowerPoint or Excel file and get a design you can edit and export.</p><p>https://playyy.ai/</p>]]></content:encoded>
+      <description>Open-source 3D engine your AI agent can drive</description>
+      <content:encoded><![CDATA[<p>‏<b>Open-source 3D engine your AI agent can drive</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/44952228-f886-4451-81c5-b998b6cb618c/c1a00bbbf750e4d6ad0b7b6ec6581275f552bcd0a6e9630ab32d5ad921ff6ba3.png?auto=format&amp;fit=max&amp;w=800" alt="Bob"/></p><p>‏Bob is a 3D modeling, lighting and rendering engine built for AI agents. You describe what you want, your agent writes a short script, and Bob reports back on every part so the agent can spot and fix its own mistakes. You get images, GIFs, video or models as GLB, STL, OBJ and 3MF for Blender, game engines or 3D printing. It's one 1.16 MB file, works from the shell or as an MCP server, and is MIT licensed. Native on 64-bit Linux, with macOS and Windows through Docker or WSL.</p><p>https://github.com/Bndrwe/bob</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>HNPeek: A friendlier way to read Hacker News’s comment section</title>
+      <link>https://hnpeek.com/</link>
+      <guid isPermaLink="false">ph-1376744</guid>
+      <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
+      <description>A friendlier way to read Hacker News’s comment section</description>
+      <content:encoded><![CDATA[<p>‏<b>A friendlier way to read Hacker News’s comment section</b></p><p><img src="https://ph-files.imgix.net/26f343dd-5936-4f95-a2e4-484232caf1a7.svg?auto=format&amp;fit=max&amp;w=800" alt="HNPeek"/></p><p>‏The best part of Hacker News is the comments. HNPeek puts top comments up front, turns nested threads into foldable cards with a desktop reading pane, maps big debates in Dissected (AI with verified quotes), and archives HN classics in Rewind.</p><p>https://hnpeek.com/</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Axiom MCP: Agent-native machine data observability</title>
+      <link>https://partners.axiom.co/mcp</link>
+      <guid isPermaLink="false">ph-1364126</guid>
+      <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Agent-native machine data observability</description>
+      <content:encoded><![CDATA[<p>‏<b>Agent-native machine data observability</b></p><p><img src="https://ph-files.imgix.net/0f19aea2-28d6-4711-b774-3a74fd883d8a.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Axiom MCP"/></p><p>‏Wire your AI agents to the same data your engineers query, with the same languages. Axiom's MCP server is designed around how agents actually use machine data: wide schemas, sensible cell budgets, and full access scope.</p><p>https://partners.axiom.co/mcp</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Statefold: Run Claude Code, Codex and more in the cloud, on your plan</title>
+      <link>https://statefold.sh</link>
+      <guid isPermaLink="false">ph-1372456</guid>
+      <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Run Claude Code, Codex and more in the cloud, on your plan</description>
+      <content:encoded><![CDATA[<p>‏<b>Run Claude Code, Codex and more in the cloud, on your plan</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/8a15b9e1-6766-4ecf-9ab7-606f616c97ed/8a9d1f2762dd0b0ca3015f4dc79ea52c435c04d2f8eb2c88af39c53107b2504d.png?auto=format&amp;fit=max&amp;w=800" alt="Statefold"/></p><p>‏Your coding agents shouldn't stop when your laptop does. Statefold gives each one its own cloud computer and runs it on the plan you already pay for. When CI fails or a reviewer comments, it picks up the work in the same thread. New: Leads. Give a thread a job, like billing or releases, and it runs the agents in that area and brings you the decisions. Need more hands? Start a swarm of up to 100 agents. Review and merge from your phone. Link GitHub or GitLab for $10 of free machine time.</p><p>https://statefold.sh</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Starship Tracker: See where SpaceX's Starship is and replay every flight</title>
+      <link>https://starship-tracker-six.vercel.app</link>
+      <guid isPermaLink="false">ph-1376637</guid>
+      <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
+      <description>See where SpaceX's Starship is and replay every flight</description>
+      <content:encoded><![CDATA[<p>‏<b>See where SpaceX's Starship is and replay every flight</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/9fce3841-1c70-441d-b9d6-71c5cf25cc15/5384ff9e2aaecc6ef32f9625d8855d54eb5c5fe1535f6a2dc504d27e5c3c4b8e.png?auto=format&amp;fit=max&amp;w=800" alt="Starship Tracker"/></p><p>‏Follow Starship around the Earth on a 3D globe, with a small map showing the nearest cities. Replay all 16 flights from liftoff to landing, and scrub through booster separation, reentry and tower catches. Works on phones and desktop. Positions in orbit are estimated, and every number says where it comes from. Free and unofficial, not affiliated with SpaceX.</p><p>https://starship-tracker-six.vercel.app</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Pulse Browser: Scroll with purpose. Browse with focus</title>
+      <link>https://resources.rescuetime.com/pulse-browser.html</link>
+      <guid isPermaLink="false">ph-1373845</guid>
+      <pubDate>Wed, 23 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Scroll with purpose. Browse with focus</description>
+      <content:encoded><![CDATA[<p>‏<b>Scroll with purpose. Browse with focus</b></p><p><img src="https://ph-files.imgix.net/131605bc-5fee-45d5-8d57-19ef8d7eb580.png?auto=format&amp;fit=max&amp;w=800" alt="Pulse Browser"/></p><p>‏Meet Pulse: The browser built for better productivity.</p><p>‏Pulse combines a modern browsing experience with RescueTime's productivity tools, helping you stay focused and make the most of your time.</p><p>‏Track your productivity, set daily goals, and launch Focus Sessions to minimize distractions—all without leaving your browser.</p><p>‏Browse with focus. Make your time count.</p><p>https://resources.rescuetime.com/pulse-browser.html</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
