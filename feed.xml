@@ -5,7 +5,7 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 24 Dec 2026 17:00:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:28:40 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>21st: Teach your coding agent your design taste</title>
@@ -16,20 +16,20 @@
       <content:encoded><![CDATA[<p>‏<b>Teach your coding agent your design taste</b></p><p><img src="https://ph-files.imgix.net/daf2d9df-7484-42ee-9bb5-7d3540599cae.gif?auto=format&amp;fit=max&amp;w=800" alt="21st"/></p><p>‏Save the apps, pages and components you like and say why. 21st keeps them as your project's Taste, and your coding agent reads it before it designs. Find references in real products, compare directions on a canvas, pin a comment and get the next version. Works with Claude Code, Codex and Cursor. Free to start.</p><p>https://21st.dev</p>]]></content:encoded>
     </item>
     <item>
-      <title>Skylight: The best open source dynamic island for Windows, Mac &amp; Linux</title>
-      <link>https://coppsary.github.io/skylight.website/</link>
-      <guid isPermaLink="false">ph-1379889</guid>
-      <pubDate>Thu, 24 Dec 2026 00:01:00 -0800</pubDate>
-      <description>The best open source dynamic island for Windows, Mac &amp; Linux</description>
-      <content:encoded><![CDATA[<p>‏<b>The best open source dynamic island for Windows, Mac &amp; Linux</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/3a5918cf-c931-48a4-a91b-2857bbccada2/a3ee68cb64fda4de7840b548277db4230cd9e905a4e49de9ac285c67cc9bdba0.gif?auto=format&amp;fit=max&amp;w=800" alt="Skylight"/></p><p>‏Skylight is a small bar at the top of your screen. Point at it and it opens: your music with synced lyrics, your Claude Code and Codex limits, questions from your AI that you answer on the spot, build results, calls, alerts and a focus timer. Pick from ten themes, as a floating island or a notch. It is a native app written in Rust and needs about 5 MB of memory at rest on Windows. Free and open source.</p><p>https://coppsary.github.io/skylight.website/</p>]]></content:encoded>
-    </item>
-    <item>
       <title>git.gp: Turn your GitHub commits into a racing game</title>
       <link>https://git.gp</link>
       <guid isPermaLink="false">ph-1375260</guid>
       <pubDate>Thu, 24 Dec 2026 00:01:00 -0800</pubDate>
       <description>Turn your GitHub commits into a racing game</description>
       <content:encoded><![CDATA[<p>‏<b>Turn your GitHub commits into a racing game</b></p><p><img src="https://ph-files.imgix.net/7572046c-fb49-4dc3-a84d-7a7db6d3a3f5.png?auto=format&amp;fit=max&amp;w=800" alt="git.gp"/></p><p>‏Race through a city built from your GitHub contributions. Set the fastest lap or challenge a friend.</p><p>https://git.gp</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Skylight: The best open source dynamic island for Windows, Mac &amp; Linux</title>
+      <link>https://coppsary.github.io/skylight.website/</link>
+      <guid isPermaLink="false">ph-1379889</guid>
+      <pubDate>Thu, 24 Dec 2026 00:01:00 -0800</pubDate>
+      <description>The best open source dynamic island for Windows, Mac &amp; Linux</description>
+      <content:encoded><![CDATA[<p>‏<b>The best open source dynamic island for Windows, Mac &amp; Linux</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/3a5918cf-c931-48a4-a91b-2857bbccada2/a3ee68cb64fda4de7840b548277db4230cd9e905a4e49de9ac285c67cc9bdba0.gif?auto=format&amp;fit=max&amp;w=800" alt="Skylight"/></p><p>‏Skylight is a small bar at the top of your screen. Point at it and it opens: your music with synced lyrics, your Claude Code and Codex limits, questions from your AI that you answer on the spot, build results, calls, alerts and a focus timer. Pick from ten themes, as a floating island or a notch. It is a native app written in Rust and needs about 5 MB of memory at rest on Windows. Free and open source.</p><p>https://coppsary.github.io/skylight.website/</p>]]></content:encoded>
     </item>
     <item>
       <title>n8n Werk: Run coding agents and bots in one open-source workspace</title>
@@ -56,14 +56,6 @@
       <content:encoded><![CDATA[<p>‏<b>Take over a simulated gallbladder operation in your browser</b></p><p><img src="https://ph-files.imgix.net/c067d899-d338-48de-a6ad-cf121b8828e2.png?auto=format&amp;fit=max&amp;w=800" alt="OpenSurgery"/></p><p>‏Pause an operation video and the camera stays put. In OpenSurgery you can take over a simulated laparoscopic cholecystectomy mid-grasp and turn the 30° scope yourself. Explore seven phases, from initial exposure to specimen retrieval, then review instrument travel after your run.</p><p>‏Use a computer with WebGL 2, a mouse and a keyboard. A free account is required.</p><p>https://www.opensurgery.com/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Railway Express: Give every coding agent its own copy of your cloud stack</title>
-      <link>https://railway.com/express</link>
-      <guid isPermaLink="false">ph-1379387</guid>
-      <pubDate>Thu, 24 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Give every coding agent its own copy of your cloud stack</description>
-      <content:encoded><![CDATA[<p>‏<b>Give every coding agent its own copy of your cloud stack</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/e2f387e1-ee52-4c9d-919b-aa73dcf8ebff/1833b47710ce6f8449a4613c139926205f4eff435737c39002efb80d0db39a11.png?auto=format&amp;fit=max&amp;w=800" alt="Railway Express"/></p><p>‏Railway Express gives each coding agent a temporary working copy of the services it needs, such as your API, worker, Redis and Postgres. Agents build and test in parallel without touching production, then show you a live preview, the code changes and the checks before you approve. Use Railway's own agent from the dashboard, Slack or Discord, or connect Claude Code, Codex, Cursor or OpenCode.</p><p>https://railway.com/express</p>]]></content:encoded>
-    </item>
-    <item>
       <title>ChatGPT Dot for Meetings: An AI meeting assistant that acts on your next steps</title>
       <link>https://chatgpt.com/dots</link>
       <guid isPermaLink="false">ph-1378106</guid>
@@ -72,12 +64,12 @@
       <content:encoded><![CDATA[<p>‏<b>An AI meeting assistant that acts on your next steps</b></p><p><img src="https://ph-files.imgix.net/f904aec8-e324-4aed-ae3b-ff68795ce44f.png?auto=format&amp;fit=max&amp;w=800" alt="ChatGPT Dot for Meetings"/></p><p>‏ChatGPT Dot for Meetings transcribes meetings, answers your questions privately and helps turn conversations into action. It captures meeting notes, identifies action items and proactively prepares follow-up work. Your dot uses your computer's audio without joining the call as a participant and saves meeting notes in ChatGPT Space.</p><p>https://chatgpt.com/dots</p>]]></content:encoded>
     </item>
     <item>
-      <title>PlainReq: Local Git-native .http API client for VS Code &amp; Cursor</title>
-      <link>https://claspware.com/plainreq?utm_source=producthunt&amp;utm_medium=launch&amp;utm_campaign=plainreq_launch</link>
-      <guid isPermaLink="false">ph-1379819</guid>
+      <title>Railway Express: Give every coding agent its own copy of your cloud stack</title>
+      <link>https://railway.com/express</link>
+      <guid isPermaLink="false">ph-1379387</guid>
       <pubDate>Thu, 24 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Local Git-native .http API client for VS Code &amp; Cursor</description>
-      <content:encoded><![CDATA[<p>‏<b>Local Git-native .http API client for VS Code &amp; Cursor</b></p><p><img src="https://ph-files.imgix.net/dd22d436-cfc7-46c0-8c05-0f6b1372b791.png?auto=format&amp;fit=max&amp;w=800" alt="PlainReq"/></p><p>‏PlainReq is a 100% local, Git-native .http API client extension for VS Code, Cursor, Windsurf, VSCodium, and code-server. Store requests as plain-text .http files in .plainreq/, keep secret variables in OS SecretStorage, and import Thunder Client v1.2 or Postman v2.0/v2.1 JSON collections in one click. Free core with unlimited local requests; optional Pro is $29 one-time.</p><p>https://claspware.com/plainreq?utm_source=producthunt&amp;utm_medium=launch&amp;utm_campaign=plainreq_launch</p>]]></content:encoded>
+      <description>Give every coding agent its own copy of your cloud stack</description>
+      <content:encoded><![CDATA[<p>‏<b>Give every coding agent its own copy of your cloud stack</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/e2f387e1-ee52-4c9d-919b-aa73dcf8ebff/1833b47710ce6f8449a4613c139926205f4eff435737c39002efb80d0db39a11.png?auto=format&amp;fit=max&amp;w=800" alt="Railway Express"/></p><p>‏Railway Express gives each coding agent a temporary working copy of the services it needs, such as your API, worker, Redis and Postgres. Agents build and test in parallel without touching production, then show you a live preview, the code changes and the checks before you approve. Use Railway's own agent from the dashboard, Slack or Discord, or connect Claude Code, Codex, Cursor or OpenCode.</p><p>https://railway.com/express</p>]]></content:encoded>
     </item>
     <item>
       <title>Prismfold: A kaleidoscope camera you play by folding your iPhone</title>
@@ -88,14 +80,6 @@
       <content:encoded><![CDATA[<p>‏<b>A kaleidoscope camera you play by folding your iPhone</b></p><p><img src="https://ph-files.imgix.net/f2c7cf62-bd6d-4f21-8858-2164885a0c4a.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Prismfold"/></p><p>‏Prismfold turns your camera, a photo or a built-in texture into a live kaleidoscope. On iPhone Duo the hinge is the instrument: close it a little and the mirrors multiply, open it and the pattern relaxes into a star. On any other iPhone with iOS 27.1, turn two fingers or tilt. 18 styles, 13 palettes, 2 to 24 mirrors, a bell for each one. Save photos, videos, loops and Live Photos. No account, no ads, no tracking. Free, with a one-time Pro unlock.</p><p>https://apps.apple.com/us/app/prismfold-kaleidoscope-camera/id6850293464</p>]]></content:encoded>
     </item>
     <item>
-      <title>Roblox Build: Describe a game and Roblox builds it, right on your phone</title>
-      <link>https://create.roblox.com/docs/ai/build</link>
-      <guid isPermaLink="false">ph-1379336</guid>
-      <pubDate>Thu, 24 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Describe a game and Roblox builds it, right on your phone</description>
-      <content:encoded><![CDATA[<p>‏<b>Describe a game and Roblox builds it, right on your phone</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/05222dc2-c81f-4016-84b2-00d6df3b6c5a/7b1b915964932b0cdb2f0882ec2f1a61918ead0b35d51e6a755a06687e0fb97d.png?auto=format&amp;fit=max&amp;w=800" alt="Roblox Build"/></p><p>‏Describe a game and Roblox builds it, right on your phone. Type your idea in the Roblox app, refine it by chatting, then publish it with one tap. No coding needed. Build makes 2D and 2.5D games such as clickers, side-scrollers, arcade games and puzzles, and you can open any of them in Roblox Studio to take them further. You get free prompts every day. Rolling out to age-checked players 9 and up in the US, Canada, New Zealand, Singapore, Serbia and Thailand.</p><p>https://create.roblox.com/docs/ai/build</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Flights by The Weather Channel: Know why your flight is late, not only that it is</title>
       <link>https://weather.com/flights</link>
       <guid isPermaLink="false">ph-1379380</guid>
@@ -104,12 +88,20 @@
       <content:encoded><![CDATA[<p>‏<b>Know why your flight is late, not only that it is</b></p><p><img src="https://ph-files.imgix.net/d9bb165f-7dd7-4249-9adf-9bbabc3db10b.svg?auto=format&amp;fit=max&amp;w=800" alt="Flights by The Weather Channel"/></p><p>‏Flights pairs live flight status with the forecasts airline dispatchers plan with. See your Delay Risk with each cause listed, turbulence on your route, de-icing risk and when to leave for the airport. On iPhone, Android and web. Premium free for a limited time.</p><p>https://weather.com/flights</p>]]></content:encoded>
     </item>
     <item>
-      <title>Clips Collect: Chord diagrams that sync to your guitar videos</title>
-      <link>https://clipscollect.com</link>
-      <guid isPermaLink="false">ph-1379497</guid>
+      <title>PlainReq: Local Git-native .http API client for VS Code &amp; Cursor</title>
+      <link>https://claspware.com/plainreq?utm_source=producthunt&amp;utm_medium=launch&amp;utm_campaign=plainreq_launch</link>
+      <guid isPermaLink="false">ph-1379819</guid>
       <pubDate>Thu, 24 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Chord diagrams that sync to your guitar videos</description>
-      <content:encoded><![CDATA[<p>‏<b>Chord diagrams that sync to your guitar videos</b></p><p><img src="https://ph-files.imgix.net/b3066032-5c07-4e2e-bed4-cd69c164b8e7.svg?auto=format&amp;fit=max&amp;w=800" alt="Clips Collect"/></p><p>‏Clips Collect adds chord diagrams to guitar videos, for teachers and creators who film lessons, covers and song tutorials. Pick a video and it listens to the music, suggests the chords and the progression, and places each diagram on the beat. You confirm the chords and review any change it isn't sure about. Choose from 9 styles and 8 transitions, then export up to 4K with Pro. It all runs on your iPhone: no upload, no account.</p><p>https://clipscollect.com</p>]]></content:encoded>
+      <description>Local Git-native .http API client for VS Code &amp; Cursor</description>
+      <content:encoded><![CDATA[<p>‏<b>Local Git-native .http API client for VS Code &amp; Cursor</b></p><p><img src="https://ph-files.imgix.net/dd22d436-cfc7-46c0-8c05-0f6b1372b791.png?auto=format&amp;fit=max&amp;w=800" alt="PlainReq"/></p><p>‏PlainReq is a 100% local, Git-native .http API client extension for VS Code, Cursor, Windsurf, VSCodium, and code-server. Store requests as plain-text .http files in .plainreq/, keep secret variables in OS SecretStorage, and import Thunder Client v1.2 or Postman v2.0/v2.1 JSON collections in one click. Free core with unlimited local requests; optional Pro is $29 one-time.</p><p>https://claspware.com/plainreq?utm_source=producthunt&amp;utm_medium=launch&amp;utm_campaign=plainreq_launch</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Roblox Build: Describe a game and Roblox builds it, right on your phone</title>
+      <link>https://create.roblox.com/docs/ai/build</link>
+      <guid isPermaLink="false">ph-1379336</guid>
+      <pubDate>Thu, 24 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Describe a game and Roblox builds it, right on your phone</description>
+      <content:encoded><![CDATA[<p>‏<b>Describe a game and Roblox builds it, right on your phone</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/05222dc2-c81f-4016-84b2-00d6df3b6c5a/7b1b915964932b0cdb2f0882ec2f1a61918ead0b35d51e6a755a06687e0fb97d.png?auto=format&amp;fit=max&amp;w=800" alt="Roblox Build"/></p><p>‏Describe a game and Roblox builds it, right on your phone. Type your idea in the Roblox app, refine it by chatting, then publish it with one tap. No coding needed. Build makes 2D and 2.5D games such as clickers, side-scrollers, arcade games and puzzles, and you can open any of them in Roblox Studio to take them further. You get free prompts every day. Rolling out to age-checked players 9 and up in the US, Canada, New Zealand, Singapore, Serbia and Thailand.</p><p>https://create.roblox.com/docs/ai/build</p>]]></content:encoded>
     </item>
     <item>
       <title>Stream My Drone: Live stream your DJI drone from your phone, no computer</title>
@@ -118,6 +110,14 @@
       <pubDate>Thu, 24 Dec 2026 00:01:00 -0800</pubDate>
       <description>Live stream your DJI drone from your phone, no computer</description>
       <content:encoded><![CDATA[<p>‏<b>Live stream your DJI drone from your phone, no computer</b></p><p><img src="https://ph-files.imgix.net/f783cb91-484e-4dca-b964-49b554921dca.png?auto=format&amp;fit=max&amp;w=800" alt="Stream My Drone"/></p><p>‏Stream My Drone turns your phone into a live-streaming bridge for DJI drones. DJI Fly sends the picture to your phone over Wi-Fi or hotspot, and the app sends it to YouTube, Instagram, Facebook, TikTok, Twitch, Kick or any RTMP server, several at once. Preview before you go live, talk over the stream with your phone's mic, and reconnect after short drops. No cloud server, no watermark, no subscription. Android and iPhone, plus a free open-source app for Mac and Windows.</p><p>https://streammydrone.com</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Clips Collect: Chord diagrams that sync to your guitar videos</title>
+      <link>https://clipscollect.com</link>
+      <guid isPermaLink="false">ph-1379497</guid>
+      <pubDate>Thu, 24 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Chord diagrams that sync to your guitar videos</description>
+      <content:encoded><![CDATA[<p>‏<b>Chord diagrams that sync to your guitar videos</b></p><p><img src="https://ph-files.imgix.net/b3066032-5c07-4e2e-bed4-cd69c164b8e7.svg?auto=format&amp;fit=max&amp;w=800" alt="Clips Collect"/></p><p>‏Clips Collect adds chord diagrams to guitar videos, for teachers and creators who film lessons, covers and song tutorials. Pick a video and it listens to the music, suggests the chords and the progression, and places each diagram on the beat. You confirm the chords and review any change it isn't sure about. Choose from 9 styles and 8 transitions, then export up to 4K with Pro. It all runs on your iPhone: no upload, no account.</p><p>https://clipscollect.com</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
