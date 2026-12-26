@@ -5,40 +5,8 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:25:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 16:00:22 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>SolidCraft: Open-source 3D CAD for you and your coding agent</title>
-      <link>https://solidcraft.io/</link>
-      <guid isPermaLink="false">ph-1381680</guid>
-      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Open-source 3D CAD for you and your coding agent</description>
-      <content:encoded><![CDATA[<p>‏<b>Open-source 3D CAD for you and your coding agent</b></p><p><img src="https://ph-files.imgix.net/1dcc8648-4689-4853-adb0-784252ac427b.svg?auto=format&amp;fit=max&amp;w=800" alt="SolidCraft"/></p><p>‏SolidCraft is free, open-source parametric 3D CAD for Windows, macOS, Linux and the web. On desktop, you can ask Claude Code or Codex to design a part, tweak the dimensions yourself, then let the agent pick up where you left off.</p><p>https://solidcraft.io/</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>GPT-6.2 Cyber: OpenAI's security model for exploits, patches and binaries</title>
-      <link>https://openai.com/index/introducing-gpt-6-2-cyber/</link>
-      <guid isPermaLink="false">ph-1375472</guid>
-      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
-      <description>OpenAI's security model for exploits, patches and binaries</description>
-      <content:encoded><![CDATA[<p>‏<b>OpenAI's security model for exploits, patches and binaries</b></p><p><img src="https://ph-files.imgix.net/ed17b936-26eb-4ebc-9937-1062383635c0.jpeg?auto=format&amp;fit=max&amp;w=800" alt="GPT-6.2 Cyber"/></p><p>‏GPT-6.2 Cyber is OpenAI's cybersecurity model for finding exploits, patching the bugs behind them and red-teaming its own patches. Per OpenAI, it handles binary reverse engineering, including firmware without source code. Access is limited: select customers via Daybreak Red, with fewer-refusal Astra and Sol models for a wider Daybreak Blue group. Apply through Daybreak. Pricing not stated.</p><p>https://openai.com/index/introducing-gpt-6-2-cyber/</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Vercel Racing Club: Race against drivers trained by leading AI models</title>
-      <link>https://vercel.com/blog/how-we-built-vercel-racing-club</link>
-      <guid isPermaLink="false">ph-1379473</guid>
-      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Race against drivers trained by leading AI models</description>
-      <content:encoded><![CDATA[<p>‏<b>Race against drivers trained by leading AI models</b></p><p><img src="https://ph-files.imgix.net/8cec2a57-d8ef-40c6-9309-c80b9baedb66.png?auto=format&amp;fit=max&amp;w=800" alt="Vercel Racing Club"/></p><p>‏Vercel Racing Club is a browser-based racing game where eight AI models autonomously write, test, and optimize their own driver programs. Race against AI-trained drivers, watch models compete in duels and grand prix races, and explore how Vercel Sandbox, Workflow, and AI Gateway power the training loop.</p><p>https://vercel.com/blog/how-we-built-vercel-racing-club</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>ThinkRail: the agentic IDE that gets better every time you use it</title>
-      <link>http://ThinkRail.ai</link>
-      <guid isPermaLink="false">ph-1293188</guid>
-      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
-      <description>the agentic IDE that gets better every time you use it</description>
-      <content:encoded><![CDATA[<p>‏<b>the agentic IDE that gets better every time you use it</b></p><p><img src="https://ph-files.imgix.net/daaa6802-d54b-4266-8e98-5c63e3e84aa1.png?auto=format&amp;fit=max&amp;w=800" alt="ThinkRail"/></p><p>‏An agentic IDE built on top of Pi and following its philosophy. It features isolated workspaces through git worktrees, supports Spec-Driven Development, and helps with tracking, controlling, and reviewing your AI agents work.</p><p>http://ThinkRail.ai</p>]]></content:encoded>
-    </item>
     <item>
       <title>Google Flow Agent: Make a 60-second video with voice and music in one chat</title>
       <link>https://flow.google.com/</link>
@@ -56,12 +24,20 @@
       <content:encoded><![CDATA[<p>‏<b>One open-source memory for Claude, ChatGPT and Cursor</b></p><p><img src="https://ph-files.imgix.net/bc45e4cb-a640-46ee-901d-d5f1728d8ed1.gif?auto=format&amp;fit=max&amp;w=800" alt="Second Brain for AI 4.2"/></p><p>‏Second Brain gives Claude, ChatGPT, Cursor, and GitHub Copilot one shared memory. Free, open source, and it runs in your own Cloudflare account, not a third-party SaaS. New in 4.2: browse your memories inside the chat, plus undo for every change.</p><p>https://www.thesecondbrain.dev</p>]]></content:encoded>
     </item>
     <item>
-      <title>Loglane: OpenTelemetry observability for you and your agents</title>
+      <title>GPT-6.2 Cyber: OpenAI's security model for exploits, patches and binaries</title>
+      <link>https://openai.com/index/introducing-gpt-6-2-cyber/</link>
+      <guid isPermaLink="false">ph-1375472</guid>
+      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
+      <description>OpenAI's security model for exploits, patches and binaries</description>
+      <content:encoded><![CDATA[<p>‏<b>OpenAI's security model for exploits, patches and binaries</b></p><p><img src="https://ph-files.imgix.net/ed17b936-26eb-4ebc-9937-1062383635c0.jpeg?auto=format&amp;fit=max&amp;w=800" alt="GPT-6.2 Cyber"/></p><p>‏GPT-6.2 Cyber is OpenAI's cybersecurity model for finding exploits, patching the bugs behind them and red-teaming its own patches. Per OpenAI, it handles binary reverse engineering, including firmware without source code. Access is limited: select customers via Daybreak Red, with fewer-refusal Astra and Sol models for a wider Daybreak Blue group. Apply through Daybreak. Pricing not stated.</p><p>https://openai.com/index/introducing-gpt-6-2-cyber/</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Loglane: Free Open Source observability for you and your agents</title>
       <link>https://loglane.dev/</link>
       <guid isPermaLink="false">ph-1379261</guid>
       <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
-      <description>OpenTelemetry observability for you and your agents</description>
-      <content:encoded><![CDATA[<p>‏<b>OpenTelemetry observability for you and your agents</b></p><p><img src="https://ph-files.imgix.net/66e9252b-45a1-4ebf-b0a3-03712fc671c4.png?auto=format&amp;fit=max&amp;w=800" alt="Loglane"/></p><p>‏Your coding agent can query every log, trace and metric, find what broke and check that the fix worked. Run it on your own Cloudflare account, or let us run it for you.</p><p>https://loglane.dev/</p>]]></content:encoded>
+      <description>Free Open Source observability for you and your agents</description>
+      <content:encoded><![CDATA[<p>‏<b>Free Open Source observability for you and your agents</b></p><p><img src="https://ph-files.imgix.net/66e9252b-45a1-4ebf-b0a3-03712fc671c4.png?auto=format&amp;fit=max&amp;w=800" alt="Loglane"/></p><p>‏Your coding agent can query every log, trace and metric, find what broke and check that the fix worked. Run it on your own Cloudflare account, or let us run it for you.</p><p>https://loglane.dev/</p>]]></content:encoded>
     </item>
     <item>
       <title>Figma for ChatGPT: Design, spec and hand off to code without leaving ChatGPT</title>
@@ -70,6 +46,30 @@
       <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
       <description>Design, spec and hand off to code without leaving ChatGPT</description>
       <content:encoded><![CDATA[<p>‏<b>Design, spec and hand off to code without leaving ChatGPT</b></p><p><img src="https://ph-files.imgix.net/58ec9cb2-8e22-44b9-b644-76da42f8bc7f.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Figma for ChatGPT"/></p><p>‏The Figma plugin brings Figma's live canvas into ChatGPT. Per Figma, you can pick a file and ask ChatGPT for design variations on the canvas, turn feedback into a Spec with the goal, interface details and open questions, then share the design and Spec links to ask for code in your codebase. A related app turns chats into FigJam diagrams and boards. Plans and pricing not stated.</p><p>https://www.figma.com/blog/figma-plugin-in-chatgpt/</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>SolidCraft: Open-source 3D CAD for you and your coding agent</title>
+      <link>https://solidcraft.io/</link>
+      <guid isPermaLink="false">ph-1381680</guid>
+      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Open-source 3D CAD for you and your coding agent</description>
+      <content:encoded><![CDATA[<p>‏<b>Open-source 3D CAD for you and your coding agent</b></p><p><img src="https://ph-files.imgix.net/1dcc8648-4689-4853-adb0-784252ac427b.svg?auto=format&amp;fit=max&amp;w=800" alt="SolidCraft"/></p><p>‏SolidCraft is free, open-source parametric 3D CAD for Windows, macOS, Linux and the web. On desktop, you can ask Claude Code or Codex to design a part, tweak the dimensions yourself, then let the agent pick up where you left off.</p><p>https://solidcraft.io/</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Vercel Racing Club: Race against drivers trained by leading AI models</title>
+      <link>https://vercel.com/blog/how-we-built-vercel-racing-club</link>
+      <guid isPermaLink="false">ph-1379473</guid>
+      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Race against drivers trained by leading AI models</description>
+      <content:encoded><![CDATA[<p>‏<b>Race against drivers trained by leading AI models</b></p><p><img src="https://ph-files.imgix.net/8cec2a57-d8ef-40c6-9309-c80b9baedb66.png?auto=format&amp;fit=max&amp;w=800" alt="Vercel Racing Club"/></p><p>‏Vercel Racing Club is a browser-based racing game where eight AI models autonomously write, test, and optimize their own driver programs. Race against AI-trained drivers, watch models compete in duels and grand prix races, and explore how Vercel Sandbox, Workflow, and AI Gateway power the training loop.</p><p>https://vercel.com/blog/how-we-built-vercel-racing-club</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>ThinkRail: the agentic IDE that gets better every time you use it</title>
+      <link>http://ThinkRail.ai</link>
+      <guid isPermaLink="false">ph-1293188</guid>
+      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
+      <description>the agentic IDE that gets better every time you use it</description>
+      <content:encoded><![CDATA[<p>‏<b>the agentic IDE that gets better every time you use it</b></p><p><img src="https://ph-files.imgix.net/daaa6802-d54b-4266-8e98-5c63e3e84aa1.png?auto=format&amp;fit=max&amp;w=800" alt="ThinkRail"/></p><p>‏An agentic IDE built on top of Pi and following its philosophy. It features isolated workspaces through git worktrees, supports Spec-Driven Development, and helps with tracking, controlling, and reviewing your AI agents work.</p><p>http://ThinkRail.ai</p>]]></content:encoded>
     </item>
     <item>
       <title>Google Stitch Skills: Give AI coding agents the power of Google Stitch</title>
