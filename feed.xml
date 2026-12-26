@@ -5,7 +5,7 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Sat, 26 Dec 2026 16:00:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:38:13 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Google Flow Agent: Make a 60-second video with voice and music in one chat</title>
@@ -56,20 +56,20 @@
       <content:encoded><![CDATA[<p>‏<b>Open-source 3D CAD for you and your coding agent</b></p><p><img src="https://ph-files.imgix.net/1dcc8648-4689-4853-adb0-784252ac427b.svg?auto=format&amp;fit=max&amp;w=800" alt="SolidCraft"/></p><p>‏SolidCraft is free, open-source parametric 3D CAD for Windows, macOS, Linux and the web. On desktop, you can ask Claude Code or Codex to design a part, tweak the dimensions yourself, then let the agent pick up where you left off.</p><p>https://solidcraft.io/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Vercel Racing Club: Race against drivers trained by leading AI models</title>
-      <link>https://vercel.com/blog/how-we-built-vercel-racing-club</link>
-      <guid isPermaLink="false">ph-1379473</guid>
-      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Race against drivers trained by leading AI models</description>
-      <content:encoded><![CDATA[<p>‏<b>Race against drivers trained by leading AI models</b></p><p><img src="https://ph-files.imgix.net/8cec2a57-d8ef-40c6-9309-c80b9baedb66.png?auto=format&amp;fit=max&amp;w=800" alt="Vercel Racing Club"/></p><p>‏Vercel Racing Club is a browser-based racing game where eight AI models autonomously write, test, and optimize their own driver programs. Race against AI-trained drivers, watch models compete in duels and grand prix races, and explore how Vercel Sandbox, Workflow, and AI Gateway power the training loop.</p><p>https://vercel.com/blog/how-we-built-vercel-racing-club</p>]]></content:encoded>
-    </item>
-    <item>
       <title>ThinkRail: the agentic IDE that gets better every time you use it</title>
       <link>http://ThinkRail.ai</link>
       <guid isPermaLink="false">ph-1293188</guid>
       <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
       <description>the agentic IDE that gets better every time you use it</description>
       <content:encoded><![CDATA[<p>‏<b>the agentic IDE that gets better every time you use it</b></p><p><img src="https://ph-files.imgix.net/daaa6802-d54b-4266-8e98-5c63e3e84aa1.png?auto=format&amp;fit=max&amp;w=800" alt="ThinkRail"/></p><p>‏An agentic IDE built on top of Pi and following its philosophy. It features isolated workspaces through git worktrees, supports Spec-Driven Development, and helps with tracking, controlling, and reviewing your AI agents work.</p><p>http://ThinkRail.ai</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Vercel Racing Club: Race against drivers trained by leading AI models</title>
+      <link>https://vercel.com/blog/how-we-built-vercel-racing-club</link>
+      <guid isPermaLink="false">ph-1379473</guid>
+      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Race against drivers trained by leading AI models</description>
+      <content:encoded><![CDATA[<p>‏<b>Race against drivers trained by leading AI models</b></p><p><img src="https://ph-files.imgix.net/8cec2a57-d8ef-40c6-9309-c80b9baedb66.png?auto=format&amp;fit=max&amp;w=800" alt="Vercel Racing Club"/></p><p>‏Vercel Racing Club is a browser-based racing game where eight AI models autonomously write, test, and optimize their own driver programs. Race against AI-trained drivers, watch models compete in duels and grand prix races, and explore how Vercel Sandbox, Workflow, and AI Gateway power the training loop.</p><p>https://vercel.com/blog/how-we-built-vercel-racing-club</p>]]></content:encoded>
     </item>
     <item>
       <title>Google Stitch Skills: Give AI coding agents the power of Google Stitch</title>
