@@ -5,7 +5,7 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 27 Dec 2026 14:13:21 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:25:39 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Product Hunt Wrapped 2026: Your year as a maker on Product Hunt, as a story</title>
@@ -40,20 +40,20 @@
       <content:encoded><![CDATA[<p>‏<b>Walk into Hacker News and hear the comments out loud</b></p><p><img src="https://ph-files.imgix.net/95b83337-6a83-4d66-9a20-d073a2f77cda.png?auto=format&amp;fit=max&amp;w=800" alt="Tower of HN"/></p><p>‏The Hacker News front page, as a living tower. Every floor is a story, every table a thread. Walk in and hear the comments read aloud, in their own words, as they land. Everyone has a voice of their own, turns to whoever they're answering, and stands up when it gets heated. Drag the line along the bottom to replay a floor from its first comment, or press Lean back and let it take you round. Free, in your browser, no sign-up.</p><p>https://towerofhn.taptappers.club/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Hy4.1-flash: Tencent's cost-efficient 220B model, 1M context, with vision</title>
-      <link>https://huggingface.co/tencent/Hy4.1-flash</link>
-      <guid isPermaLink="false">ph-1380003</guid>
-      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Tencent's cost-efficient 220B model, 1M context, with vision</description>
-      <content:encoded><![CDATA[<p>‏<b>Tencent's cost-efficient 220B model, 1M context, with vision</b></p><p><img src="https://ph-files.imgix.net/1bff885a-4fb0-4eba-8766-9e4b9ad50635.png?auto=format&amp;fit=max&amp;w=800" alt="Hy4.1-flash"/></p><p>‏Hy4.1 flash is Tencent's cost-efficient text-and-image model, released with open weights on Hugging Face. Per Tencent, it is a 220B mixture-of-experts model with about 12B active per token and a 1M-token context window. It improves on Hy4 flash for slides, documents, spreadsheets, front-end work and computer use (74.9% on OSWorld 2.1). Pricing matches Hy4 flash.</p><p>https://huggingface.co/tencent/Hy4.1-flash</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Reverse API Engineer: Turn websites into typed API clients</title>
       <link>https://reverseapi.dev</link>
       <guid isPermaLink="false">ph-1383496</guid>
       <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
       <description>Turn websites into typed API clients</description>
       <content:encoded><![CDATA[<p>‏<b>Turn websites into typed API clients</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/1eba80c2-4998-46c2-91ab-862acb96ded3/aa47d53daba957a41206b28955d6cca1634d3f991fe3822030ae4960182576ea.png?auto=format&amp;fit=max&amp;w=800" alt="Reverse API Engineer"/></p><p>‏Name a website and what you need from it. You browse the site, or an AI agent does. Reverse API Engineer records the network traffic, and your model writes a typed client in Python, TypeScript, Go or seven other languages. It works with Claude Code, Codex, Cursor, OpenCode and GitHub Copilot. New in v0.19.0: it can also write a CLI and an MCP server for the site, and isolated runs use a local model for sensitive captures. Open source, MIT licensed.</p><p>https://reverseapi.dev</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hy4.1-flash: Tencent's cost-efficient 220B model, 1M context, with vision</title>
+      <link>https://huggingface.co/tencent/Hy4.1-flash</link>
+      <guid isPermaLink="false">ph-1380003</guid>
+      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Tencent's cost-efficient 220B model, 1M context, with vision</description>
+      <content:encoded><![CDATA[<p>‏<b>Tencent's cost-efficient 220B model, 1M context, with vision</b></p><p><img src="https://ph-files.imgix.net/1bff885a-4fb0-4eba-8766-9e4b9ad50635.png?auto=format&amp;fit=max&amp;w=800" alt="Hy4.1-flash"/></p><p>‏Hy4.1 flash is Tencent's cost-efficient text-and-image model, released with open weights on Hugging Face. Per Tencent, it is a 220B mixture-of-experts model with about 12B active per token and a 1M-token context window. It improves on Hy4 flash for slides, documents, spreadsheets, front-end work and computer use (74.9% on OSWorld 2.1). Pricing matches Hy4 flash.</p><p>https://huggingface.co/tencent/Hy4.1-flash</p>]]></content:encoded>
     </item>
     <item>
       <title>ElevenLabs Voice Design v4: Create realistic AI voices from a simple text description</title>
@@ -64,20 +64,20 @@
       <content:encoded><![CDATA[<p>‏<b>Create realistic AI voices from a simple text description</b></p><p><img src="https://ph-files.imgix.net/32a6e012-5a79-4523-aab5-a8f785693c6a.png?auto=format&amp;fit=max&amp;w=800" alt="ElevenLabs Voice Design v4"/></p><p>‏Transform your voice with Voice Design v4 AI Voice Changer. Create unique character voices for gaming, voiceovers, audiobooks, and more with Eleven v4.</p><p>https://elevenlabs.io/voice-design</p>]]></content:encoded>
     </item>
     <item>
-      <title>Traversal: Remote Desktop: Remote Desktop for Mac on iPhone</title>
-      <link>https://usetraversal.app/</link>
-      <guid isPermaLink="false">ph-1384116</guid>
-      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Remote Desktop for Mac on iPhone</description>
-      <content:encoded><![CDATA[<p>‏<b>Remote Desktop for Mac on iPhone</b></p><p><img src="https://ph-files.imgix.net/2c139929-d98a-471e-8b34-3060a60dde12.png?auto=format&amp;fit=max&amp;w=800" alt="Traversal: Remote Desktop"/></p><p>‏Remote desktop for your Mac on iPhone and iPad. See your Mac's real screen live at up to 120 frames a second with Sharp Text (full 4:4:4 colour) on your home network, or up to 60 frames a second in standard 4:2:0 colour away from home over Tailscale. No Traversal account. Sessions are encrypted end to end.</p><p>https://usetraversal.app/</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Canva Dream Lab: Canva's rebuilt AI studio for image, video and audio</title>
       <link>https://www.canva.com/features/dream-lab/</link>
       <guid isPermaLink="false">ph-1363354</guid>
       <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
       <description>Canva's rebuilt AI studio for image, video and audio</description>
       <content:encoded><![CDATA[<p>‏<b>Canva's rebuilt AI studio for image, video and audio</b></p><p><img src="https://ph-files.imgix.net/25afa056-f505-47fc-acb0-09c983c1a324.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Canva Dream Lab"/></p><p>‏Dream Lab is Canva's rebuilt AI playground for image, video and audio. Start from a prompt, a reference image or a ready-made recipe, switch between models, then open the result in Canva to trim, resize and publish. Per Canva, it covers images, video clips, music and sound effects, and works with models like Canva Craft, GPT Image, Minimax and Seedance. On Free, Pro and Business plans.</p><p>https://www.canva.com/features/dream-lab/</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Traversal: Remote Desktop: Remote Desktop for Mac on iPhone</title>
+      <link>https://usetraversal.app/</link>
+      <guid isPermaLink="false">ph-1384116</guid>
+      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Remote Desktop for Mac on iPhone</description>
+      <content:encoded><![CDATA[<p>‏<b>Remote Desktop for Mac on iPhone</b></p><p><img src="https://ph-files.imgix.net/2c139929-d98a-471e-8b34-3060a60dde12.png?auto=format&amp;fit=max&amp;w=800" alt="Traversal: Remote Desktop"/></p><p>‏Remote desktop for your Mac on iPhone and iPad. See your Mac's real screen live at up to 120 frames a second with Sharp Text (full 4:4:4 colour) on your home network, or up to 60 frames a second in standard 4:2:0 colour away from home over Tailscale. No Traversal account. Sessions are encrypted end to end.</p><p>https://usetraversal.app/</p>]]></content:encoded>
     </item>
     <item>
       <title>Learning Loop Lab: AI with moving diagrams</title>
