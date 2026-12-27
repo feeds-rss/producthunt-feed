@@ -5,7 +5,7 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:21:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:50:36 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Google Flow Agent: Make a 60-second video with voice and music in one chat</title>
@@ -64,20 +64,20 @@
       <content:encoded><![CDATA[<p>‏<b>the agentic IDE that gets better every time you use it</b></p><p><img src="https://ph-files.imgix.net/daaa6802-d54b-4266-8e98-5c63e3e84aa1.png?auto=format&amp;fit=max&amp;w=800" alt="ThinkRail"/></p><p>‏An agentic IDE built on top of Pi and following its philosophy. It features isolated workspaces through git worktrees, supports Spec-Driven Development, and helps with tracking, controlling, and reviewing your AI agents work.</p><p>http://ThinkRail.ai</p>]]></content:encoded>
     </item>
     <item>
-      <title>Vercel Racing Club: Race against drivers trained by leading AI models</title>
-      <link>https://vercel.com/blog/how-we-built-vercel-racing-club</link>
-      <guid isPermaLink="false">ph-1379473</guid>
-      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Race against drivers trained by leading AI models</description>
-      <content:encoded><![CDATA[<p>‏<b>Race against drivers trained by leading AI models</b></p><p><img src="https://ph-files.imgix.net/8cec2a57-d8ef-40c6-9309-c80b9baedb66.png?auto=format&amp;fit=max&amp;w=800" alt="Vercel Racing Club"/></p><p>‏Vercel Racing Club is a browser-based racing game where eight AI models autonomously write, test, and optimize their own driver programs. Race against AI-trained drivers, watch models compete in duels and grand prix races, and explore how Vercel Sandbox, Workflow, and AI Gateway power the training loop.</p><p>https://vercel.com/blog/how-we-built-vercel-racing-club</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Google Stitch Skills: Give AI coding agents the power of Google Stitch</title>
       <link>https://stitch.withgoogle.com/</link>
       <guid isPermaLink="false">ph-1382806</guid>
       <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
       <description>Give AI coding agents the power of Google Stitch</description>
       <content:encoded><![CDATA[<p>‏<b>Give AI coding agents the power of Google Stitch</b></p><p><img src="https://ph-files.imgix.net/8e7a0060-8a49-4e31-98ba-979b2a0f9f28.png?auto=format&amp;fit=max&amp;w=800" alt="Google Stitch Skills"/></p><p>‏Google Stitch Skills brings 16 open-source skills to AI coding agents like Claude Code, Codex, Cursor and Antigravity. Generate UI designs, turn Stitch screens into React and React Native components, extract design systems from existing code and create product walkthrough videos directly from your coding workflow.</p><p>https://stitch.withgoogle.com/</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Vercel Racing Club: Race against drivers trained by leading AI models</title>
+      <link>https://vercel.com/blog/how-we-built-vercel-racing-club</link>
+      <guid isPermaLink="false">ph-1379473</guid>
+      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Race against drivers trained by leading AI models</description>
+      <content:encoded><![CDATA[<p>‏<b>Race against drivers trained by leading AI models</b></p><p><img src="https://ph-files.imgix.net/8cec2a57-d8ef-40c6-9309-c80b9baedb66.png?auto=format&amp;fit=max&amp;w=800" alt="Vercel Racing Club"/></p><p>‏Vercel Racing Club is a browser-based racing game where eight AI models autonomously write, test, and optimize their own driver programs. Race against AI-trained drivers, watch models compete in duels and grand prix races, and explore how Vercel Sandbox, Workflow, and AI Gateway power the training loop.</p><p>https://vercel.com/blog/how-we-built-vercel-racing-club</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
