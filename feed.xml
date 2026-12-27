@@ -5,79 +5,103 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Sun, 27 Dec 2026 06:50:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 14:13:21 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Google Flow Agent: Make a 60-second video with voice and music in one chat</title>
-      <link>https://flow.google.com/</link>
-      <guid isPermaLink="false">ph-1382296</guid>
-      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Make a 60-second video with voice and music in one chat</description>
-      <content:encoded><![CDATA[<p>‏<b>Make a 60-second video with voice and music in one chat</b></p><p><img src="https://ph-files.imgix.net/6b7efd45-d1a6-43ae-82b9-841c6b14be30.png?auto=format&amp;fit=max&amp;w=800" alt="Google Flow Agent"/></p><p>‏The new agent in Google Flow plans, generates, scores and edits multi-shot videos up to 60 seconds in one chat. It builds the shot list, writes and voices the narration, adds a soundtrack made with Lyria, and animates logos and text. Ask it to swap a shot or fix a title without redoing the whole video, then export in 16:9, 9:16 or 1:1. In early access for Google AI Ultra subscribers on desktop web, with a wider rollout planned for early 2027.</p><p>https://flow.google.com/</p>]]></content:encoded>
+      <title>Product Hunt Wrapped 2026: Your year as a maker on Product Hunt, as a story</title>
+      <link>https://product-hunt-wrapped.vercel.app</link>
+      <guid isPermaLink="false">ph-1343153</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 -0800</pubDate>
+      <description>Your year as a maker on Product Hunt, as a story</description>
+      <content:encoded><![CDATA[<p>‏<b>Your year as a maker on Product Hunt, as a story</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/3a1c9a64-de84-4433-a726-49d89d883ebc/7bccaeaf1d15eb2895b19d3796400bf3b89fc359ab213e450ba59532ed913662.png?auto=format&amp;fit=max&amp;w=800" alt="Product Hunt Wrapped 2026"/></p><p>‏A year-in-review story for makers: your launches, votes, ranks, and a Maker Persona at the end. The 2026 edition uses Sign in with Product Hunt instead of a pasted token, works on your phone, counts only the year you pick, and compares it with 2025. Also new: persona rarity, how your persona changed since last year, your niche and launch rhythm, compare with a friend, a 2026 maker leaderboard, and sharing to X, LinkedIn and Threads.</p><p>https://product-hunt-wrapped.vercel.app</p>]]></content:encoded>
     </item>
     <item>
-      <title>Second Brain for AI 4.2: One open-source memory for Claude, ChatGPT and Cursor</title>
-      <link>https://www.thesecondbrain.dev</link>
-      <guid isPermaLink="false">ph-1377989</guid>
-      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
-      <description>One open-source memory for Claude, ChatGPT and Cursor</description>
-      <content:encoded><![CDATA[<p>‏<b>One open-source memory for Claude, ChatGPT and Cursor</b></p><p><img src="https://ph-files.imgix.net/bc45e4cb-a640-46ee-901d-d5f1728d8ed1.gif?auto=format&amp;fit=max&amp;w=800" alt="Second Brain for AI 4.2"/></p><p>‏Second Brain gives Claude, ChatGPT, Cursor, and GitHub Copilot one shared memory. Free, open source, and it runs in your own Cloudflare account, not a third-party SaaS. New in 4.2: browse your memories inside the chat, plus undo for every change.</p><p>https://www.thesecondbrain.dev</p>]]></content:encoded>
+      <title>T3 Code v0.1.18: Run all your coding agents from one open source app</title>
+      <link>https://t3.codes/</link>
+      <guid isPermaLink="false">ph-1383495</guid>
+      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Run all your coding agents from one open source app</description>
+      <content:encoded><![CDATA[<p>‏<b>Run all your coding agents from one open source app</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/290dc120-99f1-4e71-8abc-6b4e5e52e25d/449a0f5242b46d3cca987d68e7fbd6f09564c894a1498d7f544f0a1cc7154065.png?auto=format&amp;fit=max&amp;w=800" alt="T3 Code v0.1.18"/></p><p>‏T3 Code runs Claude Code, Codex, OpenCode, Grok Build and more from one app, using the subscriptions you already have. Start a thread at your desk and approve the next step from your phone. New in v0.1.18: built-in GitHub Copilot, T3 Code Wrapped 2026, /secret for masked keys, and a tray mode for Windows and Linux (beta). Free and MIT licensed.</p><p>https://t3.codes/</p>]]></content:encoded>
     </item>
     <item>
-      <title>GPT-6.2 Cyber: OpenAI's security model for exploits, patches and binaries</title>
-      <link>https://openai.com/index/introducing-gpt-6-2-cyber/</link>
-      <guid isPermaLink="false">ph-1375472</guid>
-      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
-      <description>OpenAI's security model for exploits, patches and binaries</description>
-      <content:encoded><![CDATA[<p>‏<b>OpenAI's security model for exploits, patches and binaries</b></p><p><img src="https://ph-files.imgix.net/ed17b936-26eb-4ebc-9937-1062383635c0.jpeg?auto=format&amp;fit=max&amp;w=800" alt="GPT-6.2 Cyber"/></p><p>‏GPT-6.2 Cyber is OpenAI's cybersecurity model for finding exploits, patching the bugs behind them and red-teaming its own patches. Per OpenAI, it handles binary reverse engineering, including firmware without source code. Access is limited: select customers via Daybreak Red, with fewer-refusal Astra and Sol models for a wider Daybreak Blue group. Apply through Daybreak. Pricing not stated.</p><p>https://openai.com/index/introducing-gpt-6-2-cyber/</p>]]></content:encoded>
+      <title>Blood Browser: A 26 MB headless browser written from scratch in Blood</title>
+      <link>https://bloodbrowser.context.dev</link>
+      <guid isPermaLink="false">ph-1384790</guid>
+      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
+      <description>A 26 MB headless browser written from scratch in Blood</description>
+      <content:encoded><![CDATA[<p>‏<b>A 26 MB headless browser written from scratch in Blood</b></p><p><img src="https://ph-files.imgix.net/6fef8484-27d6-436e-8bd0-e8c57664bf34.png?auto=format&amp;fit=max&amp;w=800" alt="Blood Browser"/></p><p>‏We built Blood Browser at Context.dev to crawl more pages with less memory. One executable runs JavaScript and turns pages into Markdown, JSON, screenshots or PDFs, without Chromium. Use it from the CLI, connect Playwright, Puppeteer or Selenium, or give your agent a browser over MCP. Free and open source under MIT.</p><p>https://bloodbrowser.context.dev</p>]]></content:encoded>
     </item>
     <item>
-      <title>Loglane: Free Open Source observability for you and your agents</title>
-      <link>https://loglane.dev/</link>
-      <guid isPermaLink="false">ph-1379261</guid>
-      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Free Open Source observability for you and your agents</description>
-      <content:encoded><![CDATA[<p>‏<b>Free Open Source observability for you and your agents</b></p><p><img src="https://ph-files.imgix.net/66e9252b-45a1-4ebf-b0a3-03712fc671c4.png?auto=format&amp;fit=max&amp;w=800" alt="Loglane"/></p><p>‏Your coding agent can query every log, trace and metric, find what broke and check that the fix worked. Run it on your own Cloudflare account, or let us run it for you.</p><p>https://loglane.dev/</p>]]></content:encoded>
+      <title>Tower of HN: Walk into Hacker News and hear the comments out loud</title>
+      <link>https://towerofhn.taptappers.club/</link>
+      <guid isPermaLink="false">ph-1384887</guid>
+      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Walk into Hacker News and hear the comments out loud</description>
+      <content:encoded><![CDATA[<p>‏<b>Walk into Hacker News and hear the comments out loud</b></p><p><img src="https://ph-files.imgix.net/95b83337-6a83-4d66-9a20-d073a2f77cda.png?auto=format&amp;fit=max&amp;w=800" alt="Tower of HN"/></p><p>‏The Hacker News front page, as a living tower. Every floor is a story, every table a thread. Walk in and hear the comments read aloud, in their own words, as they land. Everyone has a voice of their own, turns to whoever they're answering, and stands up when it gets heated. Drag the line along the bottom to replay a floor from its first comment, or press Lean back and let it take you round. Free, in your browser, no sign-up.</p><p>https://towerofhn.taptappers.club/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Figma for ChatGPT: Design, spec and hand off to code without leaving ChatGPT</title>
-      <link>https://www.figma.com/blog/figma-plugin-in-chatgpt/</link>
-      <guid isPermaLink="false">ph-1363725</guid>
-      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Design, spec and hand off to code without leaving ChatGPT</description>
-      <content:encoded><![CDATA[<p>‏<b>Design, spec and hand off to code without leaving ChatGPT</b></p><p><img src="https://ph-files.imgix.net/58ec9cb2-8e22-44b9-b644-76da42f8bc7f.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Figma for ChatGPT"/></p><p>‏The Figma plugin brings Figma's live canvas into ChatGPT. Per Figma, you can pick a file and ask ChatGPT for design variations on the canvas, turn feedback into a Spec with the goal, interface details and open questions, then share the design and Spec links to ask for code in your codebase. A related app turns chats into FigJam diagrams and boards. Plans and pricing not stated.</p><p>https://www.figma.com/blog/figma-plugin-in-chatgpt/</p>]]></content:encoded>
+      <title>Hy4.1-flash: Tencent's cost-efficient 220B model, 1M context, with vision</title>
+      <link>https://huggingface.co/tencent/Hy4.1-flash</link>
+      <guid isPermaLink="false">ph-1380003</guid>
+      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Tencent's cost-efficient 220B model, 1M context, with vision</description>
+      <content:encoded><![CDATA[<p>‏<b>Tencent's cost-efficient 220B model, 1M context, with vision</b></p><p><img src="https://ph-files.imgix.net/1bff885a-4fb0-4eba-8766-9e4b9ad50635.png?auto=format&amp;fit=max&amp;w=800" alt="Hy4.1-flash"/></p><p>‏Hy4.1 flash is Tencent's cost-efficient text-and-image model, released with open weights on Hugging Face. Per Tencent, it is a 220B mixture-of-experts model with about 12B active per token and a 1M-token context window. It improves on Hy4 flash for slides, documents, spreadsheets, front-end work and computer use (74.9% on OSWorld 2.1). Pricing matches Hy4 flash.</p><p>https://huggingface.co/tencent/Hy4.1-flash</p>]]></content:encoded>
     </item>
     <item>
-      <title>SolidCraft: Open-source 3D CAD for you and your coding agent</title>
-      <link>https://solidcraft.io/</link>
-      <guid isPermaLink="false">ph-1381680</guid>
-      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Open-source 3D CAD for you and your coding agent</description>
-      <content:encoded><![CDATA[<p>‏<b>Open-source 3D CAD for you and your coding agent</b></p><p><img src="https://ph-files.imgix.net/1dcc8648-4689-4853-adb0-784252ac427b.svg?auto=format&amp;fit=max&amp;w=800" alt="SolidCraft"/></p><p>‏SolidCraft is free, open-source parametric 3D CAD for Windows, macOS, Linux and the web. On desktop, you can ask Claude Code or Codex to design a part, tweak the dimensions yourself, then let the agent pick up where you left off.</p><p>https://solidcraft.io/</p>]]></content:encoded>
+      <title>Reverse API Engineer: Turn websites into typed API clients</title>
+      <link>https://reverseapi.dev</link>
+      <guid isPermaLink="false">ph-1383496</guid>
+      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Turn websites into typed API clients</description>
+      <content:encoded><![CDATA[<p>‏<b>Turn websites into typed API clients</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/1eba80c2-4998-46c2-91ab-862acb96ded3/aa47d53daba957a41206b28955d6cca1634d3f991fe3822030ae4960182576ea.png?auto=format&amp;fit=max&amp;w=800" alt="Reverse API Engineer"/></p><p>‏Name a website and what you need from it. You browse the site, or an AI agent does. Reverse API Engineer records the network traffic, and your model writes a typed client in Python, TypeScript, Go or seven other languages. It works with Claude Code, Codex, Cursor, OpenCode and GitHub Copilot. New in v0.19.0: it can also write a CLI and an MCP server for the site, and isolated runs use a local model for sensitive captures. Open source, MIT licensed.</p><p>https://reverseapi.dev</p>]]></content:encoded>
     </item>
     <item>
-      <title>ThinkRail: the agentic IDE that gets better every time you use it</title>
-      <link>http://ThinkRail.ai</link>
-      <guid isPermaLink="false">ph-1293188</guid>
-      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
-      <description>the agentic IDE that gets better every time you use it</description>
-      <content:encoded><![CDATA[<p>‏<b>the agentic IDE that gets better every time you use it</b></p><p><img src="https://ph-files.imgix.net/daaa6802-d54b-4266-8e98-5c63e3e84aa1.png?auto=format&amp;fit=max&amp;w=800" alt="ThinkRail"/></p><p>‏An agentic IDE built on top of Pi and following its philosophy. It features isolated workspaces through git worktrees, supports Spec-Driven Development, and helps with tracking, controlling, and reviewing your AI agents work.</p><p>http://ThinkRail.ai</p>]]></content:encoded>
+      <title>ElevenLabs Voice Design v4: Create realistic AI voices from a simple text description</title>
+      <link>https://elevenlabs.io/voice-design</link>
+      <guid isPermaLink="false">ph-1383461</guid>
+      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Create realistic AI voices from a simple text description</description>
+      <content:encoded><![CDATA[<p>‏<b>Create realistic AI voices from a simple text description</b></p><p><img src="https://ph-files.imgix.net/32a6e012-5a79-4523-aab5-a8f785693c6a.png?auto=format&amp;fit=max&amp;w=800" alt="ElevenLabs Voice Design v4"/></p><p>‏Transform your voice with Voice Design v4 AI Voice Changer. Create unique character voices for gaming, voiceovers, audiobooks, and more with Eleven v4.</p><p>https://elevenlabs.io/voice-design</p>]]></content:encoded>
     </item>
     <item>
-      <title>Google Stitch Skills: Give AI coding agents the power of Google Stitch</title>
-      <link>https://stitch.withgoogle.com/</link>
-      <guid isPermaLink="false">ph-1382806</guid>
-      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Give AI coding agents the power of Google Stitch</description>
-      <content:encoded><![CDATA[<p>‏<b>Give AI coding agents the power of Google Stitch</b></p><p><img src="https://ph-files.imgix.net/8e7a0060-8a49-4e31-98ba-979b2a0f9f28.png?auto=format&amp;fit=max&amp;w=800" alt="Google Stitch Skills"/></p><p>‏Google Stitch Skills brings 16 open-source skills to AI coding agents like Claude Code, Codex, Cursor and Antigravity. Generate UI designs, turn Stitch screens into React and React Native components, extract design systems from existing code and create product walkthrough videos directly from your coding workflow.</p><p>https://stitch.withgoogle.com/</p>]]></content:encoded>
+      <title>Traversal: Remote Desktop: Remote Desktop for Mac on iPhone</title>
+      <link>https://usetraversal.app/</link>
+      <guid isPermaLink="false">ph-1384116</guid>
+      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Remote Desktop for Mac on iPhone</description>
+      <content:encoded><![CDATA[<p>‏<b>Remote Desktop for Mac on iPhone</b></p><p><img src="https://ph-files.imgix.net/2c139929-d98a-471e-8b34-3060a60dde12.png?auto=format&amp;fit=max&amp;w=800" alt="Traversal: Remote Desktop"/></p><p>‏Remote desktop for your Mac on iPhone and iPad. See your Mac's real screen live at up to 120 frames a second with Sharp Text (full 4:4:4 colour) on your home network, or up to 60 frames a second in standard 4:2:0 colour away from home over Tailscale. No Traversal account. Sessions are encrypted end to end.</p><p>https://usetraversal.app/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Vercel Racing Club: Race against drivers trained by leading AI models</title>
-      <link>https://vercel.com/blog/how-we-built-vercel-racing-club</link>
-      <guid isPermaLink="false">ph-1379473</guid>
-      <pubDate>Sat, 26 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Race against drivers trained by leading AI models</description>
-      <content:encoded><![CDATA[<p>‏<b>Race against drivers trained by leading AI models</b></p><p><img src="https://ph-files.imgix.net/8cec2a57-d8ef-40c6-9309-c80b9baedb66.png?auto=format&amp;fit=max&amp;w=800" alt="Vercel Racing Club"/></p><p>‏Vercel Racing Club is a browser-based racing game where eight AI models autonomously write, test, and optimize their own driver programs. Race against AI-trained drivers, watch models compete in duels and grand prix races, and explore how Vercel Sandbox, Workflow, and AI Gateway power the training loop.</p><p>https://vercel.com/blog/how-we-built-vercel-racing-club</p>]]></content:encoded>
+      <title>Canva Dream Lab: Canva's rebuilt AI studio for image, video and audio</title>
+      <link>https://www.canva.com/features/dream-lab/</link>
+      <guid isPermaLink="false">ph-1363354</guid>
+      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Canva's rebuilt AI studio for image, video and audio</description>
+      <content:encoded><![CDATA[<p>‏<b>Canva's rebuilt AI studio for image, video and audio</b></p><p><img src="https://ph-files.imgix.net/25afa056-f505-47fc-acb0-09c983c1a324.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Canva Dream Lab"/></p><p>‏Dream Lab is Canva's rebuilt AI playground for image, video and audio. Start from a prompt, a reference image or a ready-made recipe, switch between models, then open the result in Canva to trim, resize and publish. Per Canva, it covers images, video clips, music and sound effects, and works with models like Canva Craft, GPT Image, Minimax and Seedance. On Free, Pro and Business plans.</p><p>https://www.canva.com/features/dream-lab/</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Learning Loop Lab: AI with moving diagrams</title>
+      <link>https://lllab.space</link>
+      <guid isPermaLink="false">ph-1384281</guid>
+      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
+      <description>AI with moving diagrams</description>
+      <content:encoded><![CDATA[<p>‏<b>AI with moving diagrams</b></p><p><img src="https://ph-files.imgix.net/a6f3ac2a-ab05-4124-a8b3-b384c28b48b7.svg?auto=format&amp;fit=max&amp;w=800" alt="Learning Loop Lab"/></p><p>‏12 free courses, 276 lessons: AI, frontend, backend, databases, system design, DevOps, security, algorithms, mobile. Step through and watch it all run.</p><p>https://lllab.space</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>KineForge Walker: Watch a small robot learn to walk, live in your browser</title>
+      <link>https://huggingface.co/spaces/KineforgeLab/kineforge-walker</link>
+      <guid isPermaLink="false">ph-1383478</guid>
+      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Watch a small robot learn to walk, live in your browser</description>
+      <content:encoded><![CDATA[<p>‏<b>Watch a small robot learn to walk, live in your browser</b></p><p><img src="https://ph-files.imgix.net/1e5e0429-fdd2-4569-b36f-1336f1b2a1b5.png?auto=format&amp;fit=max&amp;w=800" alt="KineForge Walker"/></p><p>‏Drag a slider through 77 minutes of training and watch a small simulated humanoid learn to stand, step and turn around. Then play with it live: tap the floor, shove it, make it younger. You can also switch on the old body with our design mistake, the one that made it walk sideways like a crab. Runs in your browser. Simulation only.</p><p>https://huggingface.co/spaces/KineforgeLab/kineforge-walker</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>whatthefuck.in: Everyday things, cut in half. A new chart every day.</title>
+      <link>https://whatthefuck.in</link>
+      <guid isPermaLink="false">ph-1384126</guid>
+      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Everyday things, cut in half. A new chart every day.</description>
+      <content:encoded><![CDATA[<p>‏<b>Everyday things, cut in half. A new chart every day.</b></p><p><img src="https://ph-files.imgix.net/1c0f771b-c3b0-4b04-9e1e-c23088711150.png?auto=format&amp;fit=max&amp;w=800" alt="whatthefuck.in"/></p><p>‏Tap an everyday thing and it splits in half, like a cake. The layers inside show what it's really made of.</p><p>‏A $6 latte? Mostly staff and rent. A one-hour meeting? 21 minutes of one person talking. An Olympic gold medal? About 1% gold.</p><p>‏Real numbers where they exist, honest jokes where they don't. 13 categories, from work and dating to movies and festivals. A new chart every day. Free, no sign-up.</p><p>https://whatthefuck.in</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
