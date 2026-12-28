@@ -5,103 +5,95 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 28 Dec 2026 04:45:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 13:54:09 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Product Hunt Wrapped 2026: Your year as a maker on Product Hunt, as a story</title>
-      <link>https://product-hunt-wrapped.vercel.app</link>
-      <guid isPermaLink="false">ph-1343153</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 -0800</pubDate>
-      <description>Your year as a maker on Product Hunt, as a story</description>
-      <content:encoded><![CDATA[<p>‏<b>Your year as a maker on Product Hunt, as a story</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/3a1c9a64-de84-4433-a726-49d89d883ebc/7bccaeaf1d15eb2895b19d3796400bf3b89fc359ab213e450ba59532ed913662.png?auto=format&amp;fit=max&amp;w=800" alt="Product Hunt Wrapped 2026"/></p><p>‏A year-in-review story for makers: your launches, votes, ranks, and a Maker Persona at the end. The 2026 edition uses Sign in with Product Hunt instead of a pasted token, works on your phone, counts only the year you pick, and compares it with 2025. Also new: persona rarity, how your persona changed since last year, your niche and launch rhythm, compare with a friend, a 2026 maker leaderboard, and sharing to X, LinkedIn and Threads.</p><p>https://product-hunt-wrapped.vercel.app</p>]]></content:encoded>
+      <title>AIWriteBook: Write, edit, format and distribute books in your voice</title>
+      <link>https://aiwritebook.com</link>
+      <guid isPermaLink="false">ph-1259002</guid>
+      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Write, edit, format and distribute books in your voice</description>
+      <content:encoded><![CDATA[<p>‏<b>Write, edit, format and distribute books in your voice</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/c963acc2-1f1a-43eb-b233-ea30dc1be676/da08bc9d5f13488442cc106dfdfe9005616e94d0fd875936f2a849fe8677f287.jpeg?auto=format&amp;fit=max&amp;w=800" alt="AIWriteBook"/></p><p>‏AIWriteBook takes your book from first idea or Word draft to a live Amazon listing, in your voice. Instead of juggling a writing app, an editor, a formatter and a cover tool, you get one workspace: co-write in 30+ languages, review the whole manuscript and accept or reject each edit, export print-ready PDF, wrap cover and EPUB, then let our free Chrome extension fill in your KDP forms. Picture books, comics and audiobooks too. Used by 50,000+ authors.</p><p>https://aiwritebook.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>T3 Code v0.1.18: Run all your coding agents from one open source app</title>
-      <link>https://t3.codes/</link>
-      <guid isPermaLink="false">ph-1383495</guid>
-      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Run all your coding agents from one open source app</description>
-      <content:encoded><![CDATA[<p>‏<b>Run all your coding agents from one open source app</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/290dc120-99f1-4e71-8abc-6b4e5e52e25d/449a0f5242b46d3cca987d68e7fbd6f09564c894a1498d7f544f0a1cc7154065.png?auto=format&amp;fit=max&amp;w=800" alt="T3 Code v0.1.18"/></p><p>‏T3 Code runs Claude Code, Codex, OpenCode, Grok Build and more from one app, using the subscriptions you already have. Start a thread at your desk and approve the next step from your phone. New in v0.1.18: built-in GitHub Copilot, T3 Code Wrapped 2026, /secret for masked keys, and a tray mode for Windows and Linux (beta). Free and MIT licensed.</p><p>https://t3.codes/</p>]]></content:encoded>
+      <title>AI Engineering from Scratch: From neural nets to production AI in 542 free lessons</title>
+      <link>https://aiengineeringfromscratch.com/</link>
+      <guid isPermaLink="false">ph-1369654</guid>
+      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
+      <description>From neural nets to production AI in 542 free lessons</description>
+      <content:encoded><![CDATA[<p>‏<b>From neural nets to production AI in 542 free lessons</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/912be8db-2166-4341-aeb0-530d54321242/08a0871e25c916757f1aae2cf4a90dabd9529de908314726d84ef572c451440c.png?auto=format&amp;fit=max&amp;w=800" alt="AI Engineering from Scratch"/></p><p>‏Build a neural network in Python before you touch PyTorch. Then write a tokenizer, train a small GPT and build a coding agent that edits files and runs tests. The curriculum is free and open source, with 79 projects and six books. Run 452 lessons in your browser without signing up.</p><p>https://aiengineeringfromscratch.com/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Blood Browser: A 26 MB headless browser written from scratch in Blood</title>
-      <link>https://bloodbrowser.context.dev</link>
-      <guid isPermaLink="false">ph-1384790</guid>
-      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
-      <description>A 26 MB headless browser written from scratch in Blood</description>
-      <content:encoded><![CDATA[<p>‏<b>A 26 MB headless browser written from scratch in Blood</b></p><p><img src="https://ph-files.imgix.net/6fef8484-27d6-436e-8bd0-e8c57664bf34.png?auto=format&amp;fit=max&amp;w=800" alt="Blood Browser"/></p><p>‏We built Blood Browser at Context.dev to crawl more pages with less memory. One executable runs JavaScript and turns pages into Markdown, JSON, screenshots or PDFs, without Chromium. Use it from the CLI, connect Playwright, Puppeteer or Selenium, or give your agent a browser over MCP. Free and open source under MIT.</p><p>https://bloodbrowser.context.dev</p>]]></content:encoded>
+      <title>World Model for Agentic Commerce: Stress-test your store checkout with AI agents before launch</title>
+      <link>https://withgordon.ai/models</link>
+      <guid isPermaLink="false">ph-1367567</guid>
+      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Stress-test your store checkout with AI agents before launch</description>
+      <content:encoded><![CDATA[<p>‏<b>Stress-test your store checkout with AI agents before launch</b></p><p><img src="https://ph-files.imgix.net/9f3f7e4e-f4c1-4133-b3f3-ddf4510f6654.gif?auto=format&amp;fit=max&amp;w=800" alt="World Model for Agentic Commerce"/></p><p>‏Launching the first world model for agentic commerce. Gordon simulates AI agents shopping your store before real transactions flow, across every protocol, payment rail, KYA provider and wallet policy. It catches agentic fraud, a whole new category of risk: agents that overspend, drift from what their user asked for, or get tricked at checkout. A risk model trained on 52M production transactions scores every transaction and shows exactly where you're exposed.</p><p>https://withgordon.ai/models</p>]]></content:encoded>
     </item>
     <item>
-      <title>Tower of HN: Walk into Hacker News and hear the comments out loud</title>
-      <link>https://towerofhn.taptappers.club/</link>
-      <guid isPermaLink="false">ph-1384887</guid>
-      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Walk into Hacker News and hear the comments out loud</description>
-      <content:encoded><![CDATA[<p>‏<b>Walk into Hacker News and hear the comments out loud</b></p><p><img src="https://ph-files.imgix.net/95b83337-6a83-4d66-9a20-d073a2f77cda.png?auto=format&amp;fit=max&amp;w=800" alt="Tower of HN"/></p><p>‏The Hacker News front page, as a living tower. Every floor is a story, every table a thread. Walk in and hear the comments read aloud, in their own words, as they land. Everyone has a voice of their own, turns to whoever they're answering, and stands up when it gets heated. Drag the line along the bottom to replay a floor from its first comment, or press Lean back and let it take you round. Free, in your browser, no sign-up.</p><p>https://towerofhn.taptappers.club/</p>]]></content:encoded>
+      <title>ZigZag: Modern tools for machine embroidery</title>
+      <link>https://zigzag.diy/</link>
+      <guid isPermaLink="false">ph-1386770</guid>
+      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Modern tools for machine embroidery</description>
+      <content:encoded><![CDATA[<p>‏<b>Modern tools for machine embroidery</b></p><p><img src="https://ph-files.imgix.net/3757c5b4-aac7-4aa6-aff3-26c63508ed12.avif?auto=format&amp;fit=max&amp;w=800" alt="ZigZag"/></p><p>‏ZigZag is a free, open-source machine embroidery editor for desktop, tablet, and web. Import SVGs or draw from scratch across 11 stitch types, catch sewing issues with a built-in AI assistant, and export PES/DST files or send straight to your machine.</p><p>https://zigzag.diy/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Reverse API Engineer: Turn websites into typed API clients</title>
-      <link>https://reverseapi.dev</link>
-      <guid isPermaLink="false">ph-1383496</guid>
-      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Turn websites into typed API clients</description>
-      <content:encoded><![CDATA[<p>‏<b>Turn websites into typed API clients</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/1eba80c2-4998-46c2-91ab-862acb96ded3/aa47d53daba957a41206b28955d6cca1634d3f991fe3822030ae4960182576ea.png?auto=format&amp;fit=max&amp;w=800" alt="Reverse API Engineer"/></p><p>‏Name a website and what you need from it. You browse the site, or an AI agent does. Reverse API Engineer records the network traffic, and your model writes a typed client in Python, TypeScript, Go or seven other languages. It works with Claude Code, Codex, Cursor, OpenCode and GitHub Copilot. New in v0.19.0: it can also write a CLI and an MCP server for the site, and isolated runs use a local model for sensitive captures. Open source, MIT licensed.</p><p>https://reverseapi.dev</p>]]></content:encoded>
+      <title>Conjuro: Client calls to tasks to invoices, nothing goes unbilled</title>
+      <link>https://conjuro.app</link>
+      <guid isPermaLink="false">ph-1376384</guid>
+      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Client calls to tasks to invoices, nothing goes unbilled</description>
+      <content:encoded><![CDATA[<p>‏<b>Client calls to tasks to invoices, nothing goes unbilled</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/09129325-f67c-4181-94f3-572128194463/65367c2458ebc48836da6edc7869ca4f76c01ada6822a04a823dbf079e0ea0a0.png?auto=format&amp;fit=max&amp;w=800" alt="Conjuro"/></p><p>‏Conjuro records client calls, turns each promise into a task with an owner, tracks the time and adds approved hours to the invoice. Bring your own AI: Claude or Codex can work inside through MCP, and you approve every change.</p><p>https://conjuro.app</p>]]></content:encoded>
     </item>
     <item>
-      <title>Hy4.1-flash: Tencent's cost-efficient 220B model, 1M context, with vision</title>
-      <link>https://huggingface.co/tencent/Hy4.1-flash</link>
-      <guid isPermaLink="false">ph-1380003</guid>
-      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Tencent's cost-efficient 220B model, 1M context, with vision</description>
-      <content:encoded><![CDATA[<p>‏<b>Tencent's cost-efficient 220B model, 1M context, with vision</b></p><p><img src="https://ph-files.imgix.net/1bff885a-4fb0-4eba-8766-9e4b9ad50635.png?auto=format&amp;fit=max&amp;w=800" alt="Hy4.1-flash"/></p><p>‏Hy4.1 flash is Tencent's cost-efficient text-and-image model, released with open weights on Hugging Face. Per Tencent, it is a 220B mixture-of-experts model with about 12B active per token and a 1M-token context window. It improves on Hy4 flash for slides, documents, spreadsheets, front-end work and computer use (74.9% on OSWorld 2.1). Pricing matches Hy4 flash.</p><p>https://huggingface.co/tencent/Hy4.1-flash</p>]]></content:encoded>
+      <title>Claude Cross-Project Messaging: Let your Claude projects talk to each other</title>
+      <link>https://claude.com/changelog/projects-can-message-each-other</link>
+      <guid isPermaLink="false">ph-1386062</guid>
+      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Let your Claude projects talk to each other</description>
+      <content:encoded><![CDATA[<p>‏<b>Let your Claude projects talk to each other</b></p><p><img src="https://ph-files.imgix.net/76875aff-f0fe-489d-9925-06decbb83afa.png?auto=format&amp;fit=max&amp;w=800" alt="Claude Cross-Project Messaging"/></p><p>‏Now message each other, ask questions and exchange context without manual copy-pasting. Get answers from another project directly inside your current conversation. Approve individual messages, allow ongoing communication or disable messaging in project settings.</p><p>https://claude.com/changelog/projects-can-message-each-other</p>]]></content:encoded>
     </item>
     <item>
-      <title>ElevenLabs Voice Design v4: Create realistic AI voices from a simple text description</title>
-      <link>https://elevenlabs.io/voice-design</link>
-      <guid isPermaLink="false">ph-1383461</guid>
-      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Create realistic AI voices from a simple text description</description>
-      <content:encoded><![CDATA[<p>‏<b>Create realistic AI voices from a simple text description</b></p><p><img src="https://ph-files.imgix.net/32a6e012-5a79-4523-aab5-a8f785693c6a.png?auto=format&amp;fit=max&amp;w=800" alt="ElevenLabs Voice Design v4"/></p><p>‏Transform your voice with Voice Design v4 AI Voice Changer. Create unique character voices for gaming, voiceovers, audiobooks, and more with Eleven v4.</p><p>https://elevenlabs.io/voice-design</p>]]></content:encoded>
+      <title>Lanes by Polylane: Autonomous agents that continually improve your software</title>
+      <link>https://polylane.com</link>
+      <guid isPermaLink="false">ph-1375497</guid>
+      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Autonomous agents that continually improve your software</description>
+      <content:encoded><![CDATA[<p>‏<b>Autonomous agents that continually improve your software</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/16c5259d-a916-4496-975b-d0c80b738b7f/c0ee44a4afdbc35ae0051fbdd30f6058967772f353ce2147d3b9715e1d98683a.png?auto=format&amp;fit=max&amp;w=800" alt="Lanes by Polylane"/></p><p>‏Lanes are autonomous agents that continuously improve your software. Give a Lane a goal, like keeping checkout under 300 milliseconds. Whenever it drifts, day or night, your Lane goes through your metrics, logs and code to find what's in the way, opens a pull request with the fix, and checks that the number recovered. Put one on your errors, another on your cloud bill, maybe one on your signup drop-off. And your product will keep getting better on its own.</p><p>https://polylane.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>Canva Dream Lab: Canva's rebuilt AI studio for image, video and audio</title>
-      <link>https://www.canva.com/features/dream-lab/</link>
-      <guid isPermaLink="false">ph-1363354</guid>
-      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Canva's rebuilt AI studio for image, video and audio</description>
-      <content:encoded><![CDATA[<p>‏<b>Canva's rebuilt AI studio for image, video and audio</b></p><p><img src="https://ph-files.imgix.net/25afa056-f505-47fc-acb0-09c983c1a324.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Canva Dream Lab"/></p><p>‏Dream Lab is Canva's rebuilt AI playground for image, video and audio. Start from a prompt, a reference image or a ready-made recipe, switch between models, then open the result in Canva to trim, resize and publish. Per Canva, it covers images, video clips, music and sound effects, and works with models like Canva Craft, GPT Image, Minimax and Seedance. On Free, Pro and Business plans.</p><p>https://www.canva.com/features/dream-lab/</p>]]></content:encoded>
+      <title>Willow Notetaker for iOS: Meeting notes you can take with you</title>
+      <link>https://apps.apple.com/us/app/willow-dictation-ai-keyboard/id6753057525</link>
+      <guid isPermaLink="false">ph-1386818</guid>
+      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Meeting notes you can take with you</description>
+      <content:encoded><![CDATA[<p>‏<b>Meeting notes you can take with you</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/73b45c93-10a0-4e9f-a30a-9ffca1fd2e98/6d5e58ceaf6c54f85096662755ba4f705c70d4a3b50f98c618a3d40747875ca0.png?auto=format&amp;fit=max&amp;w=800" alt="Willow Notetaker for iOS"/></p><p>‏Willow Notetaker is coming to iOS. It lets you take notes right from the Willow app. Revisit the transcript, see decisions and action items, or ask Willow about a detail you missed.</p><p>https://apps.apple.com/us/app/willow-dictation-ai-keyboard/id6753057525</p>]]></content:encoded>
     </item>
     <item>
-      <title>Traversal: Remote Desktop: Remote Desktop for Mac on iPhone</title>
-      <link>https://usetraversal.app/</link>
-      <guid isPermaLink="false">ph-1384116</guid>
-      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Remote Desktop for Mac on iPhone</description>
-      <content:encoded><![CDATA[<p>‏<b>Remote Desktop for Mac on iPhone</b></p><p><img src="https://ph-files.imgix.net/2c139929-d98a-471e-8b34-3060a60dde12.png?auto=format&amp;fit=max&amp;w=800" alt="Traversal: Remote Desktop"/></p><p>‏Remote desktop for your Mac on iPhone and iPad. See your Mac's real screen live at up to 120 frames a second with Sharp Text (full 4:4:4 colour) on your home network, or up to 60 frames a second in standard 4:2:0 colour away from home over Tailscale. No Traversal account. Sessions are encrypted end to end.</p><p>https://usetraversal.app/</p>]]></content:encoded>
+      <title>Grind: A macOS app for managing your beats and loops</title>
+      <link>https://grindapp.io</link>
+      <guid isPermaLink="false">ph-1386334</guid>
+      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
+      <description>A macOS app for managing your beats and loops</description>
+      <content:encoded><![CDATA[<p>‏<b>A macOS app for managing your beats and loops</b></p><p><img src="https://ph-files.imgix.net/a925592d-1cd7-4ed6-9c7b-bd260ebd7ab2.png?auto=format&amp;fit=max&amp;w=800" alt="Grind"/></p><p>‏Grind is a macOS app for managing your beats and loops. It helps you find them, track who you sent them to, and keep the contract with each one you place.</p><p>‏Search your library by tag, BPM or key. Send a pack from your own Gmail or iMessage, see who opened your email, and check what an artist already has before you send again. Your files stay in your own folders.</p><p>‏The free account needs no card. Grind Pro adds Kit Builder, which makes a drum kit from your FL Studio and Ableton projects.</p><p>https://grindapp.io</p>]]></content:encoded>
     </item>
     <item>
-      <title>Learning Loop Lab: AI with moving diagrams</title>
-      <link>https://lllab.space</link>
-      <guid isPermaLink="false">ph-1384281</guid>
-      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
-      <description>AI with moving diagrams</description>
-      <content:encoded><![CDATA[<p>‏<b>AI with moving diagrams</b></p><p><img src="https://ph-files.imgix.net/a6f3ac2a-ab05-4124-a8b3-b384c28b48b7.svg?auto=format&amp;fit=max&amp;w=800" alt="Learning Loop Lab"/></p><p>‏12 free courses, 276 lessons: AI, frontend, backend, databases, system design, DevOps, security, algorithms, mobile. Step through and watch it all run.</p><p>https://lllab.space</p>]]></content:encoded>
+      <title>NotClass: A whiteboard with an AI teacher that won’t think for you</title>
+      <link>https://notclass.com</link>
+      <guid isPermaLink="false">ph-1369796</guid>
+      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
+      <description>A whiteboard with an AI teacher that won’t think for you</description>
+      <content:encoded><![CDATA[<p>‏<b>A whiteboard with an AI teacher that won’t think for you</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/f90053c4-27d6-4a52-93d3-2a660b2b529c/5011d132d9c4d32c55bff6c3dfd5417dd743abbe3ab0034bd75e572a1ab1825b.png?auto=format&amp;fit=max&amp;w=800" alt="NotClass"/></p><p>‏Say what you think happens. notclass draws it on a whiteboard, plays it out, and you see where it breaks. Then you get something to pull and a question to answer, not another paragraph. Ask by voice or text, or add your own lecture. Free to try.</p><p>https://notclass.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>KineForge Walker: Watch a small robot learn to walk, live in your browser</title>
-      <link>https://huggingface.co/spaces/KineforgeLab/kineforge-walker</link>
-      <guid isPermaLink="false">ph-1383478</guid>
-      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Watch a small robot learn to walk, live in your browser</description>
-      <content:encoded><![CDATA[<p>‏<b>Watch a small robot learn to walk, live in your browser</b></p><p><img src="https://ph-files.imgix.net/1e5e0429-fdd2-4569-b36f-1336f1b2a1b5.png?auto=format&amp;fit=max&amp;w=800" alt="KineForge Walker"/></p><p>‏Drag a slider through 77 minutes of training and watch a small simulated humanoid learn to stand, step and turn around. Then play with it live: tap the floor, shove it, make it younger. You can also switch on the old body with our design mistake, the one that made it walk sideways like a crab. Runs in your browser. Simulation only.</p><p>https://huggingface.co/spaces/KineforgeLab/kineforge-walker</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>whatthefuck.in: Everyday things, cut in half. A new chart every day.</title>
-      <link>https://whatthefuck.in</link>
-      <guid isPermaLink="false">ph-1384126</guid>
-      <pubDate>Sun, 27 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Everyday things, cut in half. A new chart every day.</description>
-      <content:encoded><![CDATA[<p>‏<b>Everyday things, cut in half. A new chart every day.</b></p><p><img src="https://ph-files.imgix.net/1c0f771b-c3b0-4b04-9e1e-c23088711150.png?auto=format&amp;fit=max&amp;w=800" alt="whatthefuck.in"/></p><p>‏Tap an everyday thing and it splits in half, like a cake. The layers inside show what it's really made of.</p><p>‏A $6 latte? Mostly staff and rent. A one-hour meeting? 21 minutes of one person talking. An Olympic gold medal? About 1% gold.</p><p>‏Real numbers where they exist, honest jokes where they don't. 13 categories, from work and dating to movies and festivals. A new chart every day. Free, no sign-up.</p><p>https://whatthefuck.in</p>]]></content:encoded>
+      <title>visiongrep: grep for images, built for AI agents</title>
+      <link>https://github.com/udayj/visiongrep</link>
+      <guid isPermaLink="false">ph-1385486</guid>
+      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
+      <description>grep for images, built for AI agents</description>
+      <content:encoded><![CDATA[<p>‏<b>grep for images, built for AI agents</b></p><p><img src="https://ph-files.imgix.net/c04e6188-63b1-4c77-ada5-fe8f4bfeb5f8.png?auto=format&amp;fit=max&amp;w=800" alt="visiongrep"/></p><p>‏A command-line tool that finds images in a folder from a text description, an example photo, or both. Runs CLIP locally, no uploads or API keys. Made for Claude Code, Codex and other coding agents, but works fine manually as well. Open source, MIT.</p><p>https://github.com/udayj/visiongrep</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
