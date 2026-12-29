@@ -5,7 +5,7 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:39:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:54:26 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>AI Engineering from Scratch: From neural nets to production AI in 542 free lessons</title>
@@ -16,20 +16,20 @@
       <content:encoded><![CDATA[<p>‏<b>From neural nets to production AI in 542 free lessons</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/912be8db-2166-4341-aeb0-530d54321242/08a0871e25c916757f1aae2cf4a90dabd9529de908314726d84ef572c451440c.png?auto=format&amp;fit=max&amp;w=800" alt="AI Engineering from Scratch"/></p><p>‏Build a neural network in Python before you touch PyTorch. Then write a tokenizer, train a small GPT and build a coding agent that edits files and runs tests. The curriculum is free and open source, with 79 projects and six books. Run 452 lessons in your browser without signing up.</p><p>https://aiengineeringfromscratch.com/</p>]]></content:encoded>
     </item>
     <item>
-      <title>AIWriteBook: Write, edit, format and distribute books in your voice</title>
-      <link>https://aiwritebook.com</link>
-      <guid isPermaLink="false">ph-1259002</guid>
-      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Write, edit, format and distribute books in your voice</description>
-      <content:encoded><![CDATA[<p>‏<b>Write, edit, format and distribute books in your voice</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/c963acc2-1f1a-43eb-b233-ea30dc1be676/da08bc9d5f13488442cc106dfdfe9005616e94d0fd875936f2a849fe8677f287.jpeg?auto=format&amp;fit=max&amp;w=800" alt="AIWriteBook"/></p><p>‏AIWriteBook takes your book from first idea or Word draft to a live Amazon listing, in your voice. Instead of juggling a writing app, an editor, a formatter and a cover tool, you get one workspace: co-write in 30+ languages, review the whole manuscript and accept or reject each edit, export print-ready PDF, wrap cover and EPUB, then let our free Chrome extension fill in your KDP forms. Picture books, comics and audiobooks too. Used by 50,000+ authors.</p><p>https://aiwritebook.com</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Conjuro: Client calls to tasks to invoices, nothing goes unbilled</title>
       <link>https://conjuro.app</link>
       <guid isPermaLink="false">ph-1376384</guid>
       <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
       <description>Client calls to tasks to invoices, nothing goes unbilled</description>
       <content:encoded><![CDATA[<p>‏<b>Client calls to tasks to invoices, nothing goes unbilled</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/09129325-f67c-4181-94f3-572128194463/65367c2458ebc48836da6edc7869ca4f76c01ada6822a04a823dbf079e0ea0a0.png?auto=format&amp;fit=max&amp;w=800" alt="Conjuro"/></p><p>‏Conjuro records client calls, turns each promise into a task with an owner, tracks the time and adds approved hours to the invoice. Bring your own AI: Claude or Codex can work inside through MCP, and you approve every change.</p><p>https://conjuro.app</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>AIWriteBook: Write, edit, format and distribute books in your voice</title>
+      <link>https://aiwritebook.com</link>
+      <guid isPermaLink="false">ph-1259002</guid>
+      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Write, edit, format and distribute books in your voice</description>
+      <content:encoded><![CDATA[<p>‏<b>Write, edit, format and distribute books in your voice</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/c963acc2-1f1a-43eb-b233-ea30dc1be676/da08bc9d5f13488442cc106dfdfe9005616e94d0fd875936f2a849fe8677f287.jpeg?auto=format&amp;fit=max&amp;w=800" alt="AIWriteBook"/></p><p>‏AIWriteBook takes your book from first idea or Word draft to a live Amazon listing, in your voice. Instead of juggling a writing app, an editor, a formatter and a cover tool, you get one workspace: co-write in 30+ languages, review the whole manuscript and accept or reject each edit, export print-ready PDF, wrap cover and EPUB, then let our free Chrome extension fill in your KDP forms. Picture books, comics and audiobooks too. Used by 50,000+ authors.</p><p>https://aiwritebook.com</p>]]></content:encoded>
     </item>
     <item>
       <title>World Model for Agentic Commerce: Stress-test your store checkout with AI agents before launch</title>
@@ -56,20 +56,20 @@
       <content:encoded><![CDATA[<p>‏<b>Modern tools for machine embroidery</b></p><p><img src="https://ph-files.imgix.net/3757c5b4-aac7-4aa6-aff3-26c63508ed12.avif?auto=format&amp;fit=max&amp;w=800" alt="ZigZag"/></p><p>‏ZigZag is a free, open-source machine embroidery editor for desktop, tablet, and web. Import SVGs or draw from scratch across 11 stitch types, catch sewing issues with a built-in AI assistant, and export PES/DST files or send straight to your machine.</p><p>https://zigzag.diy/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Lanes by Polylane: Autonomous agents that continually improve your software</title>
-      <link>https://polylane.com</link>
-      <guid isPermaLink="false">ph-1375497</guid>
-      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Autonomous agents that continually improve your software</description>
-      <content:encoded><![CDATA[<p>‏<b>Autonomous agents that continually improve your software</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/16c5259d-a916-4496-975b-d0c80b738b7f/c0ee44a4afdbc35ae0051fbdd30f6058967772f353ce2147d3b9715e1d98683a.png?auto=format&amp;fit=max&amp;w=800" alt="Lanes by Polylane"/></p><p>‏Lanes are autonomous agents that continuously improve your software. Give a Lane a goal, like keeping checkout under 300 milliseconds. Whenever it drifts, day or night, your Lane goes through your metrics, logs and code to find what's in the way, opens a pull request with the fix, and checks that the number recovered. Put one on your errors, another on your cloud bill, maybe one on your signup drop-off. And your product will keep getting better on its own.</p><p>https://polylane.com</p>]]></content:encoded>
-    </item>
-    <item>
       <title>Willow Notetaker for iOS: Meeting notes you can take with you</title>
       <link>https://apps.apple.com/us/app/willow-dictation-ai-keyboard/id6753057525</link>
       <guid isPermaLink="false">ph-1386818</guid>
       <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
       <description>Meeting notes you can take with you</description>
       <content:encoded><![CDATA[<p>‏<b>Meeting notes you can take with you</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/73b45c93-10a0-4e9f-a30a-9ffca1fd2e98/6d5e58ceaf6c54f85096662755ba4f705c70d4a3b50f98c618a3d40747875ca0.png?auto=format&amp;fit=max&amp;w=800" alt="Willow Notetaker for iOS"/></p><p>‏Willow Notetaker is coming to iOS. It lets you take notes right from the Willow app. Revisit the transcript, see decisions and action items, or ask Willow about a detail you missed.</p><p>https://apps.apple.com/us/app/willow-dictation-ai-keyboard/id6753057525</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Lanes by Polylane: Autonomous agents that continually improve your software</title>
+      <link>https://polylane.com</link>
+      <guid isPermaLink="false">ph-1375497</guid>
+      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Autonomous agents that continually improve your software</description>
+      <content:encoded><![CDATA[<p>‏<b>Autonomous agents that continually improve your software</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/16c5259d-a916-4496-975b-d0c80b738b7f/c0ee44a4afdbc35ae0051fbdd30f6058967772f353ce2147d3b9715e1d98683a.png?auto=format&amp;fit=max&amp;w=800" alt="Lanes by Polylane"/></p><p>‏Lanes are autonomous agents that continuously improve your software. Give a Lane a goal, like keeping checkout under 300 milliseconds. Whenever it drifts, day or night, your Lane goes through your metrics, logs and code to find what's in the way, opens a pull request with the fix, and checks that the number recovered. Put one on your errors, another on your cloud bill, maybe one on your signup drop-off. And your product will keep getting better on its own.</p><p>https://polylane.com</p>]]></content:encoded>
     </item>
     <item>
       <title>NotClass: A whiteboard with an AI teacher that won’t think for you</title>
