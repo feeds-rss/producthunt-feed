@@ -5,95 +5,167 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 29 Dec 2026 05:54:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:32:16 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>AI Engineering from Scratch: From neural nets to production AI in 542 free lessons</title>
-      <link>https://aiengineeringfromscratch.com/</link>
-      <guid isPermaLink="false">ph-1369654</guid>
-      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
-      <description>From neural nets to production AI in 542 free lessons</description>
-      <content:encoded><![CDATA[<p>‏<b>From neural nets to production AI in 542 free lessons</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/912be8db-2166-4341-aeb0-530d54321242/08a0871e25c916757f1aae2cf4a90dabd9529de908314726d84ef572c451440c.png?auto=format&amp;fit=max&amp;w=800" alt="AI Engineering from Scratch"/></p><p>‏Build a neural network in Python before you touch PyTorch. Then write a tokenizer, train a small GPT and build a coding agent that edits files and runs tests. The curriculum is free and open source, with 79 projects and six books. Run 452 lessons in your browser without signing up.</p><p>https://aiengineeringfromscratch.com/</p>]]></content:encoded>
+      <title>Claude Saved Logins: Let Claude sign in to websites and keep working for you</title>
+      <link>https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you</link>
+      <guid isPermaLink="false">ph-1386100</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Let Claude sign in to websites and keep working for you</description>
+      <content:encoded><![CDATA[<p>‏<b>Let Claude sign in to websites and keep working for you</b></p><p><img src="https://ph-files.imgix.net/70ce1061-5bee-456a-8e35-35f1bdd4aa14.png?auto=format&amp;fit=max&amp;w=800" alt="Claude Saved Logins"/></p><p>‏Claude can use saved website logins to sign in and continue browser tasks, including scheduled ones. Approve sign-ins with a passkey or allow automatic access for selected sites. Rolling out in beta for US Pro, Max and Ultra users on web, Mac and iOS.</p><p>https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you</p>]]></content:encoded>
     </item>
     <item>
-      <title>Conjuro: Client calls to tasks to invoices, nothing goes unbilled</title>
-      <link>https://conjuro.app</link>
-      <guid isPermaLink="false">ph-1376384</guid>
-      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Client calls to tasks to invoices, nothing goes unbilled</description>
-      <content:encoded><![CDATA[<p>‏<b>Client calls to tasks to invoices, nothing goes unbilled</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/09129325-f67c-4181-94f3-572128194463/65367c2458ebc48836da6edc7869ca4f76c01ada6822a04a823dbf079e0ea0a0.png?auto=format&amp;fit=max&amp;w=800" alt="Conjuro"/></p><p>‏Conjuro records client calls, turns each promise into a task with an owner, tracks the time and adds approved hours to the invoice. Bring your own AI: Claude or Codex can work inside through MCP, and you approve every change.</p><p>https://conjuro.app</p>]]></content:encoded>
+      <title>Mito Upload Your Existing Labs: Upload your last labs, get a cheaper retest plan</title>
+      <link>https://mitohealth.com/upload?utm_source=producthunt&amp;utm_medium=launch&amp;utm_campaign=upload</link>
+      <guid isPermaLink="false">ph-1368437</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Upload your last labs, get a cheaper retest plan</description>
+      <content:encoded><![CDATA[<p>‏<b>Upload your last labs, get a cheaper retest plan</b></p><p><img src="https://ph-files.imgix.net/b28e0b89-1779-494b-91df-2b41d07f84ce.gif?auto=format&amp;fit=max&amp;w=800" alt="Mito Upload Your Existing Labs"/></p><p>‏Drop in your last lab report from Quest, Labcorp or your hospital portal. In about 30 seconds Mito reads every result, shows what was flagged, and builds a retest plan with a reason for each test. Member prices start at a few dollars per test (membership from $9/month, plus a lab draw fee). No account needed.</p><p>https://mitohealth.com/upload?utm_source=producthunt&amp;utm_medium=launch&amp;utm_campaign=upload</p>]]></content:encoded>
     </item>
     <item>
-      <title>AIWriteBook: Write, edit, format and distribute books in your voice</title>
-      <link>https://aiwritebook.com</link>
-      <guid isPermaLink="false">ph-1259002</guid>
-      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Write, edit, format and distribute books in your voice</description>
-      <content:encoded><![CDATA[<p>‏<b>Write, edit, format and distribute books in your voice</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/c963acc2-1f1a-43eb-b233-ea30dc1be676/da08bc9d5f13488442cc106dfdfe9005616e94d0fd875936f2a849fe8677f287.jpeg?auto=format&amp;fit=max&amp;w=800" alt="AIWriteBook"/></p><p>‏AIWriteBook takes your book from first idea or Word draft to a live Amazon listing, in your voice. Instead of juggling a writing app, an editor, a formatter and a cover tool, you get one workspace: co-write in 30+ languages, review the whole manuscript and accept or reject each edit, export print-ready PDF, wrap cover and EPUB, then let our free Chrome extension fill in your KDP forms. Picture books, comics and audiobooks too. Used by 50,000+ authors.</p><p>https://aiwritebook.com</p>]]></content:encoded>
+      <title>Perplexity Guardian 1 Decider: A fast security model that scores threats in one pass</title>
+      <link>https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity</link>
+      <guid isPermaLink="false">ph-1365994</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>A fast security model that scores threats in one pass</description>
+      <content:encoded><![CDATA[<p>‏<b>A fast security model that scores threats in one pass</b></p><p><img src="https://ph-files.imgix.net/776357f6-955c-4a48-8071-a5d67d4a0e09.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Perplexity Guardian 1 Decider"/></p><p>‏Guardian 1 Decider is Perplexity's decision model for security detection. Ask a yes/no question in plain text about logs or agent traffic, such as prompt injection or phishing, and get a probability back in one pass. Per Perplexity, it scores 0.9229 AUPRC on its internal SecDetect set. $0.02 per million input tokens, via the Decisions API, Batch API and OpenRouter.</p><p>https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity</p>]]></content:encoded>
     </item>
     <item>
-      <title>World Model for Agentic Commerce: Stress-test your store checkout with AI agents before launch</title>
-      <link>https://withgordon.ai/models</link>
-      <guid isPermaLink="false">ph-1367567</guid>
-      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Stress-test your store checkout with AI agents before launch</description>
-      <content:encoded><![CDATA[<p>‏<b>Stress-test your store checkout with AI agents before launch</b></p><p><img src="https://ph-files.imgix.net/9f3f7e4e-f4c1-4133-b3f3-ddf4510f6654.gif?auto=format&amp;fit=max&amp;w=800" alt="World Model for Agentic Commerce"/></p><p>‏Launching the first world model for agentic commerce. Gordon simulates AI agents shopping your store before real transactions flow, across every protocol, payment rail, KYA provider and wallet policy. It catches agentic fraud, a whole new category of risk: agents that overspend, drift from what their user asked for, or get tricked at checkout. A risk model trained on 52M production transactions scores every transaction and shows exactly where you're exposed.</p><p>https://withgordon.ai/models</p>]]></content:encoded>
+      <title>Cloudy: Only 567 KB – Cloudflare Workers in your Mac menu bar</title>
+      <link>https://github.com/rezaularif/Cloudy</link>
+      <guid isPermaLink="false">ph-1387637</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Only 567 KB – Cloudflare Workers in your Mac menu bar</description>
+      <content:encoded><![CDATA[<p>‏<b>Only 567 KB – Cloudflare Workers in your Mac menu bar</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/a70d81b2-ae7a-49d9-bddc-0a5d2f7ed09e/2f72065d02342f204699ff9a9054fc3172c5ad352c37eb80d01f0813f7e0f438.png?auto=format&amp;fit=max&amp;w=800" alt="Cloudy"/></p><p>‏Check how many requests you have left, find the Worker behind a spike in errors, or see if a deploy went live. Switch between Cloudflare accounts or view them together. Cloudy is free, open source, and read-only. It runs on Apple silicon Macs with macOS 15 or later.</p><p>https://github.com/rezaularif/Cloudy</p>]]></content:encoded>
     </item>
     <item>
-      <title>Claude Cross-Project Messaging: Let your Claude projects talk to each other</title>
-      <link>https://claude.com/changelog/projects-can-message-each-other</link>
-      <guid isPermaLink="false">ph-1386062</guid>
-      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Let your Claude projects talk to each other</description>
-      <content:encoded><![CDATA[<p>‏<b>Let your Claude projects talk to each other</b></p><p><img src="https://ph-files.imgix.net/76875aff-f0fe-489d-9925-06decbb83afa.png?auto=format&amp;fit=max&amp;w=800" alt="Claude Cross-Project Messaging"/></p><p>‏Now message each other, ask questions and exchange context without manual copy-pasting. Get answers from another project directly inside your current conversation. Approve individual messages, allow ongoing communication or disable messaging in project settings.</p><p>https://claude.com/changelog/projects-can-message-each-other</p>]]></content:encoded>
+      <title>Wee Woo: A security guard for your MacBook</title>
+      <link>https://getweewooapp.com</link>
+      <guid isPermaLink="false">ph-1382693</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>A security guard for your MacBook</description>
+      <content:encoded><![CDATA[<p>‏<b>A security guard for your MacBook</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/3a4f51d6-d408-4d19-b498-d322eadc8b9e/8e19d22dc47d665e91649f348556e221c98dc7c0d6502fb9f7f30e11613e151a.png?auto=format&amp;fit=max&amp;w=800" alt="Wee Woo"/></p><p>‏Wee Woo is for when you're working in a café and need the toilet. Lock your MacBook and go. If someone picks it up, opens the lid or starts typing, it takes their photo and emails it to you, then tells them out loud that it did. If they've walked off with it, tap "It's stolen" and you'll get a new photo and location every five minutes while it's locked and online.</p><p>https://getweewooapp.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>ZigZag: Modern tools for machine embroidery</title>
-      <link>https://zigzag.diy/</link>
-      <guid isPermaLink="false">ph-1386770</guid>
-      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Modern tools for machine embroidery</description>
-      <content:encoded><![CDATA[<p>‏<b>Modern tools for machine embroidery</b></p><p><img src="https://ph-files.imgix.net/3757c5b4-aac7-4aa6-aff3-26c63508ed12.avif?auto=format&amp;fit=max&amp;w=800" alt="ZigZag"/></p><p>‏ZigZag is a free, open-source machine embroidery editor for desktop, tablet, and web. Import SVGs or draw from scratch across 11 stitch types, catch sewing issues with a built-in AI assistant, and export PES/DST files or send straight to your machine.</p><p>https://zigzag.diy/</p>]]></content:encoded>
+      <title>NVIDIA Open Computer Agent (NOCA): Open-source AI agent for secure computer automation</title>
+      <link>https://docs.nvidia.com/noca/docs/overview</link>
+      <guid isPermaLink="false">ph-1388722</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Open-source AI agent for secure computer automation</description>
+      <content:encoded><![CDATA[<p>‏<b>Open-source AI agent for secure computer automation</b></p><p><img src="https://ph-files.imgix.net/cf242a56-5926-4b9d-99eb-cde2d4694b79.jpeg?auto=format&amp;fit=max&amp;w=800" alt="NVIDIA Open Computer Agent (NOCA)"/></p><p>‏NVIDIA NOCA is an open-source research toolkit for AI agents that work across desktop apps, browsers, and terminals. Give an agent a task in natural language, run it on an isolated machine, configure models for planning and execution, and inspect its actions and results. Built with NVIDIA OpenShell, NOCA helps researchers evaluate computer-use agents with security controls and human oversight. Copy</p><p>https://docs.nvidia.com/noca/docs/overview</p>]]></content:encoded>
     </item>
     <item>
-      <title>Willow Notetaker for iOS: Meeting notes you can take with you</title>
-      <link>https://apps.apple.com/us/app/willow-dictation-ai-keyboard/id6753057525</link>
-      <guid isPermaLink="false">ph-1386818</guid>
-      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Meeting notes you can take with you</description>
-      <content:encoded><![CDATA[<p>‏<b>Meeting notes you can take with you</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/73b45c93-10a0-4e9f-a30a-9ffca1fd2e98/6d5e58ceaf6c54f85096662755ba4f705c70d4a3b50f98c618a3d40747875ca0.png?auto=format&amp;fit=max&amp;w=800" alt="Willow Notetaker for iOS"/></p><p>‏Willow Notetaker is coming to iOS. It lets you take notes right from the Willow app. Revisit the transcript, see decisions and action items, or ask Willow about a detail you missed.</p><p>https://apps.apple.com/us/app/willow-dictation-ai-keyboard/id6753057525</p>]]></content:encoded>
+      <title>Vessel: The fastest React framework</title>
+      <link>https://vesseljs.com/</link>
+      <guid isPermaLink="false">ph-1384564</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>The fastest React framework</description>
+      <content:encoded><![CDATA[<p>‏<b>The fastest React framework</b></p><p><img src="https://ph-files.imgix.net/12203b47-3edc-4d66-abe3-98a8a1f7c5d3.svg?auto=format&amp;fit=max&amp;w=800" alt="Vessel"/></p><p>‏Everything you love about React, powered by a native server written in Blood.</p><p>https://vesseljs.com/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Lanes by Polylane: Autonomous agents that continually improve your software</title>
-      <link>https://polylane.com</link>
-      <guid isPermaLink="false">ph-1375497</guid>
-      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Autonomous agents that continually improve your software</description>
-      <content:encoded><![CDATA[<p>‏<b>Autonomous agents that continually improve your software</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/16c5259d-a916-4496-975b-d0c80b738b7f/c0ee44a4afdbc35ae0051fbdd30f6058967772f353ce2147d3b9715e1d98683a.png?auto=format&amp;fit=max&amp;w=800" alt="Lanes by Polylane"/></p><p>‏Lanes are autonomous agents that continuously improve your software. Give a Lane a goal, like keeping checkout under 300 milliseconds. Whenever it drifts, day or night, your Lane goes through your metrics, logs and code to find what's in the way, opens a pull request with the fix, and checks that the number recovered. Put one on your errors, another on your cloud bill, maybe one on your signup drop-off. And your product will keep getting better on its own.</p><p>https://polylane.com</p>]]></content:encoded>
+      <title>Invofox Field Provenance: See where every extracted value came from</title>
+      <link>https://app.invofox.com/signup?coupon=TRY500&amp;utm_source=producthunt</link>
+      <guid isPermaLink="false">ph-1384725</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>See where every extracted value came from</description>
+      <content:encoded><![CDATA[<p>‏<b>See where every extracted value came from</b></p><p><img src="https://ph-files.imgix.net/d2cb5a9c-f91f-48fc-a54d-c1ae6a19a88c.png?auto=format&amp;fit=max&amp;w=800" alt="Invofox Field Provenance"/></p><p>‏Invofox turns documents into clean JSON. Now every value links back to the exact words it came from: click a field to see its source, or get word-level coordinates via API. Self Serve also adds Splitter and Classifier: one file in, every document out.</p><p>https://app.invofox.com/signup?coupon=TRY500&amp;utm_source=producthunt</p>]]></content:encoded>
     </item>
     <item>
-      <title>NotClass: A whiteboard with an AI teacher that won’t think for you</title>
-      <link>https://notclass.com</link>
-      <guid isPermaLink="false">ph-1369796</guid>
-      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
-      <description>A whiteboard with an AI teacher that won’t think for you</description>
-      <content:encoded><![CDATA[<p>‏<b>A whiteboard with an AI teacher that won’t think for you</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/f90053c4-27d6-4a52-93d3-2a660b2b529c/5011d132d9c4d32c55bff6c3dfd5417dd743abbe3ab0034bd75e572a1ab1825b.png?auto=format&amp;fit=max&amp;w=800" alt="NotClass"/></p><p>‏Say what you think happens. notclass draws it on a whiteboard, plays it out, and you see where it breaks. Then you get something to pull and a question to answer, not another paragraph. Ask by voice or text, or add your own lecture. Free to try.</p><p>https://notclass.com</p>]]></content:encoded>
+      <title>Stint Browser: A headless browser in Rust for scripts, crawlers and agents</title>
+      <link>https://github.com/vdsd82/stint</link>
+      <guid isPermaLink="false">ph-1388163</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>A headless browser in Rust for scripts, crawlers and agents</description>
+      <content:encoded><![CDATA[<p>‏<b>A headless browser in Rust for scripts, crawlers and agents</b></p><p><img src="https://ph-files.imgix.net/e01fcc70-ae8d-4997-9752-55135a8037b2.png?auto=format&amp;fit=max&amp;w=800" alt="Stint Browser"/></p><p>‏Stint loads pages, runs their JavaScript in V8 and returns text, Markdown, JSON or images, with no Chromium inside. Drive it with Playwright, Puppeteer, Selenium or MCP. Open source, Apache 2.0. Young: it covers part of the web platform, not all.</p><p>https://github.com/vdsd82/stint</p>]]></content:encoded>
     </item>
     <item>
-      <title>visiongrep: grep for images, built for AI agents</title>
-      <link>https://github.com/udayj/visiongrep</link>
-      <guid isPermaLink="false">ph-1385486</guid>
-      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
-      <description>grep for images, built for AI agents</description>
-      <content:encoded><![CDATA[<p>‏<b>grep for images, built for AI agents</b></p><p><img src="https://ph-files.imgix.net/c04e6188-63b1-4c77-ada5-fe8f4bfeb5f8.png?auto=format&amp;fit=max&amp;w=800" alt="visiongrep"/></p><p>‏A command-line tool that finds images in a folder from a text description, an example photo, or both. Runs CLIP locally, no uploads or API keys. Made for Claude Code, Codex and other coding agents, but works fine manually as well. Open source, MIT.</p><p>https://github.com/udayj/visiongrep</p>]]></content:encoded>
+      <title>Neuralis: Self-hosted AI operating system for your team and agents</title>
+      <link>https://neuralisapp.com</link>
+      <guid isPermaLink="false">ph-1320389</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Self-hosted AI operating system for your team and agents</description>
+      <content:encoded><![CDATA[<p>‏<b>Self-hosted AI operating system for your team and agents</b></p><p><img src="https://ph-files.imgix.net/8e255255-0a1d-49cc-85d0-bcd792f5324c.png?auto=format&amp;fit=max&amp;w=800" alt="Neuralis"/></p><p>‏Neuralis is a self-hosted AI operating system for agent work in any field. Run it alone on your own computer or as a team server: people and agents share projects, and an agent holds a seat under the same roles, spend caps and audit trail. Pair your computer as a device: nothing on it is reachable until you grant it, and commands run in the OS sandbox. Agent Skills, MCP servers and Claude Code, Cursor or Copilot folders load as they are. Desktop app or Docker. Public beta.</p><p>https://neuralisapp.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>Grind: A macOS app for managing your beats and loops</title>
-      <link>https://grindapp.io</link>
-      <guid isPermaLink="false">ph-1386334</guid>
-      <pubDate>Mon, 28 Dec 2026 00:01:00 -0800</pubDate>
-      <description>A macOS app for managing your beats and loops</description>
-      <content:encoded><![CDATA[<p>‏<b>A macOS app for managing your beats and loops</b></p><p><img src="https://ph-files.imgix.net/a925592d-1cd7-4ed6-9c7b-bd260ebd7ab2.png?auto=format&amp;fit=max&amp;w=800" alt="Grind"/></p><p>‏Grind is a macOS app for managing your beats and loops. It helps you find them, track who you sent them to, and keep the contract with each one you place.</p><p>‏Search your library by tag, BPM or key. Send a pack from your own Gmail or iMessage, see who opened your email, and check what an artist already has before you send again. Your files stay in your own folders.</p><p>‏The free account needs no card. Grind Pro adds Kit Builder, which makes a drum kit from your FL Studio and Ableton projects.</p><p>https://grindapp.io</p>]]></content:encoded>
+      <title>Dinghy Chat: Simple, open-source alternative to Crisp and Intercom</title>
+      <link>https://dinghy.chat</link>
+      <guid isPermaLink="false">ph-1385550</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Simple, open-source alternative to Crisp and Intercom</description>
+      <content:encoded><![CDATA[<p>‏<b>Simple, open-source alternative to Crisp and Intercom</b></p><p><img src="https://ph-files.imgix.net/162d411a-c7d7-4b6e-82a7-6281f211ac2f.svg?auto=format&amp;fit=max&amp;w=800" alt="Dinghy Chat"/></p><p>‏Dinghy is a simple live chat for your website. Reply from your browser, iPhone or Android, send screenshots and files, see who's on your site, and message people automatically when they sign up or check your pricing page. You can also connect Claude, ChatGPT or your own AI agent and let it draft replies for you. It's $9 a month for up to 5 people, with everything included. And it's open source, so you can host it yourself for free.</p><p>https://dinghy.chat</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Resaved: Every post you saved. One library on your Mac</title>
+      <link>https://resaved.app</link>
+      <guid isPermaLink="false">ph-1387094</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Every post you saved. One library on your Mac</description>
+      <content:encoded><![CDATA[<p>‏<b>Every post you saved. One library on your Mac</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/a7222c53-a0f7-4490-b80a-051448ab2db2/7d29a2fb17d0fbd4800c39199ac49231b54674c029da8472a7123e12f70d4365.png?auto=format&amp;fit=max&amp;w=800" alt="Resaved"/></p><p>‏Resaved brings your X bookmarks, Instagram saved posts, Facebook saves and TikTok favorites into one fast, private library on your Mac. Search, organize into folders and watch videos. Free to start.</p><p>https://resaved.app</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Roque: One workspace and shared memory for all your AI agents</title>
+      <link>https://github.com/Roque-si/roque</link>
+      <guid isPermaLink="false">ph-1356710</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>One workspace and shared memory for all your AI agents</description>
+      <content:encoded><![CDATA[<p>‏<b>One workspace and shared memory for all your AI agents</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/6681d45a-8d88-4a06-8eb5-38db8742d993/a622b84b321a273413eec22cd8d6c2899858308e49ef6296cea73f4148319e35.png?auto=format&amp;fit=max&amp;w=800" alt="Roque"/></p><p>‏Roque runs Claude Code, Codex, OpenCode, Antigravity CLI and twenty more coding agents in one desktop app, using the CLIs and logins you already have. Switch agents halfway through a chat and keep the context: the memory stays with your project, so the next one knows what you decided and why. Split a job between agents, keep or undo each change, and have one model review another's work. You can also answer them from your phone (app in testing). Free for macOS, Windows and Linux.</p><p>https://github.com/Roque-si/roque</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Step Code: StepFun’s coding agent for long-running tasks</title>
+      <link>https://platform.stepfun.ai/step-code</link>
+      <guid isPermaLink="false">ph-1388631</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>StepFun’s coding agent for long-running tasks</description>
+      <content:encoded><![CDATA[<p>‏<b>StepFun’s coding agent for long-running tasks</b></p><p><img src="https://ph-files.imgix.net/d7fc25db-2e24-48b4-9515-24ff4785a049.png?auto=format&amp;fit=max&amp;w=800" alt="Step Code"/></p><p>‏Step Code runs on desktop and in the terminal with Step 5 or your own model provider. Subagents can work on different files in parallel, each with its own context. Built-in static site hosting lets you share a live URL and roll back to earlier versions.</p><p>https://platform.stepfun.ai/step-code</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Trinkets: Tiny animated SVG illustrations</title>
+      <link>https://drawtrinkets.com</link>
+      <guid isPermaLink="false">ph-1389026</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Tiny animated SVG illustrations</description>
+      <content:encoded><![CDATA[<p>‏<b>Tiny animated SVG illustrations</b></p><p><img src="https://ph-files.imgix.net/8742d3ef-572f-4ea4-a3f3-137948bbb670.png?auto=format&amp;fit=max&amp;w=800" alt="Trinkets"/></p><p>‏Draw and animate tiny SVGs with Claude Code, Codex, or your AI assistant. Explore the Trinkets gallery, copy an example prompt, or write your own.</p><p>https://drawtrinkets.com</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Geulsoe: A typewriter diary for 2027 that never leaves your PC</title>
+      <link>https://geulsoe.mossbeat.com/diary/from-ph</link>
+      <guid isPermaLink="false">ph-1388155</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>A typewriter diary for 2027 that never leaves your PC</description>
+      <content:encoded><![CDATA[<p>‏<b>A typewriter diary for 2027 that never leaves your PC</b></p><p><img src="https://ph-files.imgix.net/e8f275b8-4c89-4bd5-8c37-f27d1407a535.png?auto=format&amp;fit=max&amp;w=800" alt="Geulsoe"/></p><p>‏One page a day on a 3D typewriter, with today's date already on the paper. No account, no subscription, no cloud. Write 3 pages free in your browser, then keep going in the $7 Windows app: unlimited notebooks saved as files on your PC, and a cat on the desk.</p><p>https://geulsoe.mossbeat.com/diary/from-ph</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>TinyASR by Telegram: Offline speech to text in 75 languages, about 35 MB a model</title>
+      <link>https://huggingface.co/TelegramMessenger/TinyASR</link>
+      <guid isPermaLink="false">ph-1387407</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Offline speech to text in 75 languages, about 35 MB a model</description>
+      <content:encoded><![CDATA[<p>‏<b>Offline speech to text in 75 languages, about 35 MB a model</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/c2d7d6c2-3384-4e43-8a5f-00adc5d85e1f/d240cd1820bf049cc335f04a36eca926cbf6086ace56aa496f08bc33c259aa03.png?auto=format&amp;fit=max&amp;w=800" alt="TinyASR by Telegram"/></p><p>‏TinyASR is Telegram's open-source speech recognition library. Each model is a 30-38 MiB download and runs on the device: phone, desktop or browser. It covers 75 languages and script variants, with live streaming, punctuation, word timestamps, automatic paragraphs and spoken language detection. Try the web demo without installing anything, or build it into your app with the Rust library and C API. Free under GPL-3.0.</p><p>https://huggingface.co/TelegramMessenger/TinyASR</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Andromedus: The open-source realtime database for TypeScript</title>
+      <link>https://andromedus.dev</link>
+      <guid isPermaLink="false">ph-1389022</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>The open-source realtime database for TypeScript</description>
+      <content:encoded><![CDATA[<p>‏<b>The open-source realtime database for TypeScript</b></p><p><img src="https://ph-files.imgix.net/8c21bf21-83bd-44a8-b63d-0221e79acbfc.svg?auto=format&amp;fit=max&amp;w=800" alt="Andromedus"/></p><p>‏Change a row and every open screen updates. Andromedus is an open-source TypeScript backend with a SQLite database, typed functions and live queries built in. Use it with Next.js or any React app, on web or mobile. Start on your laptop with one command and no account. Host it yourself, or use the managed service, which has a free plan. Already on Postgres? Keep it and add live updates.</p><p>https://andromedus.dev</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Poolside Desktop Assistant: Run multiple coding agents on macOS</title>
+      <link>https://poolside.ai/blog/introducing-poolside-desktop-assistant</link>
+      <guid isPermaLink="false">ph-1376626</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Run multiple coding agents on macOS</description>
+      <content:encoded><![CDATA[<p>‏<b>Run multiple coding agents on macOS</b></p><p><img src="https://ph-files.imgix.net/096ded75-e45b-48d6-9cea-3f3e86ee963d.webp?auto=format&amp;fit=max&amp;w=800" alt="Poolside Desktop Assistant"/></p><p>‏Poolside Desktop Assistant is a macOS app for running multiple coding agents across projects and repositories. The Poolside Assistant extensions bring the same experience into VS Code and Visual Studio.</p><p>https://poolside.ai/blog/introducing-poolside-desktop-assistant</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Jife: Live English subtitles for Japanese TV, on your Google TV</title>
+      <link>https://jife.com</link>
+      <guid isPermaLink="false">ph-1387118</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Live English subtitles for Japanese TV, on your Google TV</description>
+      <content:encoded><![CDATA[<p>‏<b>Live English subtitles for Japanese TV, on your Google TV</b></p><p><img src="https://ph-files.imgix.net/87a9fe7f-be18-42b0-9f35-19eabba99b87.png?auto=format&amp;fit=max&amp;w=800" alt="Jife"/></p><p>‏New: Jife is now an app for Google TV and Android TV that puts live English subtitles on Japanese TV while it airs. Open your Japanese TV app, press Start subtitles in Jife, and English appears over the picture a few seconds after the words are spoken. Jife uses only the sound, never the picture, and does not provide channels. Tested with YouTube, TVer and ABEMA. 30 minutes free, no sign-up.</p><p>https://jife.com</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
