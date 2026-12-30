@@ -5,7 +5,7 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:44:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:26:09 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Claude Saved Logins: Let Claude sign in to websites and keep working for you</title>
@@ -64,12 +64,12 @@
       <content:encoded><![CDATA[<p>‏<b>The fastest React framework</b></p><p><img src="https://ph-files.imgix.net/12203b47-3edc-4d66-abe3-98a8a1f7c5d3.svg?auto=format&amp;fit=max&amp;w=800" alt="Vessel"/></p><p>‏Everything you love about React, powered by a native server written in Blood.</p><p>https://vesseljs.com/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Trinkets: Tiny animated SVG illustrations</title>
-      <link>https://drawtrinkets.com</link>
-      <guid isPermaLink="false">ph-1389026</guid>
+      <title>Dinghy Chat: Simple, open-source alternative to Crisp and Intercom</title>
+      <link>https://dinghy.chat</link>
+      <guid isPermaLink="false">ph-1385550</guid>
       <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Tiny animated SVG illustrations</description>
-      <content:encoded><![CDATA[<p>‏<b>Tiny animated SVG illustrations</b></p><p><img src="https://ph-files.imgix.net/8742d3ef-572f-4ea4-a3f3-137948bbb670.png?auto=format&amp;fit=max&amp;w=800" alt="Trinkets"/></p><p>‏Draw and animate tiny SVGs with Claude Code, Codex, or your AI assistant. Explore the Trinkets gallery, copy an example prompt, or write your own.</p><p>https://drawtrinkets.com</p>]]></content:encoded>
+      <description>Simple, open-source alternative to Crisp and Intercom</description>
+      <content:encoded><![CDATA[<p>‏<b>Simple, open-source alternative to Crisp and Intercom</b></p><p><img src="https://ph-files.imgix.net/162d411a-c7d7-4b6e-82a7-6281f211ac2f.svg?auto=format&amp;fit=max&amp;w=800" alt="Dinghy Chat"/></p><p>‏Dinghy is a simple live chat for your website. Reply from your browser, iPhone or Android, send screenshots and files, see who's on your site, and message people automatically when they sign up or check your pricing page. You can also connect Claude, ChatGPT or your own AI agent and let it draft replies for you. It's $9 a month for up to 5 people, with everything included. And it's open source, so you can host it yourself for free.</p><p>https://dinghy.chat</p>]]></content:encoded>
     </item>
     <item>
       <title>Invofox Field Provenance: See where every extracted value came from</title>
@@ -80,20 +80,20 @@
       <content:encoded><![CDATA[<p>‏<b>See where every extracted value came from</b></p><p><img src="https://ph-files.imgix.net/d2cb5a9c-f91f-48fc-a54d-c1ae6a19a88c.png?auto=format&amp;fit=max&amp;w=800" alt="Invofox Field Provenance"/></p><p>‏Invofox turns documents into clean JSON. Now every value links back to the exact words it came from: click a field to see its source, or get word-level coordinates via API. Self Serve also adds Splitter and Classifier: one file in, every document out.</p><p>https://app.invofox.com/signup?coupon=TRY500&amp;utm_source=producthunt</p>]]></content:encoded>
     </item>
     <item>
-      <title>Dinghy Chat: Simple, open-source alternative to Crisp and Intercom</title>
-      <link>https://dinghy.chat</link>
-      <guid isPermaLink="false">ph-1385550</guid>
+      <title>Trinkets: Tiny animated SVG illustrations</title>
+      <link>https://drawtrinkets.com</link>
+      <guid isPermaLink="false">ph-1389026</guid>
       <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Simple, open-source alternative to Crisp and Intercom</description>
-      <content:encoded><![CDATA[<p>‏<b>Simple, open-source alternative to Crisp and Intercom</b></p><p><img src="https://ph-files.imgix.net/162d411a-c7d7-4b6e-82a7-6281f211ac2f.svg?auto=format&amp;fit=max&amp;w=800" alt="Dinghy Chat"/></p><p>‏Dinghy is a simple live chat for your website. Reply from your browser, iPhone or Android, send screenshots and files, see who's on your site, and message people automatically when they sign up or check your pricing page. You can also connect Claude, ChatGPT or your own AI agent and let it draft replies for you. It's $9 a month for up to 5 people, with everything included. And it's open source, so you can host it yourself for free.</p><p>https://dinghy.chat</p>]]></content:encoded>
+      <description>Tiny animated SVG illustrations</description>
+      <content:encoded><![CDATA[<p>‏<b>Tiny animated SVG illustrations</b></p><p><img src="https://ph-files.imgix.net/8742d3ef-572f-4ea4-a3f3-137948bbb670.png?auto=format&amp;fit=max&amp;w=800" alt="Trinkets"/></p><p>‏Draw and animate tiny SVGs with Claude Code, Codex, or your AI assistant. Explore the Trinkets gallery, copy an example prompt, or write your own.</p><p>https://drawtrinkets.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>Roque: One workspace and shared memory for all your AI agents</title>
-      <link>https://roque.run</link>
-      <guid isPermaLink="false">ph-1356710</guid>
+      <title>Neuralis: Self-hosted AI operating system for your team and agents</title>
+      <link>https://neuralisapp.com</link>
+      <guid isPermaLink="false">ph-1320389</guid>
       <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>One workspace and shared memory for all your AI agents</description>
-      <content:encoded><![CDATA[<p>‏<b>One workspace and shared memory for all your AI agents</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/6681d45a-8d88-4a06-8eb5-38db8742d993/a622b84b321a273413eec22cd8d6c2899858308e49ef6296cea73f4148319e35.png?auto=format&amp;fit=max&amp;w=800" alt="Roque"/></p><p>‏Roque runs Claude Code, Codex, OpenCode, Antigravity CLI and twenty more coding agents in one desktop app, using the CLIs and logins you already have. Switch agents halfway through a chat and keep the context: the memory stays with your project, so the next one knows what you decided and why. Split a job between agents, keep or undo each change, and have one model review another's work. You can also answer them from your phone (app in testing). Free for macOS, Windows and Linux.</p><p>https://roque.run</p>]]></content:encoded>
+      <description>Self-hosted AI operating system for your team and agents</description>
+      <content:encoded><![CDATA[<p>‏<b>Self-hosted AI operating system for your team and agents</b></p><p><img src="https://ph-files.imgix.net/8e255255-0a1d-49cc-85d0-bcd792f5324c.png?auto=format&amp;fit=max&amp;w=800" alt="Neuralis"/></p><p>‏Neuralis is a self-hosted AI operating system for agent work in any field. Run it alone on your own computer or as a team server: people and agents share projects, and an agent holds a seat under the same roles, spend caps and audit trail. Pair your computer as a device: nothing on it is reachable until you grant it, and commands run in the OS sandbox. Agent Skills, MCP servers and Claude Code, Cursor or Copilot folders load as they are. Desktop app or Docker. Public beta.</p><p>https://neuralisapp.com</p>]]></content:encoded>
     </item>
     <item>
       <title>Stint Browser: A headless browser in Rust for scripts, crawlers and agents</title>
@@ -104,20 +104,20 @@
       <content:encoded><![CDATA[<p>‏<b>A headless browser in Rust for scripts, crawlers and agents</b></p><p><img src="https://ph-files.imgix.net/e01fcc70-ae8d-4997-9752-55135a8037b2.png?auto=format&amp;fit=max&amp;w=800" alt="Stint Browser"/></p><p>‏Stint loads pages, runs their JavaScript in V8 and returns text, Markdown, JSON or images, with no Chromium inside. Drive it with Playwright, Puppeteer, Selenium or MCP. Open source, Apache 2.0. Young: it covers part of the web platform, not all.</p><p>https://github.com/vdsd82/stint</p>]]></content:encoded>
     </item>
     <item>
+      <title>Roque: One workspace and shared memory for all your AI agents</title>
+      <link>https://roque.run</link>
+      <guid isPermaLink="false">ph-1356710</guid>
+      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
+      <description>One workspace and shared memory for all your AI agents</description>
+      <content:encoded><![CDATA[<p>‏<b>One workspace and shared memory for all your AI agents</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/6681d45a-8d88-4a06-8eb5-38db8742d993/a622b84b321a273413eec22cd8d6c2899858308e49ef6296cea73f4148319e35.png?auto=format&amp;fit=max&amp;w=800" alt="Roque"/></p><p>‏Roque runs Claude Code, Codex, OpenCode, Antigravity CLI and twenty more coding agents in one desktop app, using the CLIs and logins you already have. Switch agents halfway through a chat and keep the context: the memory stays with your project, so the next one knows what you decided and why. Split a job between agents, keep or undo each change, and have one model review another's work. You can also answer them from your phone (app in testing). Free for macOS, Windows and Linux.</p><p>https://roque.run</p>]]></content:encoded>
+    </item>
+    <item>
       <title>Resaved: Every post you saved. One library on your Mac</title>
       <link>https://resaved.app</link>
       <guid isPermaLink="false">ph-1387094</guid>
       <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
       <description>Every post you saved. One library on your Mac</description>
       <content:encoded><![CDATA[<p>‏<b>Every post you saved. One library on your Mac</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/a7222c53-a0f7-4490-b80a-051448ab2db2/7d29a2fb17d0fbd4800c39199ac49231b54674c029da8472a7123e12f70d4365.png?auto=format&amp;fit=max&amp;w=800" alt="Resaved"/></p><p>‏Resaved brings your X bookmarks, Instagram saved posts, Facebook saves and TikTok favorites into one fast, private library on your Mac. Search, organize into folders and watch videos. Free to start.</p><p>https://resaved.app</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Neuralis: Self-hosted AI operating system for your team and agents</title>
-      <link>https://neuralisapp.com</link>
-      <guid isPermaLink="false">ph-1320389</guid>
-      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Self-hosted AI operating system for your team and agents</description>
-      <content:encoded><![CDATA[<p>‏<b>Self-hosted AI operating system for your team and agents</b></p><p><img src="https://ph-files.imgix.net/8e255255-0a1d-49cc-85d0-bcd792f5324c.png?auto=format&amp;fit=max&amp;w=800" alt="Neuralis"/></p><p>‏Neuralis is a self-hosted AI operating system for agent work in any field. Run it alone on your own computer or as a team server: people and agents share projects, and an agent holds a seat under the same roles, spend caps and audit trail. Pair your computer as a device: nothing on it is reachable until you grant it, and commands run in the OS sandbox. Agent Skills, MCP servers and Claude Code, Cursor or Copilot folders load as they are. Desktop app or Docker. Public beta.</p><p>https://neuralisapp.com</p>]]></content:encoded>
     </item>
     <item>
       <title>Step Code: StepFun’s coding agent for long-running tasks</title>
