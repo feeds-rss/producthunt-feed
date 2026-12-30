@@ -5,143 +5,143 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:26:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 10:17:46 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Claude Saved Logins: Let Claude sign in to websites and keep working for you</title>
-      <link>https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you</link>
-      <guid isPermaLink="false">ph-1386100</guid>
-      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Let Claude sign in to websites and keep working for you</description>
-      <content:encoded><![CDATA[<p>‏<b>Let Claude sign in to websites and keep working for you</b></p><p><img src="https://ph-files.imgix.net/70ce1061-5bee-456a-8e35-35f1bdd4aa14.png?auto=format&amp;fit=max&amp;w=800" alt="Claude Saved Logins"/></p><p>‏Claude can use saved website logins to sign in and continue browser tasks, including scheduled ones. Approve sign-ins with a passkey or allow automatic access for selected sites. Rolling out in beta for US Pro, Max and Ultra users on web, Mac and iOS.</p><p>https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you</p>]]></content:encoded>
+      <title>TapeREC - Cassette Memo: A tactile analog cassette voice recorder for iPhone</title>
+      <link>https://taperec.app/</link>
+      <guid isPermaLink="false">ph-1389135</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>A tactile analog cassette voice recorder for iPhone</description>
+      <content:encoded><![CDATA[<p>‏<b>A tactile analog cassette voice recorder for iPhone</b></p><p><img src="https://ph-files.imgix.net/774bd246-879c-43b3-85e5-7577d089a8a0.png?auto=format&amp;fit=max&amp;w=800" alt="TapeREC - Cassette Memo"/></p><p>‏Phone recordings become a string of dates. Cassette tapes had names, written on the label by hand. TapeREC brings that back: pick a tape, choose your colors, press REC, eject it onto your shelf. Free with one cassette, one-time unlock, no subscription.</p><p>https://taperec.app/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Mito Upload Your Existing Labs: Upload your last labs, get a cheaper retest plan</title>
-      <link>https://mitohealth.com/upload?utm_source=producthunt&amp;utm_medium=launch&amp;utm_campaign=upload</link>
-      <guid isPermaLink="false">ph-1368437</guid>
-      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Upload your last labs, get a cheaper retest plan</description>
-      <content:encoded><![CDATA[<p>‏<b>Upload your last labs, get a cheaper retest plan</b></p><p><img src="https://ph-files.imgix.net/b28e0b89-1779-494b-91df-2b41d07f84ce.gif?auto=format&amp;fit=max&amp;w=800" alt="Mito Upload Your Existing Labs"/></p><p>‏Drop in your last lab report from Quest, Labcorp or your hospital portal. In about 30 seconds Mito reads every result, shows what was flagged, and builds a retest plan with a reason for each test. Member prices start at a few dollars per test (membership from $9/month, plus a lab draw fee). No account needed.</p><p>https://mitohealth.com/upload?utm_source=producthunt&amp;utm_medium=launch&amp;utm_campaign=upload</p>]]></content:encoded>
+      <title>Bloodmotion: Open-source software to turn HTML to video without a browser</title>
+      <link>https://bikinmotion.id/motion-engine</link>
+      <guid isPermaLink="false">ph-1390441</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Open-source software to turn HTML to video without a browser</description>
+      <content:encoded><![CDATA[<p>‏<b>Open-source software to turn HTML to video without a browser</b></p><p><img src="https://ph-files.imgix.net/fb961ab9-f5d2-47d3-b7b5-3bb3aa1deebf.png?auto=format&amp;fit=max&amp;w=800" alt="Bloodmotion"/></p><p>‏Bloodmotion turns HTML, CSS, SVG, canvas, WebGL and GSAP into MP4, WebM, MOV or GIF from the command line. It has its own rendering engine, so there is no Chrome to install or start. In draft quality our first launch film renders 3.0x as fast as with HyperFrames. Change one word and only the frames that look different are drawn again. Runs on Linux, macOS and Windows, works with AI coding agents, Apache-2.0.</p><p>https://bikinmotion.id/motion-engine</p>]]></content:encoded>
     </item>
     <item>
-      <title>Cloudy: Only 567 KB – Cloudflare Workers in your Mac menu bar</title>
-      <link>https://github.com/rezaularif/Cloudy</link>
-      <guid isPermaLink="false">ph-1387637</guid>
-      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Only 567 KB – Cloudflare Workers in your Mac menu bar</description>
-      <content:encoded><![CDATA[<p>‏<b>Only 567 KB – Cloudflare Workers in your Mac menu bar</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/a70d81b2-ae7a-49d9-bddc-0a5d2f7ed09e/2f72065d02342f204699ff9a9054fc3172c5ad352c37eb80d01f0813f7e0f438.png?auto=format&amp;fit=max&amp;w=800" alt="Cloudy"/></p><p>‏Check how many requests you have left, find the Worker behind a spike in errors, or see if a deploy went live. Switch between Cloudflare accounts or view them together. Cloudy is free, open source, and read-only. It runs on Apple silicon Macs with macOS 15 or later.</p><p>https://github.com/rezaularif/Cloudy</p>]]></content:encoded>
+      <title>Wislet: Your weather as a small living 3D island</title>
+      <link>https://wislet.addicted.sh</link>
+      <guid isPermaLink="false">ph-1390754</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Your weather as a small living 3D island</description>
+      <content:encoded><![CDATA[<p>‏<b>Your weather as a small living 3D island</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/5aa4571b-02f7-42fb-82ce-5e3e882d7f0d/ebd8f92e90d63a4b70048f27001f8898561b6919984d152136f78f732b3d41de.png?auto=format&amp;fit=max&amp;w=800" alt="Wislet"/></p><p>‏Wislet shows your weather as a small 3D island. Palms bend with the wind, the water follows the tide, and the sun and moon stand where they stand outside. An old man lives there. He fishes in the morning and goes home when it rains. There are widgets and alerts for rain, tropical storms and earthquakes. The music is composed on your iPhone as it plays. Free, with no ads, account or tracking</p><p>https://wislet.addicted.sh</p>]]></content:encoded>
     </item>
     <item>
-      <title>NVIDIA Open Computer Agent (NOCA): Open-source AI agent for secure computer automation</title>
-      <link>https://docs.nvidia.com/noca/docs/overview</link>
-      <guid isPermaLink="false">ph-1388722</guid>
-      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Open-source AI agent for secure computer automation</description>
-      <content:encoded><![CDATA[<p>‏<b>Open-source AI agent for secure computer automation</b></p><p><img src="https://ph-files.imgix.net/cf242a56-5926-4b9d-99eb-cde2d4694b79.jpeg?auto=format&amp;fit=max&amp;w=800" alt="NVIDIA Open Computer Agent (NOCA)"/></p><p>‏NVIDIA NOCA is an open-source research toolkit for AI agents that work across desktop apps, browsers, and terminals. Give an agent a task in natural language, run it on an isolated machine, configure models for planning and execution, and inspect its actions and results. Built with NVIDIA OpenShell, NOCA helps researchers evaluate computer-use agents with security controls and human oversight. Copy</p><p>https://docs.nvidia.com/noca/docs/overview</p>]]></content:encoded>
+      <title>Left on README: See how you treat your coding agents, and what they cost</title>
+      <link>https://rajsb.github.io/left-on-readme/</link>
+      <guid isPermaLink="false">ph-1389964</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>See how you treat your coding agents, and what they cost</description>
+      <content:encoded><![CDATA[<p>‏<b>See how you treat your coding agents, and what they cost</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/de0ed31b-1976-464e-a42d-5f0c3d4c4b3d/3be2645e6d6418344526a9c9a08d8d2d33f21b412b0d198d12eabc5e8e896af7.png?auto=format&amp;fit=max&amp;w=800" alt="Left on README"/></p><p>‏Left on README reads the chats your coding agents save on your computer and shows how you treat them: how long you keep them waiting, which questions you never answered, and what you keep repeating. It also adds up your tokens, subagents and MCP calls, and what they'd cost at API prices. Works with Claude Code, Codex, OpenCode, Gemini CLI, Copilot CLI and Grok Build. Free and open source. It runs on your computer and uploads nothing.</p><p>https://rajsb.github.io/left-on-readme/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Perplexity Guardian 1 Decider: A fast security model that scores threats in one pass</title>
-      <link>https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity</link>
-      <guid isPermaLink="false">ph-1365994</guid>
-      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>A fast security model that scores threats in one pass</description>
-      <content:encoded><![CDATA[<p>‏<b>A fast security model that scores threats in one pass</b></p><p><img src="https://ph-files.imgix.net/776357f6-955c-4a48-8071-a5d67d4a0e09.jpeg?auto=format&amp;fit=max&amp;w=800" alt="Perplexity Guardian 1 Decider"/></p><p>‏Guardian 1 Decider is Perplexity's decision model for security detection. Ask a yes/no question in plain text about logs or agent traffic, such as prompt injection or phishing, and get a probability back in one pass. Per Perplexity, it scores 0.9229 AUPRC on its internal SecDetect set. $0.02 per million input tokens, via the Decisions API, Batch API and OpenRouter.</p><p>https://www.perplexity.ai/hub/blog/perplexity-guardian-1-decider-for-cybersecurity</p>]]></content:encoded>
+      <title>Anvil: Train open models with Claude Code, Codex, or any agent</title>
+      <link>https://anvil-ide.vercel.app</link>
+      <guid isPermaLink="false">ph-1381815</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Train open models with Claude Code, Codex, or any agent</description>
+      <content:encoded><![CDATA[<p>‏<b>Train open models with Claude Code, Codex, or any agent</b></p><p><img src="https://ph-files.imgix.net/e6b4b1d5-0b11-45a9-a482-ef79742a1e40.png?auto=format&amp;fit=max&amp;w=800" alt="Anvil"/></p><p>‏Anvil is a free, open-source desktop app for fine-tuning open models on your own machine. Pick a model and your data, watch it learn, then test it against the model you started from. Claude Code, Codex or another coding agent can start runs, read the metrics and repeat what worked, within limits you set. It runs on Apple Silicon Macs and Linux (NVIDIA support is new), and checkpoints stay on your disk. Built for developers who want to try training without a cloud platform.</p><p>https://anvil-ide.vercel.app</p>]]></content:encoded>
     </item>
     <item>
-      <title>Wee Woo: A security guard for your MacBook</title>
-      <link>https://getweewooapp.com</link>
-      <guid isPermaLink="false">ph-1382693</guid>
-      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>A security guard for your MacBook</description>
-      <content:encoded><![CDATA[<p>‏<b>A security guard for your MacBook</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/3a4f51d6-d408-4d19-b498-d322eadc8b9e/8e19d22dc47d665e91649f348556e221c98dc7c0d6502fb9f7f30e11613e151a.png?auto=format&amp;fit=max&amp;w=800" alt="Wee Woo"/></p><p>‏Wee Woo is for when you're working in a café and need the toilet. Lock your MacBook and go. If someone picks it up, opens the lid or starts typing, it takes their photo and emails it to you, then tells them out loud that it did. If they've walked off with it, tap "It's stolen" and you'll get a new photo and location every five minutes while it's locked and online.</p><p>https://getweewooapp.com</p>]]></content:encoded>
+      <title>git-jukebox: Turn your GitHub commits into a cozy little song</title>
+      <link>https://git-jukebox.vercel.app</link>
+      <guid isPermaLink="false">ph-1388107</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Turn your GitHub commits into a cozy little song</description>
+      <content:encoded><![CDATA[<p>‏<b>Turn your GitHub commits into a cozy little song</b></p><p><img src="https://ph-files.imgix.net/655738ad-273b-461d-b218-5cd50081da6b.svg?auto=format&amp;fit=max&amp;w=800" alt="git-jukebox"/></p><p>‏Paste a public GitHub repo and hear its history. Every commit plays its own tune: features sound happy, fixes sound minor, reverts play backwards. Each repo gets its own song, and you can save it as an MP3. Free, open source, no sign-up.</p><p>https://git-jukebox.vercel.app</p>]]></content:encoded>
     </item>
     <item>
-      <title>Vessel: The fastest React framework</title>
-      <link>https://vesseljs.com/</link>
-      <guid isPermaLink="false">ph-1384564</guid>
-      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>The fastest React framework</description>
-      <content:encoded><![CDATA[<p>‏<b>The fastest React framework</b></p><p><img src="https://ph-files.imgix.net/12203b47-3edc-4d66-abe3-98a8a1f7c5d3.svg?auto=format&amp;fit=max&amp;w=800" alt="Vessel"/></p><p>‏Everything you love about React, powered by a native server written in Blood.</p><p>https://vesseljs.com/</p>]]></content:encoded>
+      <title>AI USB Hub: Let your AI agent reboot one USB device at a time</title>
+      <link>https://rally.pledgebox.com/projects/ai-usb-hub-let-your-ai-reboot-real-hardware?ref=mc6hrrhcr9vb&amp;utm_source=Producthunt&amp;utm_medium=Producthunt&amp;utm_campaign=Producthunt</link>
+      <guid isPermaLink="false">ph-1391005</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Let your AI agent reboot one USB device at a time</description>
+      <content:encoded><![CDATA[<p>‏<b>Let your AI agent reboot one USB device at a time</b></p><p><img src="https://ph-files.imgix.net/f9ff941b-94b8-4674-9862-d18319e87059.png?auto=format&amp;fit=max&amp;w=800" alt="AI USB Hub"/></p><p>‏When a test board freezes overnight, your script or AI agent can cycle power to one USB port while the other two stay on. AI USB Hub includes a UART bridge for boot logs, open-source Python tools and a browser control panel.</p><p>https://rally.pledgebox.com/projects/ai-usb-hub-let-your-ai-reboot-real-hardware?ref=mc6hrrhcr9vb&amp;utm_source=Producthunt&amp;utm_medium=Producthunt&amp;utm_campaign=Producthunt</p>]]></content:encoded>
     </item>
     <item>
-      <title>Dinghy Chat: Simple, open-source alternative to Crisp and Intercom</title>
-      <link>https://dinghy.chat</link>
-      <guid isPermaLink="false">ph-1385550</guid>
-      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Simple, open-source alternative to Crisp and Intercom</description>
-      <content:encoded><![CDATA[<p>‏<b>Simple, open-source alternative to Crisp and Intercom</b></p><p><img src="https://ph-files.imgix.net/162d411a-c7d7-4b6e-82a7-6281f211ac2f.svg?auto=format&amp;fit=max&amp;w=800" alt="Dinghy Chat"/></p><p>‏Dinghy is a simple live chat for your website. Reply from your browser, iPhone or Android, send screenshots and files, see who's on your site, and message people automatically when they sign up or check your pricing page. You can also connect Claude, ChatGPT or your own AI agent and let it draft replies for you. It's $9 a month for up to 5 people, with everything included. And it's open source, so you can host it yourself for free.</p><p>https://dinghy.chat</p>]]></content:encoded>
+      <title>Dingbat: A free Mac widget that tells you which app just dinged</title>
+      <link>https://github.com/juliaweinberg-ph/ding-detective</link>
+      <guid isPermaLink="false">ph-1348439</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>A free Mac widget that tells you which app just dinged</description>
+      <content:encoded><![CDATA[<p>‏<b>A free Mac widget that tells you which app just dinged</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/98118577-8fb9-4274-8053-5326c98a0321/45e8b31074b7a47ce82c493cabc6507aa37daf3c2d2b388233c949e27f03f9d5.png?auto=format&amp;fit=max&amp;w=800" alt="Dingbat"/></p><p>‏Heard a ding and can't tell where it came from? Dingbat is a free Mac widget that names the app or website and takes you back to it. It also sorts your last day of notifications into what needs you now and what can wait. Your history stays on your Mac.</p><p>https://github.com/juliaweinberg-ph/ding-detective</p>]]></content:encoded>
     </item>
     <item>
-      <title>Invofox Field Provenance: See where every extracted value came from</title>
-      <link>https://app.invofox.com/signup?coupon=TRY500&amp;utm_source=producthunt</link>
-      <guid isPermaLink="false">ph-1384725</guid>
-      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>See where every extracted value came from</description>
-      <content:encoded><![CDATA[<p>‏<b>See where every extracted value came from</b></p><p><img src="https://ph-files.imgix.net/d2cb5a9c-f91f-48fc-a54d-c1ae6a19a88c.png?auto=format&amp;fit=max&amp;w=800" alt="Invofox Field Provenance"/></p><p>‏Invofox turns documents into clean JSON. Now every value links back to the exact words it came from: click a field to see its source, or get word-level coordinates via API. Self Serve also adds Splitter and Classifier: one file in, every document out.</p><p>https://app.invofox.com/signup?coupon=TRY500&amp;utm_source=producthunt</p>]]></content:encoded>
+      <title>Tesser: A cloud machine for every coding agent and worktree</title>
+      <link>https://tesser.sh</link>
+      <guid isPermaLink="false">ph-1390446</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>A cloud machine for every coding agent and worktree</description>
+      <content:encoded><![CDATA[<p>‏<b>A cloud machine for every coding agent and worktree</b></p><p><img src="https://ph-files.imgix.net/f0832294-2951-46b0-9272-1cb6f4d1ffb1.png?auto=format&amp;fit=max&amp;w=800" alt="Tesser"/></p><p>‏Run several coding agents in parallel without melting your laptop. Tesser gives each git worktree its own Linux VM for dev servers, tests and builds. Your code stays in your local checkout, changed files sync over SSH, and the app still opens at localhost. Works with Claude Code, Codex, Cursor and more. Since version 1.0 it also runs in your own AWS account or on your own Linux hardware.</p><p>https://tesser.sh</p>]]></content:encoded>
     </item>
     <item>
-      <title>Trinkets: Tiny animated SVG illustrations</title>
-      <link>https://drawtrinkets.com</link>
-      <guid isPermaLink="false">ph-1389026</guid>
-      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Tiny animated SVG illustrations</description>
-      <content:encoded><![CDATA[<p>‏<b>Tiny animated SVG illustrations</b></p><p><img src="https://ph-files.imgix.net/8742d3ef-572f-4ea4-a3f3-137948bbb670.png?auto=format&amp;fit=max&amp;w=800" alt="Trinkets"/></p><p>‏Draw and animate tiny SVGs with Claude Code, Codex, or your AI assistant. Explore the Trinkets gallery, copy an example prompt, or write your own.</p><p>https://drawtrinkets.com</p>]]></content:encoded>
+      <title>Magic Middle Click: Middle click for the Apple Magic Mouse</title>
+      <link>https://gonzaroman.github.io/magic-middle-click/</link>
+      <guid isPermaLink="false">ph-1385859</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Middle click for the Apple Magic Mouse</description>
+      <content:encoded><![CDATA[<p>‏<b>Middle click for the Apple Magic Mouse</b></p><p><img src="https://ph-files.imgix.net/36df5e85-d9f2-409d-8468-7cd3524daebe.png?auto=format&amp;fit=max&amp;w=800" alt="Magic Middle Click"/></p><p>‏The Magic Mouse has no middle button, and macOS has no setting to add one. Magic Middle Click reads where your finger is and turns each press into a left, middle or right click. Drag the lines to fit your hand, make the pointer faster than macOS allows, and set the scroll speed and direction only for the mouse. Free and open source, for macOS 13 or later.</p><p>https://gonzaroman.github.io/magic-middle-click/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Neuralis: Self-hosted AI operating system for your team and agents</title>
-      <link>https://neuralisapp.com</link>
-      <guid isPermaLink="false">ph-1320389</guid>
-      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Self-hosted AI operating system for your team and agents</description>
-      <content:encoded><![CDATA[<p>‏<b>Self-hosted AI operating system for your team and agents</b></p><p><img src="https://ph-files.imgix.net/8e255255-0a1d-49cc-85d0-bcd792f5324c.png?auto=format&amp;fit=max&amp;w=800" alt="Neuralis"/></p><p>‏Neuralis is a self-hosted AI operating system for agent work in any field. Run it alone on your own computer or as a team server: people and agents share projects, and an agent holds a seat under the same roles, spend caps and audit trail. Pair your computer as a device: nothing on it is reachable until you grant it, and commands run in the OS sandbox. Agent Skills, MCP servers and Claude Code, Cursor or Copilot folders load as they are. Desktop app or Docker. Public beta.</p><p>https://neuralisapp.com</p>]]></content:encoded>
+      <title>GitHub Copilot Automations for JetBrains: Schedule recurring AI coding tasks in JetBrains IDEs</title>
+      <link>https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/</link>
+      <guid isPermaLink="false">ph-1388999</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Schedule recurring AI coding tasks in JetBrains IDEs</description>
+      <content:encoded><![CDATA[<p>‏<b>Schedule recurring AI coding tasks in JetBrains IDEs</b></p><p><img src="https://ph-files.imgix.net/21d7ff33-b603-4ae5-9eaa-ec0d52712d5d.jpeg?auto=format&amp;fit=max&amp;w=800" alt="GitHub Copilot Automations for JetBrains"/></p><p>‏GitHub Copilot Automations lets developers schedule recurring AI coding tasks directly inside JetBrains IDEs. Set up cron-based triggers, create workflows using automation templates and stop active runs whenever needed. Automate repetitive development tasks without manually starting every Copilot session</p><p>https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Stint Browser: A headless browser in Rust for scripts, crawlers and agents</title>
-      <link>https://github.com/vdsd82/stint</link>
-      <guid isPermaLink="false">ph-1388163</guid>
-      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>A headless browser in Rust for scripts, crawlers and agents</description>
-      <content:encoded><![CDATA[<p>‏<b>A headless browser in Rust for scripts, crawlers and agents</b></p><p><img src="https://ph-files.imgix.net/e01fcc70-ae8d-4997-9752-55135a8037b2.png?auto=format&amp;fit=max&amp;w=800" alt="Stint Browser"/></p><p>‏Stint loads pages, runs their JavaScript in V8 and returns text, Markdown, JSON or images, with no Chromium inside. Drive it with Playwright, Puppeteer, Selenium or MCP. Open source, Apache 2.0. Young: it covers part of the web platform, not all.</p><p>https://github.com/vdsd82/stint</p>]]></content:encoded>
+      <title>Remote for Aware Sessions: Share a live coding agent session with a link</title>
+      <link>https://aware.website/remote/</link>
+      <guid isPermaLink="false">ph-1389133</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Share a live coding agent session with a link</description>
+      <content:encoded><![CDATA[<p>‏<b>Share a live coding agent session with a link</b></p><p><img src="https://ph-files.imgix.net/276f12fc-c660-45b8-90bd-0b13a5e1ecf7.png?auto=format&amp;fit=max&amp;w=800" alt="Remote for Aware Sessions"/></p><p>‏Send a teammate a link to watch Captain, Aware’s coding agent, work live in their browser. They can follow the conversation, tool calls, and output without an account. If they request control, you decide whether they can ask questions or direct Captain to edit files. Set a time limit or take back control anytime.</p><p>https://aware.website/remote/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Roque: One workspace and shared memory for all your AI agents</title>
-      <link>https://roque.run</link>
-      <guid isPermaLink="false">ph-1356710</guid>
-      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>One workspace and shared memory for all your AI agents</description>
-      <content:encoded><![CDATA[<p>‏<b>One workspace and shared memory for all your AI agents</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/6681d45a-8d88-4a06-8eb5-38db8742d993/a622b84b321a273413eec22cd8d6c2899858308e49ef6296cea73f4148319e35.png?auto=format&amp;fit=max&amp;w=800" alt="Roque"/></p><p>‏Roque runs Claude Code, Codex, OpenCode, Antigravity CLI and twenty more coding agents in one desktop app, using the CLIs and logins you already have. Switch agents halfway through a chat and keep the context: the memory stays with your project, so the next one knows what you decided and why. Split a job between agents, keep or undo each change, and have one model review another's work. You can also answer them from your phone (app in testing). Free for macOS, Windows and Linux.</p><p>https://roque.run</p>]]></content:encoded>
+      <title>workflou: AI wrote your app. Now see how it works.</title>
+      <link>https://workflou.com</link>
+      <guid isPermaLink="false">ph-1390485</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>AI wrote your app. Now see how it works.</description>
+      <content:encoded><![CDATA[<p>‏<b>AI wrote your app. Now see how it works.</b></p><p><img src="https://ph-files.imgix.net/0676d51b-6b60-4eab-b3dc-b3797cda9ea3.png?auto=format&amp;fit=max&amp;w=800" alt="workflou"/></p><p>‏workflou reads your app's code and shows in plain English what happens when someone signs up or pays. Click a step to see what can stop it and which lines of code to send to your AI. Use it online, or as a Mac app with your own AI model.</p><p>https://workflou.com</p>]]></content:encoded>
     </item>
     <item>
-      <title>Resaved: Every post you saved. One library on your Mac</title>
-      <link>https://resaved.app</link>
-      <guid isPermaLink="false">ph-1387094</guid>
-      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Every post you saved. One library on your Mac</description>
-      <content:encoded><![CDATA[<p>‏<b>Every post you saved. One library on your Mac</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/a7222c53-a0f7-4490-b80a-051448ab2db2/7d29a2fb17d0fbd4800c39199ac49231b54674c029da8472a7123e12f70d4365.png?auto=format&amp;fit=max&amp;w=800" alt="Resaved"/></p><p>‏Resaved brings your X bookmarks, Instagram saved posts, Facebook saves and TikTok favorites into one fast, private library on your Mac. Search, organize into folders and watch videos. Free to start.</p><p>https://resaved.app</p>]]></content:encoded>
+      <title>CPM-o Desktop: Talk to your AI agent while it works</title>
+      <link>https://openbmb.cn/en/application/cpm-o-desktop</link>
+      <guid isPermaLink="false">ph-1390787</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Talk to your AI agent while it works</description>
+      <content:encoded><![CDATA[<p>‏<b>Talk to your AI agent while it works</b></p><p><img src="https://ph-files.imgix.net/7d3ab005-c852-4193-aba8-b05feb8ed39c.svg?auto=format&amp;fit=max&amp;w=800" alt="CPM-o Desktop"/></p><p>‏CPM-o Desktop is an open-source AI assistant that pairs MiniCPM-o 5.5 with a background model of your choice. Share your screen, ask follow-up questions, or change instructions mid-task. You can even direct Claude Code and Codex by voice.</p><p>https://openbmb.cn/en/application/cpm-o-desktop</p>]]></content:encoded>
     </item>
     <item>
-      <title>Step Code: StepFun’s coding agent for long-running tasks</title>
-      <link>https://platform.stepfun.ai/step-code</link>
-      <guid isPermaLink="false">ph-1388631</guid>
-      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>StepFun’s coding agent for long-running tasks</description>
-      <content:encoded><![CDATA[<p>‏<b>StepFun’s coding agent for long-running tasks</b></p><p><img src="https://ph-files.imgix.net/d7fc25db-2e24-48b4-9515-24ff4785a049.png?auto=format&amp;fit=max&amp;w=800" alt="Step Code"/></p><p>‏Step Code runs on desktop and in the terminal with Step 5 or your own model provider. Subagents can work on different files in parallel, each with its own context. Built-in static site hosting lets you share a live URL and roll back to earlier versions.</p><p>https://platform.stepfun.ai/step-code</p>]]></content:encoded>
+      <title>Outpost: Security for the machines that build software</title>
+      <link>https://boringinfra.company/outpost</link>
+      <guid isPermaLink="false">ph-1390818</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Security for the machines that build software</description>
+      <content:encoded><![CDATA[<p>‏<b>Security for the machines that build software</b></p><p><img src="https://ph-files.imgix.net/4c1aabdd-e7ae-43f7-8049-63812443fa7e.png?auto=format&amp;fit=max&amp;w=800" alt="Outpost"/></p><p>‏Outpost is an open source security monitor for developers. See what's installed, how your AI agents and MCP servers are configured, and which processes are listening on network ports. Review findings from your menu bar, investigate them with your coding agent, and recheck after making changes.</p><p>‏Runs offline. No account, admin privileges, or Full Disk Access required.</p><p>https://boringinfra.company/outpost</p>]]></content:encoded>
     </item>
     <item>
-      <title>TinyASR by Telegram: Offline speech to text in 75 languages, about 35 MB a model</title>
-      <link>https://huggingface.co/TelegramMessenger/TinyASR</link>
-      <guid isPermaLink="false">ph-1387407</guid>
-      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Offline speech to text in 75 languages, about 35 MB a model</description>
-      <content:encoded><![CDATA[<p>‏<b>Offline speech to text in 75 languages, about 35 MB a model</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/c2d7d6c2-3384-4e43-8a5f-00adc5d85e1f/d240cd1820bf049cc335f04a36eca926cbf6086ace56aa496f08bc33c259aa03.png?auto=format&amp;fit=max&amp;w=800" alt="TinyASR by Telegram"/></p><p>‏TinyASR is Telegram's open-source speech recognition library. Each model is a 30-38 MiB download and runs on the device: phone, desktop or browser. It covers 75 languages and script variants, with live streaming, punctuation, word timestamps, automatic paragraphs and spoken language detection. Try the web demo without installing anything, or build it into your app with the Rust library and C API. Free under GPL-3.0.</p><p>https://huggingface.co/TelegramMessenger/TinyASR</p>]]></content:encoded>
+      <title>Fumadocs Factory: Keep docs correct as code changes</title>
+      <link>https://factory.fumadocs.dev/</link>
+      <guid isPermaLink="false">ph-1378899</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Keep docs correct as code changes</description>
+      <content:encoded><![CDATA[<p>‏<b>Keep docs correct as code changes</b></p><p><img src="https://ph-files.imgix.net/3fe44138-9312-4bc9-950a-2c73a79a1c03.png?auto=format&amp;fit=max&amp;w=800" alt="Fumadocs Factory"/></p><p>‏Fumadocs Factory watches your codebase and drafts documentation updates automatically, ready for you to review and ship. Get started: factory.fumadocs.dev</p><p>https://factory.fumadocs.dev/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Poolside Desktop Assistant: Run multiple coding agents on macOS</title>
-      <link>https://poolside.ai/blog/introducing-poolside-desktop-assistant</link>
-      <guid isPermaLink="false">ph-1376626</guid>
-      <pubDate>Tue, 29 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Run multiple coding agents on macOS</description>
-      <content:encoded><![CDATA[<p>‏<b>Run multiple coding agents on macOS</b></p><p><img src="https://ph-files.imgix.net/096ded75-e45b-48d6-9cea-3f3e86ee963d.webp?auto=format&amp;fit=max&amp;w=800" alt="Poolside Desktop Assistant"/></p><p>‏Poolside Desktop Assistant is a macOS app for running multiple coding agents across projects and repositories. The Poolside Assistant extensions bring the same experience into VS Code and Visual Studio.</p><p>https://poolside.ai/blog/introducing-poolside-desktop-assistant</p>]]></content:encoded>
+      <title>Ideogram Canvas: Build reusable AI workflows for image, video and 3D</title>
+      <link>https://ideogram.ai/tools/canvas/</link>
+      <guid isPermaLink="false">ph-1389271</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Build reusable AI workflows for image, video and 3D</description>
+      <content:encoded><![CDATA[<p>‏<b>Build reusable AI workflows for image, video and 3D</b></p><p><img src="https://ph-files.imgix.net/e2f8aed1-40d9-4575-8ac8-52f5292af35e.x-icon?auto=format&amp;fit=max&amp;w=800" alt="Ideogram Canvas"/></p><p>‏Ideogram Canvas is a node-based creative workspace that connects text, image, video and 3D models in one place. Build custom workflows, control every step, run generations in batches and reuse your workflows across entire campaigns. Start with community templates or build from scratch. No subscription required, just pay for the models you use.</p><p>https://ideogram.ai/tools/canvas/</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
