@@ -5,7 +5,7 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:19:16 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 07:40:49 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Dingbat: A free Mac widget that tells you which app just dinged</title>
@@ -72,20 +72,20 @@
       <content:encoded><![CDATA[<p>‏<b>A cloud machine for every coding agent and worktree</b></p><p><img src="https://ph-files.imgix.net/f0832294-2951-46b0-9272-1cb6f4d1ffb1.png?auto=format&amp;fit=max&amp;w=800" alt="Tesser"/></p><p>‏Run several coding agents in parallel without melting your laptop. Tesser gives each git worktree its own Linux VM for dev servers, tests and builds. Your code stays in your local checkout, changed files sync over SSH, and the app still opens at localhost. Works with Claude Code, Codex, Cursor and more. Since version 1.0 it also runs in your own AWS account or on your own Linux hardware.</p><p>https://tesser.sh</p>]]></content:encoded>
     </item>
     <item>
-      <title>Fumadocs Factory: Keep docs correct as code changes</title>
-      <link>https://factory.fumadocs.dev/</link>
-      <guid isPermaLink="false">ph-1378899</guid>
-      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Keep docs correct as code changes</description>
-      <content:encoded><![CDATA[<p>‏<b>Keep docs correct as code changes</b></p><p><img src="https://ph-files.imgix.net/3fe44138-9312-4bc9-950a-2c73a79a1c03.png?auto=format&amp;fit=max&amp;w=800" alt="Fumadocs Factory"/></p><p>‏Fumadocs Factory watches your codebase and drafts documentation updates automatically, ready for you to review and ship. Get started: factory.fumadocs.dev</p><p>https://factory.fumadocs.dev/</p>]]></content:encoded>
-    </item>
-    <item>
       <title>CPM-o Desktop: Talk to your AI agent while it works</title>
       <link>https://openbmb.cn/en/application/cpm-o-desktop</link>
       <guid isPermaLink="false">ph-1390787</guid>
       <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
       <description>Talk to your AI agent while it works</description>
       <content:encoded><![CDATA[<p>‏<b>Talk to your AI agent while it works</b></p><p><img src="https://ph-files.imgix.net/7d3ab005-c852-4193-aba8-b05feb8ed39c.svg?auto=format&amp;fit=max&amp;w=800" alt="CPM-o Desktop"/></p><p>‏CPM-o Desktop is an open-source AI assistant that pairs MiniCPM-o 5.5 with a background model of your choice. Share your screen, ask follow-up questions, or change instructions mid-task. You can even direct Claude Code and Codex by voice.</p><p>https://openbmb.cn/en/application/cpm-o-desktop</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Fumadocs Factory: Keep docs correct as code changes</title>
+      <link>https://factory.fumadocs.dev/</link>
+      <guid isPermaLink="false">ph-1378899</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Keep docs correct as code changes</description>
+      <content:encoded><![CDATA[<p>‏<b>Keep docs correct as code changes</b></p><p><img src="https://ph-files.imgix.net/3fe44138-9312-4bc9-950a-2c73a79a1c03.png?auto=format&amp;fit=max&amp;w=800" alt="Fumadocs Factory"/></p><p>‏Fumadocs Factory watches your codebase and drafts documentation updates automatically, ready for you to review and ship. Get started: factory.fumadocs.dev</p><p>https://factory.fumadocs.dev/</p>]]></content:encoded>
     </item>
     <item>
       <title>Magic Middle Click: Middle click for the Apple Magic Mouse</title>
@@ -96,12 +96,12 @@
       <content:encoded><![CDATA[<p>‏<b>Middle click for the Apple Magic Mouse</b></p><p><img src="https://ph-files.imgix.net/36df5e85-d9f2-409d-8468-7cd3524daebe.png?auto=format&amp;fit=max&amp;w=800" alt="Magic Middle Click"/></p><p>‏The Magic Mouse has no middle button, and macOS has no setting to add one. Magic Middle Click reads where your finger is and turns each press into a left, middle or right click. Drag the lines to fit your hand, make the pointer faster than macOS allows, and set the scroll speed and direction only for the mouse. Free and open source, for macOS 13 or later.</p><p>https://gonzaroman.github.io/magic-middle-click/</p>]]></content:encoded>
     </item>
     <item>
-      <title>TapeREC - Cassette Memo: A tactile analog cassette voice recorder for iPhone</title>
-      <link>https://taperec.app/</link>
-      <guid isPermaLink="false">ph-1389135</guid>
+      <title>YapShelf: Turn the AI chats you already have into a second brain</title>
+      <link>https://yapshelf.pranaybathini.com</link>
+      <guid isPermaLink="false">ph-1388924</guid>
       <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
-      <description>A tactile analog cassette voice recorder for iPhone</description>
-      <content:encoded><![CDATA[<p>‏<b>A tactile analog cassette voice recorder for iPhone</b></p><p><img src="https://ph-files.imgix.net/774bd246-879c-43b3-85e5-7577d089a8a0.png?auto=format&amp;fit=max&amp;w=800" alt="TapeREC - Cassette Memo"/></p><p>‏Phone recordings become a string of dates. Cassette tapes had names, written on the label by hand. TapeREC brings that back: pick a tape, choose your colors, press REC, eject it onto your shelf. Free with one cassette, one-time unlock, no subscription.</p><p>https://taperec.app/</p>]]></content:encoded>
+      <description>Turn the AI chats you already have into a second brain</description>
+      <content:encoded><![CDATA[<p>‏<b>Turn the AI chats you already have into a second brain</b></p><p><img src="https://ph-files.imgix.net/18a0abce-46e9-4ebf-ab21-a323371dda49.jpeg?auto=format&amp;fit=max&amp;w=800" alt="YapShelf"/></p><p>‏YapShelf is a free Chrome extension that saves your chats from ChatGPT, Claude, Gemini and four more sites on your computer. Search across chats, see how they connect and keep notes beside them. Give your AI apps access through a local MCP connector. Open source, with no account or tracking.</p><p>https://yapshelf.pranaybathini.com</p>]]></content:encoded>
     </item>
     <item>
       <title>Anvil: Train open models with Claude Code, Codex, or any agent</title>
@@ -112,20 +112,12 @@
       <content:encoded><![CDATA[<p>‏<b>Train open models with Claude Code, Codex, or any agent</b></p><p><img src="https://ph-files.imgix.net/e6b4b1d5-0b11-45a9-a482-ef79742a1e40.png?auto=format&amp;fit=max&amp;w=800" alt="Anvil"/></p><p>‏Anvil is a free, open-source desktop app for fine-tuning open models on your own machine. Pick a model and your data, watch it learn, then test it against the model you started from. Claude Code, Codex or another coding agent can start runs, read the metrics and repeat what worked, within limits you set. It runs on Apple Silicon Macs and Linux (NVIDIA support is new), and checkpoints stay on your disk. Built for developers who want to try training without a cloud platform.</p><p>https://anvil-ide.vercel.app</p>]]></content:encoded>
     </item>
     <item>
-      <title>YapShelf: Turn the AI chats you already have into a second brain</title>
-      <link>https://yapshelf.pranaybathini.com</link>
-      <guid isPermaLink="false">ph-1388924</guid>
+      <title>TapeREC - Cassette Memo: A tactile analog cassette voice recorder for iPhone</title>
+      <link>https://taperec.app/</link>
+      <guid isPermaLink="false">ph-1389135</guid>
       <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Turn the AI chats you already have into a second brain</description>
-      <content:encoded><![CDATA[<p>‏<b>Turn the AI chats you already have into a second brain</b></p><p><img src="https://ph-files.imgix.net/18a0abce-46e9-4ebf-ab21-a323371dda49.jpeg?auto=format&amp;fit=max&amp;w=800" alt="YapShelf"/></p><p>‏YapShelf is a free Chrome extension that saves your chats from ChatGPT, Claude, Gemini and four more sites on your computer. Search across chats, see how they connect and keep notes beside them. Give your AI apps access through a local MCP connector. Open source, with no account or tracking.</p><p>https://yapshelf.pranaybathini.com</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Ideogram Canvas: Build reusable AI workflows for image, video and 3D</title>
-      <link>https://ideogram.ai/tools/canvas/</link>
-      <guid isPermaLink="false">ph-1389271</guid>
-      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
-      <description>Build reusable AI workflows for image, video and 3D</description>
-      <content:encoded><![CDATA[<p>‏<b>Build reusable AI workflows for image, video and 3D</b></p><p><img src="https://ph-files.imgix.net/e2f8aed1-40d9-4575-8ac8-52f5292af35e.x-icon?auto=format&amp;fit=max&amp;w=800" alt="Ideogram Canvas"/></p><p>‏Ideogram Canvas is a node-based creative workspace that connects text, image, video and 3D models in one place. Build custom workflows, control every step, run generations in batches and reuse your workflows across entire campaigns. Start with community templates or build from scratch. No subscription required, just pay for the models you use.</p><p>https://ideogram.ai/tools/canvas/</p>]]></content:encoded>
+      <description>A tactile analog cassette voice recorder for iPhone</description>
+      <content:encoded><![CDATA[<p>‏<b>A tactile analog cassette voice recorder for iPhone</b></p><p><img src="https://ph-files.imgix.net/774bd246-879c-43b3-85e5-7577d089a8a0.png?auto=format&amp;fit=max&amp;w=800" alt="TapeREC - Cassette Memo"/></p><p>‏Phone recordings become a string of dates. Cassette tapes had names, written on the label by hand. TapeREC brings that back: pick a tape, choose your colors, press REC, eject it onto your shelf. Free with one cassette, one-time unlock, no subscription.</p><p>https://taperec.app/</p>]]></content:encoded>
     </item>
     <item>
       <title>AI USB Hub: Let your AI agent reboot one USB device at a time</title>
@@ -134,6 +126,14 @@
       <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
       <description>Let your AI agent reboot one USB device at a time</description>
       <content:encoded><![CDATA[<p>‏<b>Let your AI agent reboot one USB device at a time</b></p><p><img src="https://ph-files.imgix.net/f9ff941b-94b8-4674-9862-d18319e87059.png?auto=format&amp;fit=max&amp;w=800" alt="AI USB Hub"/></p><p>‏When a test board freezes overnight, your script or AI agent can cycle power to one USB port while the other two stay on. AI USB Hub includes a UART bridge for boot logs, open-source Python tools and a browser control panel.</p><p>https://rally.pledgebox.com/projects/ai-usb-hub-let-your-ai-reboot-real-hardware?ref=mc6hrrhcr9vb&amp;utm_source=Producthunt&amp;utm_medium=Producthunt&amp;utm_campaign=Producthunt</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Ideogram Canvas: Build reusable AI workflows for image, video and 3D</title>
+      <link>https://ideogram.ai/tools/canvas/</link>
+      <guid isPermaLink="false">ph-1389271</guid>
+      <pubDate>Wed, 30 Dec 2026 00:01:00 -0800</pubDate>
+      <description>Build reusable AI workflows for image, video and 3D</description>
+      <content:encoded><![CDATA[<p>‏<b>Build reusable AI workflows for image, video and 3D</b></p><p><img src="https://ph-files.imgix.net/e2f8aed1-40d9-4575-8ac8-52f5292af35e.x-icon?auto=format&amp;fit=max&amp;w=800" alt="Ideogram Canvas"/></p><p>‏Ideogram Canvas is a node-based creative workspace that connects text, image, video and 3D models in one place. Build custom workflows, control every step, run generations in batches and reuse your workflows across entire campaigns. Start with community templates or build from scratch. No subscription required, just pay for the models you use.</p><p>https://ideogram.ai/tools/canvas/</p>]]></content:encoded>
     </item>
     <item>
       <title>Tencent Hy Hypa: Coding-agent harnesses, adapted to control robots</title>
