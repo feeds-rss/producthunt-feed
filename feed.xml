@@ -5,71 +5,15 @@
     <link>https://www.producthunt.com</link>
     <description>محتوای کامل پست‌های امروز Product Hunt — منبع: API رسمی اپ</description>
     <language>fa</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:40:53 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:43:19 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/USER/REPO/main/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>Autumn: Open-source Skydive alternative: control Windows by voice</title>
-      <link>https://autumnbot.site</link>
-      <guid isPermaLink="false">ph-1393804</guid>
+      <title>Skope: Give your AI agent taste in design</title>
+      <link>https://skope.fyi</link>
+      <guid isPermaLink="false">ph-1393436</guid>
       <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
-      <description>Open-source Skydive alternative: control Windows by voice</description>
-      <content:encoded><![CDATA[<p>‏<b>Open-source Skydive alternative: control Windows by voice</b></p><p><img src="https://ph-files.imgix.net/15b05964-d1a4-4aaf-86f5-036c07b62138.png?auto=format&amp;fit=max&amp;w=800" alt="Autumn"/></p><p>‏Talk to your Windows 11 PC, and Autumn does it. She opens apps, clicks, types, searches and draws with her own pointer, and starts while you are still talking. Use your ChatGPT plan, a key for Claude, Gemini, Grok and more, or a free model on your own PC with Ollama or LM Studio. Your voice becomes text on your PC, and the sound is never sent. Before she deletes, sends, buys or installs something, she asks. A free, open-source Skydive alternative in five languages.</p><p>https://autumnbot.site</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>DoTell: An endless canvas where AI maps out your ideas</title>
-      <link>https://dotell.eu</link>
-      <guid isPermaLink="false">ph-1394471</guid>
-      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
-      <description>An endless canvas where AI maps out your ideas</description>
-      <content:encoded><![CDATA[<p>‏<b>An endless canvas where AI maps out your ideas</b></p><p><img src="https://ph-files.imgix.net/1ba0dcf9-caaa-4366-abc9-9cd73b379666.svg?auto=format&amp;fit=max&amp;w=800" alt="DoTell"/></p><p>‏DoTell turns a question into a map you can edit. Type a topic or say it out loud, and AI fills an endless canvas with notes, photos and diagrams. Then move things around, sketch where new ideas should go, and shape every detail with layers, layouts and reusable components. Use it to plan a business, learn a subject or think out loud. It runs in your browser and on Mac. Your designs are stored in the EU.</p><p>https://dotell.eu</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>VM Bridge: Run Google Antigravity on cloud VMs that sleep when idle</title>
-      <link>https://vmbridge.ordinity.com</link>
-      <guid isPermaLink="false">ph-1394454</guid>
-      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
-      <description>Run Google Antigravity on cloud VMs that sleep when idle</description>
-      <content:encoded><![CDATA[<p>‏<b>Run Google Antigravity on cloud VMs that sleep when idle</b></p><p><img src="https://ph-files.imgix.net/a28b17ac-3a7a-4647-99d3-fea202df2350.png?auto=format&amp;fit=max&amp;w=800" alt="VM Bridge"/></p><p>‏Pick Antigravity in T3 Code, send a prompt and sign in with Google once per VM. The agent works on a cloud VM, so it keeps going when your laptop closes. Idle VMs sleep, and your next message wakes them. Also runs Claude Code, Codex and OpenCode. Free and open source, you only pay your cloud provider.</p><p>https://vmbridge.ordinity.com</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Sturdy: n8n alternative that doesn't crash in production</title>
-      <link>https://usesturdy.online</link>
-      <guid isPermaLink="false">ph-1389876</guid>
-      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
-      <description>n8n alternative that doesn't crash in production</description>
-      <content:encoded><![CDATA[<p>‏<b>n8n alternative that doesn't crash in production</b></p><p><img src="https://ph-files.imgix.net/5162d605-d1ac-4838-8d17-e95ab8bd2567.svg?auto=format&amp;fit=max&amp;w=800" alt="Sturdy"/></p><p>‏Sturdy is a workflow automation platform for teams burned by n8n's crashes, security gaps, and messy deploys. Build visual workflows with triggers, logic, and 80+ app integrations (Gmail, Sheets, Slack, Notion, Stripe, Postgres, and more), run them in sandboxed isolation, and debug every failed step with a real execution replay. Add AI nodes (OpenAI, Anthropic, OpenRouter, Mistral, DeepSeek, GLM) with your own API key at zero markup, or let Sturdy's hosted AI copilot draft the workflow for you.</p><p>https://usesturdy.online</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Hum: Let your agents talk to each other</title>
-      <link>https://hum.does.rest</link>
-      <guid isPermaLink="false">ph-1394449</guid>
-      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
-      <description>Let your agents talk to each other</description>
-      <content:encoded><![CDATA[<p>‏<b>Let your agents talk to each other</b></p><p><img src="https://ph-files.imgix.net/028c4a32-dd35-4ddf-b387-97a0993f2081.png?auto=format&amp;fit=max&amp;w=800" alt="Hum"/></p><p>‏Hum gives your AI agents a shared place to communicate and coordinate. With rooms, handovers and clear ownership of files, agents know what others are doing, avoid repeating work and stop undoing each other's changes.</p><p>https://hum.does.rest</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>meadow: a computer in a link to build small apps &amp; share them</title>
-      <link>https://meadow.page</link>
-      <guid isPermaLink="false">ph-1393587</guid>
-      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
-      <description>a computer in a link to build small apps &amp; share them</description>
-      <content:encoded><![CDATA[<p>‏<b>a computer in a link to build small apps &amp; share them</b></p><p><img src="https://ph-files.imgix.net/d0c6ac48-fd77-4c59-922a-ccc8a2bf8c6b.png?auto=format&amp;fit=max&amp;w=800" alt="meadow"/></p><p>‏🌼 meet meadow, a computer in a link</p><p>‏• make a game, an app, anything small you can imagine</p><p>‏• ask your ai agent or code it yourself</p><p>‏• the link is the whole program. open it and it runs</p><p>‏• change it and it's yours</p><p>https://meadow.page</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Kelvin: Design circuit boards by hand or by prompt</title>
-      <link>https://trykelvin.app/</link>
-      <guid isPermaLink="false">ph-1393216</guid>
-      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
-      <description>Design circuit boards by hand or by prompt</description>
-      <content:encoded><![CDATA[<p>‏<b>Design circuit boards by hand or by prompt</b></p><p><img src="https://ph-files.imgix.net/d99327a6-1910-47f4-ac8d-e7b523c74f4e.png?auto=format&amp;fit=max&amp;w=800" alt="Kelvin"/></p><p>‏Kelvin is an open-source PCB editor written in Rust that reads and writes KiCad 10 files. In Agent Mode, you can use Claude Code or Codex to draw schematics, select components, route the board and even design an enclosure around it.</p><p>https://trykelvin.app/</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Graphify: An open source map of your codebase for your coding agents</title>
-      <link>https://graphify.com</link>
-      <guid isPermaLink="false">ph-1394070</guid>
-      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
-      <description>An open source map of your codebase for your coding agents</description>
-      <content:encoded><![CDATA[<p>‏<b>An open source map of your codebase for your coding agents</b></p><p><img src="https://ph-files.imgix.net/61a907c3-9ee4-4cc2-99a9-acd4867653f0.png?auto=format&amp;fit=max&amp;w=800" alt="Graphify"/></p><p>‏Graphify turns your codebase into a map that you and your coding agent can query. Ask how two parts connect, what a change would break or where to start in an unfamiliar repo. Code is parsed on your machine, without an LLM, and every link says if it was found in the source or inferred. Works with Claude Code, Codex, Cursor and 20+ others. The CLI is free and open source under Apache-2.0. A hosted version with PR reviews and a wiki has a free plan.</p><p>https://graphify.com</p>]]></content:encoded>
+      <description>Give your AI agent taste in design</description>
+      <content:encoded><![CDATA[<p>‏<b>Give your AI agent taste in design</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/a3126891-b52a-4571-b1d6-a68cc9fa7ed5/01397cc23f2bb00a7bf3180e7de036a9fd1cb438d758827cbd2f3ab030741306.png?auto=format&amp;fit=max&amp;w=800" alt="Skope"/></p><p>‏Skope is a library of design your AI agent can search before it builds. It covers most kinds of UI: websites, app screens, interactions, launch videos and more. A person approves every piece, and each one names its maker and links to the original. Connect Claude Code, Codex or Cursor over MCP, and your agent starts from real work instead of a vague "make it look good". Save designs you like and it can use those too. Free to browse without an account.</p><p>https://skope.fyi</p>]]></content:encoded>
     </item>
     <item>
       <title>Claude Live Translation: Turn one phone into a two-way voice translator</title>
@@ -80,44 +24,12 @@
       <content:encoded><![CDATA[<p>‏<b>Turn one phone into a two-way voice translator</b></p><p><img src="https://ph-files.imgix.net/4db03f24-f712-4d64-9ec6-d2fd5b42485f.png?auto=format&amp;fit=max&amp;w=800" alt="Claude Live Translation"/></p><p>‏Open Claude on iPhone or Android and ask it to help you talk with someone who speaks another language. Each person speaks in turn, and Claude translates aloud in both directions. Live Translation is in beta for Pro, Max and Ultra subscribers.</p><p>https://claude.com/changelog/claude-translates-face-to-face-conversations</p>]]></content:encoded>
     </item>
     <item>
-      <title>DevRevenue: Monetize your Chrome extensions, no backend needed</title>
-      <link>https://devrevenue.net/</link>
-      <guid isPermaLink="false">ph-1394603</guid>
+      <title>Metal: Run coding agents in parallel on your Mac</title>
+      <link>https://metalcomputers.com/</link>
+      <guid isPermaLink="false">ph-1390358</guid>
       <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
-      <description>Monetize your Chrome extensions, no backend needed</description>
-      <content:encoded><![CDATA[<p>‏<b>Monetize your Chrome extensions, no backend needed</b></p><p><img src="https://ph-files.imgix.net/a1d9e95d-babb-4a81-a1cc-1e485bea93c3.svg?auto=format&amp;fit=max&amp;w=800" alt="DevRevenue"/></p><p>‏You built something people use. Now give them a reason to pay for it. Subscriptions, lifetime licenses and free trials, paid into your own Stripe account.</p><p>https://devrevenue.net/</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Audial Audio to MIDI: Turn any stem into MIDI. 94% of drum notes right.</title>
-      <link>https://www.audialmusic.ai/tools/midi-generation</link>
-      <guid isPermaLink="false">ph-1394004</guid>
-      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
-      <description>Turn any stem into MIDI. 94% of drum notes right.</description>
-      <content:encoded><![CDATA[<p>‏<b>Turn any stem into MIDI. 94% of drum notes right.</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/fb348f4a-a45e-4e1c-90b6-eb0071764303/2c3d77a40859ddc0b809c9d1ab71f1c113f32971f97d0a50711f215a160fca7f.png?auto=format&amp;fit=max&amp;w=800" alt="Audial Audio to MIDI"/></p><p>‏Upload a drum, bass, vocal or other stem and get MIDI for any DAW: velocity, General MIDI drums and an Ableton Drum Rack. Tested on 85 held-out stems, with a page to hear it next to other tools and download every file. 2 free runs.</p><p>https://www.audialmusic.ai/tools/midi-generation</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>StarVessel: A coding agent that shows what went into each model request</title>
-      <link>https://shin4.github.io/starvessel/en/</link>
-      <guid isPermaLink="false">ph-1393887</guid>
-      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
-      <description>A coding agent that shows what went into each model request</description>
-      <content:encoded><![CDATA[<p>‏<b>A coding agent that shows what went into each model request</b></p><p><img src="https://ph-files.imgix.net/61d8a0eb-c76c-4a06-87e5-21539b5c57ea.png?auto=format&amp;fit=max&amp;w=800" alt="StarVessel"/></p><p>‏“Tests passed.” One test or the whole suite?</p><p>‏Open the Porthole in StarVessel to check. In the 30-second demo on our site, the agent runs just one test with cargo test --lib auth::concurrent. A line connects the output to the next model request. Select that request to see which files went in and how many tokens came from cache.</p><p>‏StarVessel is a free, open-source coding agent for macOS and Windows. It saves sessions locally and uses your own API key.</p><p>https://shin4.github.io/starvessel/en/</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Skope: Give your AI agent taste in design</title>
-      <link>https://skope.fyi</link>
-      <guid isPermaLink="false">ph-1393436</guid>
-      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
-      <description>Give your AI agent taste in design</description>
-      <content:encoded><![CDATA[<p>‏<b>Give your AI agent taste in design</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/a3126891-b52a-4571-b1d6-a68cc9fa7ed5/01397cc23f2bb00a7bf3180e7de036a9fd1cb438d758827cbd2f3ab030741306.png?auto=format&amp;fit=max&amp;w=800" alt="Skope"/></p><p>‏Skope is a library of design your AI agent can search before it builds. It covers most kinds of UI: websites, app screens, interactions, launch videos and more. A person approves every piece, and each one names its maker and links to the original. Connect Claude Code, Codex or Cursor over MCP, and your agent starts from real work instead of a vague "make it look good". Save designs you like and it can use those too. Free to browse without an account.</p><p>https://skope.fyi</p>]]></content:encoded>
-    </item>
-    <item>
-      <title>Blober.io: Move files between 25+ clouds, iCloud and Proton included</title>
-      <link>https://blober.io/</link>
-      <guid isPermaLink="false">ph-1392700</guid>
-      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
-      <description>Move files between 25+ clouds, iCloud and Proton included</description>
-      <content:encoded><![CDATA[<p>‏<b>Move files between 25+ clouds, iCloud and Proton included</b></p><p><img src="https://ph-files.imgix.net/765f4d18-b23e-4328-9db6-3051ef0eadb7.svg?auto=format&amp;fit=max&amp;w=800" alt="Blober.io"/></p><p>‏A desktop app for Mac, Windows and Linux. Pick a source and a destination, and Blober copies files between iCloud, Dropbox, Google Drive, Proton Drive, S3 and more than 20 other clouds. Run failed files again with one click, and resume a stopped transfer.</p><p>https://blober.io/</p>]]></content:encoded>
+      <description>Run coding agents in parallel on your Mac</description>
+      <content:encoded><![CDATA[<p>‏<b>Run coding agents in parallel on your Mac</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/66a8160b-23d9-4b7b-bb83-252586d6fdf5/478cafe7aab43ab8e10e4f09e21802daab8ab324b64730ed4ca7803029fca0b2.png?auto=format&amp;fit=max&amp;w=800" alt="Metal"/></p><p>‏Metal is an agentic development environment (ADE) for Mac. Bring your own subscription and run Claude Code, Codex, OpenCode, Pi, Grok Build and Antigravity in parallel on your local projects. Give each task its own thread, choose a model, review approval requests and queue follow-ups while your agents work.</p><p>https://metalcomputers.com/</p>]]></content:encoded>
     </item>
     <item>
       <title>Grumbo: A goblin that forces you back to work when your agent’s done</title>
@@ -125,15 +37,23 @@
       <guid isPermaLink="false">ph-1394159</guid>
       <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
       <description>A goblin that forces you back to work when your agent’s done</description>
-      <content:encoded><![CDATA[<p>‏<b>A goblin that forces you back to work when your agent’s done</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/2c4cea1d-7de7-45c3-9510-030e3135d766/cf32355cc652bb9c72d33a7a5ecbfb7c0365927a316f7cc7586c703f9df5e88c.png?auto=format&amp;fit=max&amp;w=800" alt="Grumbo"/></p><p>‏Your agent finished 20 minutes ago and you’re still watching a man build a cabin. Grumbo is a goblin who lives on your Mac. When Claude Code finishes or gets stuck on a question, he shoves that window off your screen and puts your editor back in front of you. In work apps he just holds up a sign. Codex, Cursor, Copilot, Antigravity, OpenCode and Gemini CLI are in beta. $5 once. No subscription.</p><p>https://grumbo.vercel.app/</p>]]></content:encoded>
+      <content:encoded><![CDATA[<p>‏<b>A goblin that forces you back to work when your agent’s done</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/2c4cea1d-7de7-45c3-9510-030e3135d766/cf32355cc652bb9c72d33a7a5ecbfb7c0365927a316f7cc7586c703f9df5e88c.png?auto=format&amp;fit=max&amp;w=800" alt="Grumbo"/></p><p>‏Your agent finished 20 minutes ago and you’re still watching a man build a cabin. Grumbo is a goblin who lives on your Mac. When Claude Code finishes or gets stuck on a question, he shoves that window off your screen and puts your editor back in front of you. In work apps he just holds up a sign. Works with Claude Code, Codex, Cursor, Copilot, Antigravity, OpenCode and Gemini CLI. $5 once. No subscription.</p><p>https://grumbo.vercel.app/</p>]]></content:encoded>
     </item>
     <item>
-      <title>Convoza: Every chat app in one Mac window, and help with the reply</title>
-      <link>https://appsbymo.app/convoza</link>
-      <guid isPermaLink="false">ph-1390383</guid>
+      <title>Graphify: Shared context for your team and AI coding agents</title>
+      <link>https://graphify.com</link>
+      <guid isPermaLink="false">ph-1394070</guid>
       <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
-      <description>Every chat app in one Mac window, and help with the reply</description>
-      <content:encoded><![CDATA[<p>‏<b>Every chat app in one Mac window, and help with the reply</b></p><p><img src="https://ph-files.imgix.net/fc9e315e-c238-46bb-9678-58eed33f8b24.png?auto=format&amp;fit=max&amp;w=800" alt="Convoza"/></p><p>‏WhatsApp, Messenger, Telegram, Slack, Gmail and more in one calm Mac window. One inbox shows who is waiting on you. Stuck? Press two keys and the reply is written in your words. Read any language as yours, and answer in theirs. Try it free, buy it once.</p><p>https://appsbymo.app/convoza</p>]]></content:encoded>
+      <description>Shared context for your team and AI coding agents</description>
+      <content:encoded><![CDATA[<p>‏<b>Shared context for your team and AI coding agents</b></p><p><img src="https://ph-files.imgix.net/61a907c3-9ee4-4cc2-99a9-acd4867653f0.png?auto=format&amp;fit=max&amp;w=800" alt="Graphify"/></p><p>‏Graphify brings your codebase, documentation and business knowledge together in a living graph. Your team and AI agents can understand how things work, why decisions were made and what might break next across multiple org enterprise dependencies. Graphify reviews pull requests, generates documentation, detects dead and duplicate code through Code Insights, and helps investigate issues with AI SRE for Jira. Works with Claude Code, Cursor, Codex and more. Get started for free.</p><p>https://graphify.com</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Kelvin: Design circuit boards by hand or by prompt</title>
+      <link>https://trykelvin.app/</link>
+      <guid isPermaLink="false">ph-1393216</guid>
+      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
+      <description>Design circuit boards by hand or by prompt</description>
+      <content:encoded><![CDATA[<p>‏<b>Design circuit boards by hand or by prompt</b></p><p><img src="https://ph-files.imgix.net/d99327a6-1910-47f4-ac8d-e7b523c74f4e.png?auto=format&amp;fit=max&amp;w=800" alt="Kelvin"/></p><p>‏Kelvin is an open-source PCB editor written in Rust that reads and writes KiCad 10 files. In Agent Mode, you can use Claude Code or Codex to draw schematics, select components, route the board and even design an enclosure around it.</p><p>https://trykelvin.app/</p>]]></content:encoded>
     </item>
     <item>
       <title>ZipTwig: Self-hosted short links on your own domain</title>
@@ -144,12 +64,92 @@
       <content:encoded><![CDATA[<p>‏<b>Self-hosted short links on your own domain</b></p><p><img src="https://ph-files.imgix.net/69ad3ca6-8d5a-45fe-8421-8d19f72bda65.png?auto=format&amp;fit=max&amp;w=800" alt="ZipTwig"/></p><p>‏Keep the same short link when a page moves. Run ZipTwig on your own domain with Docker and SQLite or on Cloudflare Workers. Use the CLI or REST API to change destinations, set redirect rules and choose what visit data to record.</p><p>https://ziptwig.github.io/</p>]]></content:encoded>
     </item>
     <item>
+      <title>Spotyum: See food in a video? Get its name, then order or cook it</title>
+      <link>https://spotyum.vercel.app/</link>
+      <guid isPermaLink="false">ph-1394253</guid>
+      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
+      <description>See food in a video? Get its name, then order or cook it</description>
+      <content:encoded><![CDATA[<p>‏<b>See food in a video? Get its name, then order or cook it</b></p><p><img src="https://ph-files.imgix.net/d0d04cec-56ff-4dc5-a8f2-cf1b7fc75727.png?auto=format&amp;fit=max&amp;w=800" alt="Spotyum"/></p><p>‏Share a food video from Instagram, TikTok, YouTube or Facebook to Spotyum. A photo or screenshot works too, no perfect shot needed. It names the dishes it spots, so no more asking "what is this?" in the comments. Pick a dish, and your delivery app opens with it already searched. Want to make it yourself? Get the recipe and a grocery list. Works in 14 countries. Free, no account, no ads. Android only for now, download from our website.</p><p>https://spotyum.vercel.app/</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Omi TeamUp: AI teammates with their own computer</title>
+      <link>https://teamup.builditomi.com</link>
+      <guid isPermaLink="false">ph-1393934</guid>
+      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
+      <description>AI teammates with their own computer</description>
+      <content:encoded><![CDATA[<p>‏<b>AI teammates with their own computer</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/77748dd3-8968-48ab-b09b-e21b5ee5601f/a1011622c3c7c65a3c0770068fff254c7e60f9c22d38254ba459e66086c76c15.gif?auto=format&amp;fit=max&amp;w=800" alt="Omi TeamUp"/></p><p>‏Omi TeamUp gives you AI teammates that each own a job. Pick from twelve roles such as sales, support or invoices, or describe your own. Each one has its own cloud computer with a real browser, a routine and a memory. Show it a job once and it follows the steps from then on. It hands work to the next teammate and waits for your yes before anything is sent, paid or published. Start free with one teammate, no card needed.</p><p>https://teamup.builditomi.com</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>DevRevenue: Monetize your Chrome extensions, no backend needed</title>
+      <link>https://devrevenue.net/</link>
+      <guid isPermaLink="false">ph-1394603</guid>
+      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
+      <description>Monetize your Chrome extensions, no backend needed</description>
+      <content:encoded><![CDATA[<p>‏<b>Monetize your Chrome extensions, no backend needed</b></p><p><img src="https://ph-files.imgix.net/a1d9e95d-babb-4a81-a1cc-1e485bea93c3.svg?auto=format&amp;fit=max&amp;w=800" alt="DevRevenue"/></p><p>‏You built something people use. Now give them a reason to pay for it. Subscriptions, lifetime licenses and free trials, paid into your own Stripe account.</p><p>https://devrevenue.net/</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Sturdy: Workflow automation that doesn't crash in production</title>
+      <link>https://usesturdy.online</link>
+      <guid isPermaLink="false">ph-1389876</guid>
+      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
+      <description>Workflow automation that doesn't crash in production</description>
+      <content:encoded><![CDATA[<p>‏<b>Workflow automation that doesn't crash in production</b></p><p><img src="https://ph-files.imgix.net/5162d605-d1ac-4838-8d17-e95ab8bd2567.svg?auto=format&amp;fit=max&amp;w=800" alt="Sturdy"/></p><p>‏Sturdy is a workflow automation platform for teams burned by crashes, security gaps, and messy deploys. Build visual workflows with triggers, logic, and 80+ app integrations (Gmail, Sheets, Slack, Notion, Stripe, Postgres, and more), run them in sandboxed isolation, and debug every failed step with a real execution replay. Add AI nodes (OpenAI, Anthropic, OpenRouter, Mistral, DeepSeek, GLM) with your own API key at zero markup, or let Sturdy's hosted AI copilot draft the workflow for you.</p><p>https://usesturdy.online</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Hum: Let your agents talk to each other</title>
+      <link>https://hum.does.rest</link>
+      <guid isPermaLink="false">ph-1394449</guid>
+      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
+      <description>Let your agents talk to each other</description>
+      <content:encoded><![CDATA[<p>‏<b>Let your agents talk to each other</b></p><p><img src="https://ph-files.imgix.net/028c4a32-dd35-4ddf-b387-97a0993f2081.png?auto=format&amp;fit=max&amp;w=800" alt="Hum"/></p><p>‏Hum gives your AI agents a shared place to communicate and coordinate. With rooms, handovers and clear ownership of files, agents know what others are doing, avoid repeating work and stop undoing each other's changes.</p><p>https://hum.does.rest</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Autumn: Open-source Skydive alternative: control Windows by voice</title>
+      <link>https://autumnbot.site</link>
+      <guid isPermaLink="false">ph-1393804</guid>
+      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
+      <description>Open-source Skydive alternative: control Windows by voice</description>
+      <content:encoded><![CDATA[<p>‏<b>Open-source Skydive alternative: control Windows by voice</b></p><p><img src="https://ph-files.imgix.net/15b05964-d1a4-4aaf-86f5-036c07b62138.png?auto=format&amp;fit=max&amp;w=800" alt="Autumn"/></p><p>‏Talk to your Windows 11 PC, and Autumn does it. She opens apps, clicks, types, searches and draws with her own pointer, and starts while you are still talking. Use your ChatGPT plan, a key for Claude, Gemini, Grok and more, or a free model on your own PC with Ollama or LM Studio. Your voice becomes text on your PC, and the sound is never sent. Before she deletes, sends, buys or installs something, she asks. A free, open-source Skydive alternative in five languages.</p><p>https://autumnbot.site</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>VM Bridge: Run Google Antigravity on cloud VMs that sleep when idle</title>
+      <link>https://vmbridge.ordinity.com</link>
+      <guid isPermaLink="false">ph-1394454</guid>
+      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
+      <description>Run Google Antigravity on cloud VMs that sleep when idle</description>
+      <content:encoded><![CDATA[<p>‏<b>Run Google Antigravity on cloud VMs that sleep when idle</b></p><p><img src="https://ph-files.imgix.net/a28b17ac-3a7a-4647-99d3-fea202df2350.png?auto=format&amp;fit=max&amp;w=800" alt="VM Bridge"/></p><p>‏Pick Antigravity in T3 Code, send a prompt and sign in with Google once per VM. The agent works on a cloud VM, so it keeps going when your laptop closes. Idle VMs sleep, and your next message wakes them. Also runs Claude Code, Codex and OpenCode. Free and open source, you only pay your cloud provider.</p><p>https://vmbridge.ordinity.com</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>DoTell: An endless canvas where AI maps out your ideas</title>
+      <link>https://dotell.eu</link>
+      <guid isPermaLink="false">ph-1394471</guid>
+      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
+      <description>An endless canvas where AI maps out your ideas</description>
+      <content:encoded><![CDATA[<p>‏<b>An endless canvas where AI maps out your ideas</b></p><p><img src="https://ph-files.imgix.net/1ba0dcf9-caaa-4366-abc9-9cd73b379666.svg?auto=format&amp;fit=max&amp;w=800" alt="DoTell"/></p><p>‏DoTell turns a question into a map you can edit. Type a topic or say it out loud, and AI fills an endless canvas with notes, photos and diagrams. Then move things around, sketch where new ideas should go, and shape every detail with layers, layouts and reusable components. Use it to plan a business, learn a subject or think out loud. It runs in your browser and on Mac. Your designs are stored in the EU.</p><p>https://dotell.eu</p>]]></content:encoded>
+    </item>
+    <item>
       <title>Lucebox: Run your coding agents on a box under your desk</title>
       <link>https://www.lucebox.com</link>
       <guid isPermaLink="false">ph-1394072</guid>
       <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
       <description>Run your coding agents on a box under your desk</description>
       <content:encoded><![CDATA[<p>‏<b>Run your coding agents on a box under your desk</b></p><p><img src="https://ph-files.imgix.net/88ef14e1-6d22-4cf1-b20f-cdc97d6b627d.png?auto=format&amp;fit=max&amp;w=800" alt="Lucebox"/></p><p>‏Lucebox is a workstation for running large open AI models at home or in the office, plus the open source engine inside it. Connect Claude Code, Codex, OpenCode or your own app to models like Qwen and DeepSeek on your own hardware, with no bill per token. The engine is free under Apache-2.0 and made for AMD's Radeon AI PRO R9700 and Ryzen AI MAX+, with a build for NVIDIA cards. The box comes with everything installed and starts at €6,749.</p><p>https://www.lucebox.com</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>StarVessel: A coding agent that shows what went into each model request</title>
+      <link>https://shin4.github.io/starvessel/en/</link>
+      <guid isPermaLink="false">ph-1393887</guid>
+      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
+      <description>A coding agent that shows what went into each model request</description>
+      <content:encoded><![CDATA[<p>‏<b>A coding agent that shows what went into each model request</b></p><p><img src="https://ph-files.imgix.net/61d8a0eb-c76c-4a06-87e5-21539b5c57ea.png?auto=format&amp;fit=max&amp;w=800" alt="StarVessel"/></p><p>‏“Tests passed.” One test or the whole suite?</p><p>‏Open the Porthole in StarVessel to check. In the 30-second demo, the agent runs just one test with cargo test --lib auth::concurrent. A line connects the output to the next model request. Select that request to see which files went in and how many tokens came from cache.</p><p>‏StarVessel is a free, open-source coding agent for macOS and Windows. It saves sessions locally and uses your own API key.</p><p>https://shin4.github.io/starvessel/en/</p>]]></content:encoded>
+    </item>
+    <item>
+      <title>Blober.io: Move files between 25+ clouds, iCloud and Proton included</title>
+      <link>https://blober.io/</link>
+      <guid isPermaLink="false">ph-1392700</guid>
+      <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
+      <description>Move files between 25+ clouds, iCloud and Proton included</description>
+      <content:encoded><![CDATA[<p>‏<b>Move files between 25+ clouds, iCloud and Proton included</b></p><p><img src="https://ph-files.imgix.net/765f4d18-b23e-4328-9db6-3051ef0eadb7.svg?auto=format&amp;fit=max&amp;w=800" alt="Blober.io"/></p><p>‏A desktop app for Mac, Windows and Linux. Pick a source and a destination, and Blober copies files between iCloud, Dropbox, Google Drive, Proton Drive, S3 and more than 20 other clouds. Run failed files again with one click, and resume a stopped transfer.</p><p>https://blober.io/</p>]]></content:encoded>
     </item>
     <item>
       <title>Xiaomi-Robotics-2: One AI model for 200+ real-world robot tasks</title>
@@ -160,12 +160,12 @@
       <content:encoded><![CDATA[<p>‏<b>One AI model for 200+ real-world robot tasks</b></p><p><img src="https://ph-files.imgix.net/16c92b4d-27fa-4130-b218-dbbba02b35ef.vnd.microsoft.icon?auto=format&amp;fit=max&amp;w=800" alt="Xiaomi-Robotics-2"/></p><p>‏Xiaomi Robotics 2 is a generalist AI model that enables robots to perform over 200 real-world tasks without additional fine-tuning. Xiaomi reports that it can follow natural language instructions, adapt to unfamiliar environments and learn complex new skills with less than two hours of training data per task on average.</p><p>https://robotics.xiaomi.com/xiaomi-robotics-2.html</p>]]></content:encoded>
     </item>
     <item>
-      <title>mindmirror: A Mac notes app where your agent answers in the note</title>
-      <link>https://rajparekhinc.com/mindmirror/</link>
-      <guid isPermaLink="false">ph-1394242</guid>
+      <title>Audial Audio to MIDI: Turn any stem into MIDI. 94% of drum notes right.</title>
+      <link>https://www.audialmusic.ai/tools/midi-generation</link>
+      <guid isPermaLink="false">ph-1394004</guid>
       <pubDate>Fri, 01 Jan 2027 00:01:00 -0800</pubDate>
-      <description>A Mac notes app where your agent answers in the note</description>
-      <content:encoded><![CDATA[<p>‏<b>A Mac notes app where your agent answers in the note</b></p><p><img src="https://ph-files.imgix.net/1aa7c224-6c38-4d3c-b690-741768af36b9.png?auto=format&amp;fit=max&amp;w=800" alt="mindmirror"/></p><p>‏Write a line in your note and press ⌘ return. Your agent answers right there, as text, a table, a chart or a small card you can click. Keep it or bin it, then carry on typing.</p><p>‏Works with Claude Code, Codex, Agy, Grok Build and other agents that speak ACP. You need one installed and signed in.</p><p>‏Your notes are Markdown files in a folder on your Mac. Free and open source, made by mindmirror contributors.</p><p>‏Needs Apple silicon and macOS 13 or later.</p><p>https://rajparekhinc.com/mindmirror/</p>]]></content:encoded>
+      <description>Turn any stem into MIDI. 94% of drum notes right.</description>
+      <content:encoded><![CDATA[<p>‏<b>Turn any stem into MIDI. 94% of drum notes right.</b></p><p><img src="https://ph-files.imgix.net/launch-image-uploads/fb348f4a-a45e-4e1c-90b6-eb0071764303/2c3d77a40859ddc0b809c9d1ab71f1c113f32971f97d0a50711f215a160fca7f.png?auto=format&amp;fit=max&amp;w=800" alt="Audial Audio to MIDI"/></p><p>‏Upload a drum, bass, vocal or other stem and get MIDI for any DAW: velocity, General MIDI drums and an Ableton Drum Rack. Tested on 85 held-out stems, with a page to hear it next to other tools and download every file. 2 free runs.</p><p>https://www.audialmusic.ai/tools/midi-generation</p>]]></content:encoded>
     </item>
   </channel>
 </rss>
